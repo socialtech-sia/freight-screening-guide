@@ -1,23 +1,45 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { SiteHeader } from "@/components/landing/site-header";
+import { Hero } from "@/components/landing/hero";
+import { SourcesStrip } from "@/components/landing/sources-strip";
+import { DemoSection } from "@/components/landing/demo-section";
+import { HowSection } from "@/components/landing/how-section";
+import { FeaturesSection } from "@/components/landing/features-section";
+import { AudienceSection } from "@/components/landing/audience-section";
+import { PricingSection } from "@/components/landing/pricing-section";
+import { SiteFooter } from "@/components/landing/site-footer";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const TITLE = "CargoScreen — Cargo sanctions & TARIC screening";
+const DESC = "Per-leg sanctions screening on primary EU sources for customs brokers and freight forwarders.";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: TITLE },
+      { name: "description", content: DESC },
+      { property: "og:title", content: TITLE },
+      { property: "og:description", content: DESC },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+function Index(): React.JSX.Element {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen bg-background font-sans">
+      <SiteHeader />
+      <main>
+        <Hero />
+        <SourcesStrip />
+        <DemoSection />
+        <HowSection />
+        <FeaturesSection />
+        <AudienceSection />
+        <PricingSection />
+      </main>
+      <SiteFooter />
     </div>
   );
 }

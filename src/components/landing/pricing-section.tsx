@@ -1,0 +1,35 @@
+import { Check } from "lucide-react";
+import { cn } from "@/lib/utils";
+import { SectionHeading } from "./section-heading";
+
+const PLANS = [
+  { name: "Free", price: "€0", note: "For occasional checks.", items: ["5 screenings / month", "1 seat", "1 month history"], cta: "Start free", popular: false },
+  { name: "Pro", price: "€49", note: "For an active broker desk.", items: ["Unlimited screenings", "2 seats", "12 months history", "500 batch rows/mo", "25 watchlist codes"], cta: "Start free", popular: false },
+  { name: "Team", price: "€149", note: "For a small compliance team.", items: ["Unlimited screenings", "5 seats", "24 months history", "5K batch rows/mo", "250 watchlist codes"], cta: "Start free", popular: true },
+  { name: "Business", price: "€299", note: "For high-volume operations.", items: ["Unlimited screenings", "15 seats", "Unlimited history", "25K batch rows/mo", "Priority support"], cta: "Start free", popular: false },
+];
+
+export function PricingSection(): React.JSX.Element {
+  return (
+    <section id="pricing" className="bg-surface py-24">
+      <div className="mx-auto max-w-7xl px-6">
+        <SectionHeading eyebrow="Pricing" title="Simple pricing. Serious downside if you skip the check." />
+        <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {PLANS.map((p) => (
+            <div key={p.name} className={cn("relative flex flex-col rounded-3xl border bg-card p-8", p.popular ? "border-primary shadow-xl" : "border-border")}>
+              {p.popular && <span className="absolute -top-3 left-8 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">Most popular</span>}
+              <h3 className="text-lg font-extrabold text-foreground">{p.name}</h3>
+              <p className="mt-4"><span className="text-4xl font-black text-foreground">{p.price}</span><span className="text-muted-foreground">/mo</span></p>
+              <p className="mt-2 text-sm text-muted-foreground">{p.note}</p>
+              <ul className="mt-6 flex-1 space-y-3">
+                {p.items.map((i) => <li key={i} className="flex items-start gap-2 text-sm text-foreground"><Check className="mt-0.5 size-4 shrink-0 text-primary" />{i}</li>)}
+              </ul>
+              <a href={`https://app.cargoscreen.eu/signup?plan=${p.name.toLowerCase()}`} className={cn("mt-8 rounded-full py-3 text-center text-sm font-bold transition-colors", p.popular ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary")}>{p.cta}</a>
+            </div>
+          ))}
+        </div>
+        <p className="mt-8 text-center text-sm text-muted-foreground">Enterprise with custom limits and a dedicated SLA — <a href="https://cargoscreen.eu/contact" className="font-semibold text-primary">contact sales</a>.</p>
+      </div>
+    </section>
+  );
+}
