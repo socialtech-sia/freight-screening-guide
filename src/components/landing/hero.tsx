@@ -1,9 +1,10 @@
-import { Zap, UserRound } from "lucide-react";
+import { Zap, UserRound, Radio } from "lucide-react";
 import { VerdictCard } from "./verdict-card";
+import portImage from "@/assets/port-at-dawn.webp.asset.json";
 
 export function Hero(): React.JSX.Element {
   return (
-    <section id="top" className="mx-auto grid max-w-7xl items-center gap-16 px-6 py-20 lg:grid-cols-[1.1fr_1fr] lg:py-28">
+    <section id="top" className="mx-auto grid max-w-7xl items-center gap-16 overflow-hidden px-6 py-20 lg:grid-cols-[1.05fr_1fr] lg:py-28">
       <div>
         <p className="flex items-center gap-2 text-[15px] font-medium text-foreground/80"><Zap className="size-4 text-primary" />Know what you're carrying</p>
         <h1 className="mt-5 text-5xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-6xl">
@@ -27,12 +28,18 @@ export function Hero(): React.JSX.Element {
         </div>
         <p className="mt-4 text-sm text-muted-foreground">Full Pro access for 7 days. No card required.</p>
       </div>
-      <div className="relative mx-auto w-full max-w-md">
-        <div className="absolute -inset-10 -z-10 rounded-full bg-accent blur-3xl" aria-hidden />
-        <div className="-rotate-3 opacity-70">
-          <VerdictCard direction="Export" route="EU → KG" verdict="block" reason="Machine tool listed as dual-use item. Export flagged under anti-circumvention monitoring." source="Reg. (EU) 2021/821, Annex I →" />
+      <div className="relative mx-auto w-full max-w-xl">
+        <div className="absolute -inset-8 -z-10 rounded-full bg-accent blur-3xl" aria-hidden />
+        <div className="relative overflow-hidden rounded-[2rem] border border-border bg-foreground shadow-[0_30px_80px_-35px_color-mix(in_oklab,var(--foreground)_60%,transparent)]">
+          <img src={portImage.url} alt="Container ship, port cranes and a truck at an international cargo terminal" width="1800" height="1344" fetchPriority="high" className="h-[390px] w-full object-cover sm:h-[500px]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-foreground/75 via-transparent to-foreground/10" aria-hidden />
+          <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-background/20 bg-foreground/55 px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-background backdrop-blur-md"><Radio className="size-3.5 text-primary" />Live primary sources</div>
+          <div className="absolute bottom-6 left-6 right-6 text-background">
+            <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">One shipment · every leg</p>
+            <p className="mt-2 max-w-sm text-2xl font-extrabold leading-tight">The whole route, checked before it moves.</p>
+          </div>
         </div>
-        <VerdictCard className="relative -mt-24 ml-8 rotate-2" direction="Import" route="DE → FR" verdict="clear" reason="Intra-EU movement of frozen fish. No sanctions match. No export licence required." source="Source: TFEU Art. 28 →" />
+        <VerdictCard className="relative z-10 -mt-16 ml-5 mr-1 sm:ml-12" direction="Export" route="EU → KG" verdict="block" reason="Machine tool listed as dual-use item. Export flagged under anti-circumvention monitoring." source="Reg. (EU) 2021/821, Annex I →" />
       </div>
     </section>
   );

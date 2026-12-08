@@ -4,6 +4,8 @@ import { Hero } from "@/components/landing/hero";
 import { SourcesStrip } from "@/components/landing/sources-strip";
 import { DemoSection } from "@/components/landing/demo-section";
 import { HowSection } from "@/components/landing/how-section";
+import { ProductShowcase } from "@/components/landing/product-showcase";
+import { GlobeSection } from "@/components/landing/globe-section";
 import { FeaturesSection } from "@/components/landing/features-section";
 import { AudienceSection } from "@/components/landing/audience-section";
 import { PricingSection } from "@/components/landing/pricing-section";
@@ -35,6 +37,8 @@ function Index(): React.JSX.Element {
         <SourcesStrip />
         <DemoSection />
         <HowSection />
+        <ProductShowcase />
+        <GlobeSection />
         <FeaturesSection />
         <AudienceSection />
         <PricingSection />
