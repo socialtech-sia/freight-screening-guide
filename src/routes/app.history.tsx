@@ -23,7 +23,7 @@ function HistoryPage(): React.JSX.Element {
   const rows = SCREENINGS.filter((s) => (filter === "all" || s.status === filter) && (s.code.includes(query) || s.description.toLowerCase().includes(query.toLowerCase())));
   return (
     <>
-      <PageHeader title="History" description="Your audit trail: every check, its verdict and the PDF snapshot." action={<button type="button" className="inline-flex h-12 items-center gap-2 rounded-full border border-border bg-background/70 px-6 text-sm font-bold text-foreground"><Download className="size-4" />Export CSV</button>} />
+      <PageHeader title="History" description="Your audit trail: every check, its verdict and the PDF snapshot." action={<button type="button" className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full border border-border bg-background/70 px-5 text-sm font-bold text-foreground"><Download className="size-4" />Export CSV</button>} />
       <PageBody>
       <GlassCard>
         <div className="mb-4 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">

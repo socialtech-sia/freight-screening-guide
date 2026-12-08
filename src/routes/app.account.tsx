@@ -30,7 +30,7 @@ function AccountPage(): React.JSX.Element {
   return (
     <>
       <PageHeader title="Account" description="Profile, plan and billing, and who on your team has access." />
-      <div className="mb-6 shrink-0"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "profile" ? {} : { tab: id } })} /></div>
+      <div className="mb-5 shrink-0"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "profile" ? {} : { tab: id } })} /></div>
       <PageBody>
       {tab === "profile" && <ProfilePanel />}
       {tab === "billing" && <BillingPanel />}

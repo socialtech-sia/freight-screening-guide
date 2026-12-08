@@ -32,7 +32,7 @@ function CodesPage(): React.JSX.Element {
   return (
     <>
       <PageHeader title="Codes" description="Look up a code's restrictions, or let us find the code from a goods description." />
-      <div className="mb-6 shrink-0"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "find" ? { tab: "find" } : {} })} /></div>
+      <div className="mb-5 shrink-0"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "find" ? { tab: "find" } : {} })} /></div>
       <PageBody>
       {tab === "profile" ? <ProfileTab /> : <FindTab onPick={() => void navigate({ search: {} })} />}
       </PageBody>

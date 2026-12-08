@@ -30,7 +30,7 @@ function Dashboard(): React.JSX.Element {
   return (
     <>
       <PortalTopBar />
-      <PageHeader title="Good afternoon, Arturs" description="Here's what moved through CargoScreen today." action={<Link to="/app/screening" className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-6 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/25"><ShieldCheck className="size-4" />New screening</Link>} />
+      <PageHeader title="Good afternoon, Arturs" description="Here's what moved through CargoScreen today." action={<Link to="/app/screening" className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full bg-primary px-5 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/25"><ShieldCheck className="size-4" />New screening</Link>} />
       <PageBody>
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-5">
         {STATS.map((s) => (

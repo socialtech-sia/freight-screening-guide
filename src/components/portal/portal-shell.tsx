@@ -64,7 +64,7 @@ export function PortalShell({ children }: PortalShellProps): React.JSX.Element {
           <button type="button" aria-label="Open menu" onClick={() => setIsOpen(true)} className="grid size-10 place-items-center rounded-full bg-foreground text-background"><Menu className="size-5" /></button>
           <LogoMark />
         </div>
-        <main className="mx-auto max-w-7xl px-3 pb-16 pt-6 sm:px-6 lg:flex lg:h-screen lg:flex-col lg:pb-0">{children}</main>
+        <main className="mx-auto max-w-7xl px-3 pb-16 pt-5 sm:px-6 lg:flex lg:h-screen lg:flex-col lg:pb-0">{children}</main>
       </div>
     </div>
   );
@@ -78,10 +78,10 @@ interface PageHeaderProps {
 
 export function PageHeader({ title, description, action }: PageHeaderProps): React.JSX.Element {
   return (
-    <div className="mb-6 flex shrink-0 flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-      <div className="min-w-0">
-        <h1 className="text-3xl font-black tracking-tight text-foreground sm:text-4xl">{title}</h1>
-        <p className="mt-2 max-w-2xl text-muted-foreground">{description}</p>
+    <div className="mb-4 grid shrink-0 grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
+      <div className="flex min-w-0 flex-col gap-0.5 sm:flex-row sm:items-baseline sm:gap-3">
+        <h1 className="shrink-0 text-2xl font-black tracking-tight text-foreground">{title}</h1>
+        <p className="truncate text-sm text-muted-foreground" title={description}>{description}</p>
       </div>
       {action}
     </div>
