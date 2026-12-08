@@ -33,3 +33,4 @@ use the editor.
 - Portal (signed-in area) lives under src/routes/app.*.tsx with shared parts in src/components/portal/; why: frontend-only concept, separate from landing.
 - Portal uses mock data from src/lib/portal-data.ts and no backend; sign-in just navigates to /app; why: user asked for UI concept only, no database.
 - Screening verdict explanations (per-country check, rules, next actions) come from src/lib/screening-engine.ts; Screening tab parts live in src/components/portal/screening/; why: one demo rule source shared by all screening modes.
+- The logo is the vector shield in src/components/logo-symbol.tsx with tone="onLight"/"onDark"; why: one crisp mark that adapts to light and dark backgrounds.

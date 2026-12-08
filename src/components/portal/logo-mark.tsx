@@ -9,7 +9,7 @@ interface LogoMarkProps {
 export function LogoMark({ isLight = false }: LogoMarkProps): React.JSX.Element {
   return (
     <Link to="/" aria-label="CargoScreen home" className={cn("flex items-center gap-2 text-lg font-black tracking-tight", isLight ? "text-background" : "text-foreground")}>
-      <LogoSymbol />
+      <LogoSymbol tone={isLight ? "onDark" : "onLight"} />
       CARGOSCREEN
     </Link>
   );
