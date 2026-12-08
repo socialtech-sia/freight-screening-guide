@@ -1,6 +1,6 @@
 # Roadmap
 
-- [x] Add Numbero-inspired dark feature cards with product miniatures and working carousel controls.
-- [x] Introduce refined glassmorphism across key landing-page panels.
-- [x] Replace thick globe tubes with thin, softer arcs and subtle moving lights.
-- [x] Verify desktop/mobile layout, carousel controls, globe interaction, and build health.
+- [x] Generate and inspect two distinct CargoScreen logo concepts.
+- [x] Add the selected logo to the landing header and portal branding.
+- [x] Make the landing header shrink smoothly into a compact glass bar on scroll.
+- [x] Verify desktop/mobile scrolling, logo readability, tests, and build health.

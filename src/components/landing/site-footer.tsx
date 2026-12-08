@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
-import { ShieldCheck, UserRound } from "lucide-react";
+import { UserRound } from "lucide-react";
 import brokerImage from "@/assets/broker-at-terminal.webp.asset.json";
+import { LogoSymbol } from "@/components/logo-symbol";
 
 export function SiteFooter(): React.JSX.Element {
   return (
@@ -23,7 +24,7 @@ export function SiteFooter(): React.JSX.Element {
       </div>
       <div className="border-t border-border">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-6 py-8 text-sm text-muted-foreground sm:flex-row">
-          <span className="flex items-center gap-2 font-black text-foreground"><ShieldCheck className="size-5 text-primary" />CARGOSCREEN</span>
+          <span className="flex items-center gap-2 font-black text-foreground"><LogoSymbol size="xs" />CARGOSCREEN</span>
           <span>Informational screening results. Not legal advice. © 2026</span>
         </div>
       </div>

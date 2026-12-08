@@ -1,4 +1,5 @@
-import { AlertTriangle, ArrowRight, CheckCircle2, FileText, MapPin, ShieldCheck, XCircle } from "lucide-react";
+import { AlertTriangle, ArrowRight, CheckCircle2, FileText, MapPin, XCircle } from "lucide-react";
+import { LogoSymbol } from "@/components/logo-symbol";
 import { SectionHeading } from "./section-heading";
 
 const LEGS = [
@@ -27,7 +28,7 @@ export function ProductShowcase(): React.JSX.Element {
             </div>
             <div className="grid sm:grid-cols-[150px_1fr]">
               <aside className="hidden border-r border-border p-5 sm:block">
-                <div className="flex items-center gap-2 text-xs font-black text-foreground"><ShieldCheck className="size-4 text-primary" />CARGOSCREEN</div>
+                <div className="flex items-center gap-2 text-xs font-black text-foreground"><LogoSymbol size="xs" />CARGOSCREEN</div>
                 <div className="mt-8 space-y-2 text-xs font-semibold text-muted-foreground">
                   <p className="rounded-lg bg-accent px-3 py-2 text-accent-foreground">New screening</p>
                   <p className="px-3 py-2">History</p>
@@ -67,7 +68,7 @@ export function ProductShowcase(): React.JSX.Element {
           </div>
           <article className="glass-panel relative z-20 mx-auto -mt-8 w-[88%] rotate-1 rounded-2xl p-6 sm:p-8 lg:absolute lg:-right-1 lg:top-24 lg:mt-0 lg:w-[34%] lg:rotate-2">
             <div className="flex items-center justify-between border-b border-border pb-5">
-              <span className="flex items-center gap-2 text-xs font-black text-foreground"><ShieldCheck className="size-4 text-primary" />CARGOSCREEN</span>
+              <span className="flex items-center gap-2 text-xs font-black text-foreground"><LogoSymbol size="xs" />CARGOSCREEN</span>
               <FileText className="size-5 text-muted-foreground" />
             </div>
             <p className="mt-6 text-[10px] font-bold uppercase tracking-[0.2em] text-muted-foreground">Dated PDF snapshot</p>
