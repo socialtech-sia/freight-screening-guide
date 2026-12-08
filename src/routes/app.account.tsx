@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { UserRound, CreditCard, Users } from "lucide-react";
 import { GlassCard } from "@/components/portal/glass-card";
-import { PageHeader } from "@/components/portal/portal-shell";
+import { PageBody, PageHeader } from "@/components/portal/portal-shell";
 import { PageTabs, type TabItem } from "@/components/portal/page-tabs";
 import { portalHead } from "@/components/portal/portal-head";
 import { CountrySelect, Field, PrimaryButton, TextInput } from "@/components/portal/form-controls";
@@ -30,10 +30,12 @@ function AccountPage(): React.JSX.Element {
   return (
     <>
       <PageHeader title="Account" description="Profile, plan and billing, and who on your team has access." />
-      <div className="mb-6"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "profile" ? {} : { tab: id } })} /></div>
+      <div className="mb-6 shrink-0"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "profile" ? {} : { tab: id } })} /></div>
+      <PageBody>
       {tab === "profile" && <ProfilePanel />}
       {tab === "billing" && <BillingPanel />}
       {tab === "team" && <TeamPanel />}
+      </PageBody>
     </>
   );
 }

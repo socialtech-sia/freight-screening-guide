@@ -2,7 +2,6 @@ import { useState, type ReactNode } from "react";
 import { Link, useNavigate } from "@tanstack/react-router";
 import { LayoutGrid, ShieldCheck, Barcode, Bell, History, UserRound, Shield, LogOut, Menu, X, CircleCheck, Users, Languages } from "lucide-react";
 import { LogoMark } from "./logo-mark";
-import { cn } from "@/lib/utils";
 
 const NAV = [
   { to: "/app", label: "Dashboard", Icon: LayoutGrid, exact: true },
@@ -61,21 +60,11 @@ export function PortalShell({ children }: PortalShellProps): React.JSX.Element {
         </div>
       )}
       <div className="relative lg:pl-72">
-        <header className="sticky top-0 z-20 px-3 pt-3 sm:px-6">
-          <div className="glass-panel flex h-16 items-center justify-between gap-3 rounded-full px-3 sm:px-5">
-            <button type="button" aria-label="Open menu" onClick={() => setIsOpen(true)} className="grid size-10 place-items-center rounded-full bg-foreground text-background lg:hidden"><Menu className="size-5" /></button>
-            <div className="flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-success/12 px-3 py-1.5 text-success"><CircleCheck className="size-4" />Data fresh</span>
-              <span className="hidden items-center gap-1.5 text-muted-foreground sm:inline-flex"><Users className="size-4" />4 / 5 seats</span>
-              <span className="hidden items-center gap-1.5 text-muted-foreground sm:inline-flex"><Languages className="size-4" />EN</span>
-            </div>
-            <Link to="/app/account" className="flex items-center gap-2 rounded-full py-1 pl-1 pr-1 sm:pr-4">
-              <span className="grid size-9 place-items-center rounded-full bg-primary text-sm font-black text-primary-foreground">AT</span>
-              <span className={cn("hidden text-sm font-semibold text-foreground md:block")}>admin@socialtech.lv</span>
-            </Link>
-          </div>
-        </header>
-        <main className="mx-auto max-w-7xl px-3 pb-16 pt-6 sm:px-6">{children}</main>
+        <div className="flex items-center gap-3 px-3 pt-3 sm:px-6 lg:hidden">
+          <button type="button" aria-label="Open menu" onClick={() => setIsOpen(true)} className="grid size-10 place-items-center rounded-full bg-foreground text-background"><Menu className="size-5" /></button>
+          <LogoMark />
+        </div>
+        <main className="mx-auto max-w-7xl px-3 pb-16 pt-6 sm:px-6 lg:flex lg:h-screen lg:flex-col lg:pb-0">{children}</main>
       </div>
     </div>
   );
@@ -89,12 +78,38 @@ interface PageHeaderProps {
 
 export function PageHeader({ title, description, action }: PageHeaderProps): React.JSX.Element {
   return (
-    <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+    <div className="mb-6 flex shrink-0 flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
       <div className="min-w-0">
         <h1 className="text-3xl font-black tracking-tight text-foreground sm:text-4xl">{title}</h1>
         <p className="mt-2 max-w-2xl text-muted-foreground">{description}</p>
       </div>
       {action}
+    </div>
+  );
+}
+
+interface PageBodyProps {
+  children: ReactNode;
+}
+
+/** The only part of a portal page that scrolls on desktop; title and tabs stay in place. */
+export function PageBody({ children }: PageBodyProps): React.JSX.Element {
+  return <div className="lg:-mx-3 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:px-3 lg:pb-16">{children}</div>;
+}
+
+/** Status island shown on the dashboard only. */
+export function PortalTopBar(): React.JSX.Element {
+  return (
+    <div className="glass-panel mb-6 flex h-16 shrink-0 items-center justify-between gap-3 rounded-full px-3 sm:px-5">
+      <div className="flex items-center gap-2 text-xs font-semibold sm:gap-4 sm:text-sm">
+        <span className="inline-flex items-center gap-1.5 rounded-full bg-success/12 px-3 py-1.5 text-success"><CircleCheck className="size-4" />Data fresh</span>
+        <span className="hidden items-center gap-1.5 text-muted-foreground sm:inline-flex"><Users className="size-4" />4 / 5 seats</span>
+        <span className="hidden items-center gap-1.5 text-muted-foreground sm:inline-flex"><Languages className="size-4" />EN</span>
+      </div>
+      <Link to="/app/account" className="flex items-center gap-2 rounded-full py-1 pl-1 pr-1 sm:pr-4">
+        <span className="grid size-9 place-items-center rounded-full bg-primary text-sm font-black text-primary-foreground">AT</span>
+        <span className="hidden text-sm font-semibold text-foreground md:block">admin@socialtech.lv</span>
+      </Link>
     </div>
   );
 }

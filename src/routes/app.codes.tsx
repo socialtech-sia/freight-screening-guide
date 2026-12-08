@@ -2,7 +2,7 @@ import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { FileSearch, Sparkles, Info, ArrowRight } from "lucide-react";
 import { GlassCard } from "@/components/portal/glass-card";
-import { PageHeader } from "@/components/portal/portal-shell";
+import { PageBody, PageHeader } from "@/components/portal/portal-shell";
 import { PageTabs, type TabItem } from "@/components/portal/page-tabs";
 import { portalHead } from "@/components/portal/portal-head";
 import { Field, PrimaryButton, TextInput } from "@/components/portal/form-controls";
@@ -32,8 +32,10 @@ function CodesPage(): React.JSX.Element {
   return (
     <>
       <PageHeader title="Codes" description="Look up a code's restrictions, or let us find the code from a goods description." />
-      <div className="mb-6"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "find" ? { tab: "find" } : {} })} /></div>
+      <div className="mb-6 shrink-0"><PageTabs tabs={TABS} active={tab} onChange={(id) => void navigate({ search: id === "find" ? { tab: "find" } : {} })} /></div>
+      <PageBody>
       {tab === "profile" ? <ProfileTab /> : <FindTab onPick={() => void navigate({ search: {} })} />}
+      </PageBody>
     </>
   );
 }

@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BellRing, Bell, Plus, Mail } from "lucide-react";
-import { PageHeader } from "@/components/portal/portal-shell";
+import { PageBody, PageHeader } from "@/components/portal/portal-shell";
 import { portalHead } from "@/components/portal/portal-head";
 import { WATCHLIST } from "@/lib/portal-data";
 import { cn } from "@/lib/utils";
@@ -15,6 +15,7 @@ function WatchlistPage(): React.JSX.Element {
   return (
     <>
       <PageHeader title="Watchlist" description="We re-check your codes and routes daily and tell you when something changes." action={<button type="button" className="inline-flex h-12 items-center gap-2 rounded-full bg-primary px-6 text-sm font-bold text-primary-foreground shadow-lg shadow-primary/25"><Plus className="size-4" />Watch a code</button>} />
+      <PageBody>
       <div className="glass-panel glass-ink mb-4 flex flex-wrap items-center gap-4 rounded-3xl p-5 text-background">
         <span className="grid size-12 place-items-center rounded-2xl bg-primary/20 text-primary"><BellRing className="size-6" /></span>
         <div className="min-w-0 flex-1"><p className="text-lg font-black">{alerts} changes need your attention</p><p className="text-sm text-background/60">Daily digest goes to admin@socialtech.lv at 08:00 Riga time.</p></div>
@@ -34,6 +35,7 @@ function WatchlistPage(): React.JSX.Element {
           ))}
         </div>
       )}
+      </PageBody>
     </>
   );
 }

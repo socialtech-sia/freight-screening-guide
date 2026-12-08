@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Database, RefreshCw, Building2, Activity } from "lucide-react";
 import { GlassCard } from "@/components/portal/glass-card";
-import { PageHeader } from "@/components/portal/portal-shell";
+import { PageBody, PageHeader } from "@/components/portal/portal-shell";
 import { portalHead } from "@/components/portal/portal-head";
 import { RecentTable } from "@/components/portal/recent-table";
 import { SCREENINGS } from "@/lib/portal-data";
@@ -29,6 +29,7 @@ function AdminPage(): React.JSX.Element {
   return (
     <>
       <PageHeader title="Admin" description="Data freshness, organisations and everything screened on the platform." />
+      <PageBody>
       <div className="grid gap-3 sm:grid-cols-3">
         {KPIS.map((k) => (
           <GlassCard key={k.label} className="flex items-center gap-4 p-5">
@@ -49,6 +50,7 @@ function AdminPage(): React.JSX.Element {
         </ul>
       </GlassCard>
       <GlassCard className="mt-4" title="Platform activity"><RecentTable rows={SCREENINGS} hasUser /></GlassCard>
+      </PageBody>
     </>
   );
 }

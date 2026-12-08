@@ -2,7 +2,7 @@ import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { Download, Search } from "lucide-react";
 import { GlassCard } from "@/components/portal/glass-card";
-import { PageHeader } from "@/components/portal/portal-shell";
+import { PageBody, PageHeader } from "@/components/portal/portal-shell";
 import { portalHead } from "@/components/portal/portal-head";
 import { RecentTable } from "@/components/portal/recent-table";
 import { SCREENINGS, type VerdictStatus } from "@/lib/portal-data";
@@ -24,6 +24,7 @@ function HistoryPage(): React.JSX.Element {
   return (
     <>
       <PageHeader title="History" description="Your audit trail: every check, its verdict and the PDF snapshot." action={<button type="button" className="inline-flex h-12 items-center gap-2 rounded-full border border-border bg-background/70 px-6 text-sm font-bold text-foreground"><Download className="size-4" />Export CSV</button>} />
+      <PageBody>
       <GlassCard>
         <div className="mb-4 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <div className="relative md:w-80">
@@ -36,6 +37,7 @@ function HistoryPage(): React.JSX.Element {
         </div>
         <RecentTable rows={rows} hasUser />
       </GlassCard>
+      </PageBody>
     </>
   );
 }
