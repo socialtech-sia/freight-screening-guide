@@ -21,7 +21,7 @@ const VERDICT_META: Record<Verdict, { label: string; cls: string; Icon: typeof C
 export function VerdictCard({ direction, route, verdict, reason, source, className }: VerdictCardProps): React.JSX.Element {
   const meta = VERDICT_META[verdict];
   return (
-    <div className={cn("rounded-3xl border border-border bg-card p-6 shadow-[0_20px_60px_-20px_color-mix(in_oklab,var(--foreground)_25%,transparent)]", className)}>
+    <div className={cn("glass-panel rounded-3xl p-6", className)}>
       <div className="flex items-center justify-between gap-3">
         <span className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">{direction} · {route}</span>
         <span className={cn("inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-xs font-bold uppercase", meta.cls)}>

@@ -1,5 +1,6 @@
 # Roadmap
 
-- [x] Replace the toy-like artwork with photorealistic cargo imagery and legible CargoScreen scan/report visuals.
-- [x] Add an interactive rotating 3D globe with routes between countries.
-- [x] Verify the finished landing page on desktop and mobile, including globe motion and image loading.
+- [x] Add Numbero-inspired dark feature cards with product miniatures and working carousel controls.
+- [x] Introduce refined glassmorphism across key landing-page panels.
+- [x] Replace thick globe tubes with thin, softer arcs and subtle moving lights.
+- [x] Verify desktop/mobile layout, carousel controls, globe interaction, and build health.

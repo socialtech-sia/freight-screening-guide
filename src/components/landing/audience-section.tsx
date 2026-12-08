@@ -14,12 +14,13 @@ const ALTERNATIVES = [
 
 export function AudienceSection(): React.JSX.Element {
   return (
-    <section className="py-24">
-      <div className="mx-auto max-w-7xl px-6">
+    <section className="relative overflow-hidden py-24">
+      <div className="pointer-events-none absolute left-1/3 top-20 size-96 rounded-full bg-primary/10 blur-3xl" aria-hidden />
+      <div className="relative mx-auto max-w-7xl px-6">
         <SectionHeading title="Who uses CargoScreen every day?" text="Built for the people who sign customs declarations, book the trucks and answer the auditor." />
         <div className="mt-14 grid gap-6 md:grid-cols-3">
           {ROLES.map((r) => (
-            <div key={r.title} className="rounded-3xl border border-border p-8">
+            <div key={r.title} className="glass-panel rounded-3xl p-8">
               <h3 className="text-xl font-extrabold text-foreground">{r.title}</h3>
               <p className="mt-4 text-sm"><span className="font-bold text-destructive">Pain: </span><span className="text-muted-foreground">{r.pain}</span></p>
               <p className="mt-2 text-sm"><span className="font-bold text-primary">Win: </span><span className="text-muted-foreground">{r.win}</span></p>
@@ -29,7 +30,7 @@ export function AudienceSection(): React.JSX.Element {
         <h3 className="mt-24 text-center text-2xl font-extrabold text-foreground sm:text-4xl">Why not the tools you already use?</h3>
         <div className="mt-10 grid gap-6 md:grid-cols-3">
           {ALTERNATIVES.map((a) => (
-            <div key={a.title} className="rounded-3xl bg-secondary p-8">
+            <div key={a.title} className="glass-panel rounded-3xl p-8">
               <h4 className="text-lg font-extrabold text-secondary-foreground">{a.title}</h4>
               <p className="mt-2 leading-relaxed text-muted-foreground">{a.text}</p>
             </div>

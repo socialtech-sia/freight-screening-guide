@@ -11,12 +11,14 @@ const PLANS = [
 
 export function PricingSection(): React.JSX.Element {
   return (
-    <section id="pricing" className="bg-surface py-24">
-      <div className="mx-auto max-w-7xl px-6">
+    <section id="pricing" className="relative overflow-hidden bg-surface py-24">
+      <div className="pointer-events-none absolute -left-32 top-32 size-96 rounded-full bg-primary/10 blur-3xl" aria-hidden />
+      <div className="pointer-events-none absolute -right-32 bottom-20 size-96 rounded-full bg-success/10 blur-3xl" aria-hidden />
+      <div className="relative mx-auto max-w-7xl px-6">
         <SectionHeading eyebrow="Pricing" title="Simple pricing. Serious downside if you skip the check." />
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {PLANS.map((p) => (
-            <div key={p.name} className={cn("relative flex flex-col rounded-3xl border bg-card p-8", p.popular ? "border-primary shadow-xl" : "border-border")}>
+            <div key={p.name} className={cn("glass-panel relative flex flex-col rounded-3xl p-8", p.popular && "border-primary/50 shadow-xl")}>
               {p.popular && <span className="absolute -top-3 left-8 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">Most popular</span>}
               <h3 className="text-lg font-extrabold text-foreground">{p.name}</h3>
               <p className="mt-4"><span className="text-4xl font-black text-foreground">{p.price}</span><span className="text-muted-foreground">/mo</span></p>

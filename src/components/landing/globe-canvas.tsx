@@ -71,15 +71,16 @@ export default function GlobeCanvas(): React.JSX.Element {
     rim.position.set(-4, 0, -2);
     scene.add(rim);
 
-    const pulses: { mesh: THREE.Mesh; curve: THREE.QuadraticBezierCurve3; offset: number }[] = [];
-    const markerGeometry = new THREE.SphereGeometry(0.025, 12, 12);
+    const pulses: { object: THREE.Group; curve: THREE.QuadraticBezierCurve3; offset: number }[] = [];
+    const markerGeometry = new THREE.SphereGeometry(0.013, 12, 12);
     ROUTES.forEach((route) => {
       const start = toPoint(...route.from);
       const end = toPoint(...route.to);
-      const middle = start.clone().lerp(end, 0.5).normalize().multiplyScalar(1.35 + start.distanceTo(end) * 0.34);
+      const middle = start.clone().lerp(end, 0.5).normalize().multiplyScalar(1.35 + start.distanceTo(end) * 0.24);
       const curve = new THREE.QuadraticBezierCurve3(start, middle, end);
-      const material = new THREE.MeshBasicMaterial({ color: route.color, transparent: true, opacity: 0.78 });
-      globe.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 72, 0.008, 6, false), material));
+      const geometry = new THREE.BufferGeometry().setFromPoints(curve.getPoints(160));
+      const material = new THREE.LineBasicMaterial({ color: route.color, transparent: true, opacity: 0.52, blending: THREE.AdditiveBlending, depthWrite: false });
+      globe.add(new THREE.Line(geometry, material));
       const markerMaterial = new THREE.MeshBasicMaterial({ color: route.color });
       const origin = new THREE.Mesh(markerGeometry, markerMaterial);
       origin.position.copy(start);
@@ -87,9 +88,12 @@ export default function GlobeCanvas(): React.JSX.Element {
       const destination = new THREE.Mesh(markerGeometry, markerMaterial);
       destination.position.copy(end);
       globe.add(destination);
-      const pulse = new THREE.Mesh(new THREE.SphereGeometry(0.032, 12, 12), markerMaterial);
+      const pulse = new THREE.Group();
+      pulse.add(new THREE.Mesh(new THREE.SphereGeometry(0.018, 12, 12), markerMaterial));
+      const haloMaterial = new THREE.MeshBasicMaterial({ color: route.color, transparent: true, opacity: 0.16, blending: THREE.AdditiveBlending, depthWrite: false });
+      pulse.add(new THREE.Mesh(new THREE.SphereGeometry(0.05, 16, 16), haloMaterial));
       globe.add(pulse);
-      pulses.push({ mesh: pulse, curve, offset: route.offset });
+      pulses.push({ object: pulse, curve, offset: route.offset });
     });
 
     const starPositions = new Float32Array(900 * 3);
@@ -131,7 +135,7 @@ export default function GlobeCanvas(): React.JSX.Element {
       frame = requestAnimationFrame(animate);
       if (!isVisible || document.hidden) return;
       const time = clock.getElapsedTime();
-      pulses.forEach((pulse) => pulse.mesh.position.copy(pulse.curve.getPoint(reduceMotion ? pulse.offset : (time * 0.09 + pulse.offset) % 1)));
+      pulses.forEach((pulse) => pulse.object.position.copy(pulse.curve.getPoint(reduceMotion ? pulse.offset : (time * 0.09 + pulse.offset) % 1)));
       controls.update();
       renderer.render(scene, camera);
     };
@@ -144,7 +148,7 @@ export default function GlobeCanvas(): React.JSX.Element {
       controls.dispose();
       texture.dispose();
       scene.traverse((object) => {
-        if (object instanceof THREE.Mesh || object instanceof THREE.Points) {
+        if (object instanceof THREE.Mesh || object instanceof THREE.Points || object instanceof THREE.Line) {
           object.geometry.dispose();
           const materials = Array.isArray(object.material) ? object.material : [object.material];
           materials.forEach((material) => material.dispose());

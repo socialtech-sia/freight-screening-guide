@@ -65,7 +65,7 @@ export function ProductShowcase(): React.JSX.Element {
               </div>
             </div>
           </div>
-          <article className="relative z-20 mx-auto -mt-8 w-[88%] rotate-1 rounded-2xl border border-border bg-card p-6 shadow-[0_25px_70px_-25px_color-mix(in_oklab,var(--foreground)_35%,transparent)] sm:p-8 lg:absolute lg:-right-1 lg:top-24 lg:mt-0 lg:w-[34%] lg:rotate-2">
+          <article className="glass-panel relative z-20 mx-auto -mt-8 w-[88%] rotate-1 rounded-2xl p-6 sm:p-8 lg:absolute lg:-right-1 lg:top-24 lg:mt-0 lg:w-[34%] lg:rotate-2">
             <div className="flex items-center justify-between border-b border-border pb-5">
               <span className="flex items-center gap-2 text-xs font-black text-foreground"><ShieldCheck className="size-4 text-primary" />CARGOSCREEN</span>
               <FileText className="size-5 text-muted-foreground" />
