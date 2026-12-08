@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { ShieldCheck, UserRound } from "lucide-react";
 import brokerImage from "@/assets/broker-at-terminal.webp.asset.json";
 
@@ -10,9 +11,9 @@ export function SiteFooter(): React.JSX.Element {
             <p className="text-sm font-bold uppercase tracking-[0.18em] text-primary-foreground/70">Your next shipment</p>
             <h2 className="mt-4 text-3xl font-extrabold text-primary-foreground sm:text-5xl">Check before you ship.</h2>
             <p className="mt-4 max-w-xl text-lg text-primary-foreground/85">Full Pro access for 7 days. No card required.</p>
-            <a href="https://app.cargoscreen.eu/signup" className="mt-8 inline-flex items-center gap-2 rounded-full bg-background px-7 py-4 font-bold text-foreground transition-transform hover:scale-105">
+            <Link to="/signup" className="mt-8 inline-flex items-center gap-2 rounded-full bg-background px-7 py-4 font-bold text-foreground transition-transform hover:scale-105">
               <UserRound className="size-5 text-primary" />Start free trial
-            </a>
+            </Link>
           </div>
           <div className="relative min-h-72 lg:min-h-[430px]">
             <img src={brokerImage.url} alt="Customs logistics professional reviewing a shipment on a tablet at a container terminal" width="1500" height="1120" loading="lazy" className="absolute inset-0 size-full object-cover object-center" />

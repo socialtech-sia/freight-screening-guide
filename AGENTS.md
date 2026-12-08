@@ -30,3 +30,5 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - Landing sections live in src/components/landing/, one file each; why: keep files under 200 lines.
+- Portal (signed-in area) lives under src/routes/app.*.tsx with shared parts in src/components/portal/; why: frontend-only concept, separate from landing.
+- Portal uses mock data from src/lib/portal-data.ts and no backend; sign-in just navigates to /app; why: user asked for UI concept only, no database.

@@ -180,3 +180,9 @@
     color: var(--color-foreground);
   }
 }
+
+@utility glass-ink {
+  --glass-background: color-mix(in oklab, var(--foreground) 92%, transparent);
+  --glass-border: oklch(1 0 0 / 10%);
+  color: var(--background);
+}

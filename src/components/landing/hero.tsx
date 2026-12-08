@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { Zap, UserRound, Radio, ScanLine } from "lucide-react";
 import { VerdictCard } from "./verdict-card";
 import portImage from "@/assets/port-at-dawn.webp.asset.json";
@@ -21,9 +22,9 @@ export function Hero(): React.JSX.Element {
           Per-leg sanctions screening on primary EU sources. CargoScreen turns a TARIC code and a route into a clear verdict, with the regulation attached.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-3">
-          <a href="https://app.cargoscreen.eu/signup" className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-4 text-base font-bold text-primary-foreground transition-colors hover:bg-primary/90">
+          <Link to="/signup" className="inline-flex items-center gap-2 rounded-full bg-primary px-7 py-4 text-base font-bold text-primary-foreground transition-colors hover:bg-primary/90">
             <UserRound className="size-5" />Start free — 7-day Pro trial
-          </a>
+          </Link>
           <a href="#demo" className="rounded-full border border-border px-7 py-4 text-base font-bold text-foreground transition-colors hover:border-primary">See a live verdict ↓</a>
         </div>
         <p className="mt-4 text-sm text-muted-foreground">Full Pro access for 7 days. No card required.</p>

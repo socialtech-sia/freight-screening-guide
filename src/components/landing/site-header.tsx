@@ -1,3 +1,4 @@
+import { Link } from "@tanstack/react-router";
 import { ShieldCheck, LogIn, UserRound } from "lucide-react";
 
 const NAV = [
@@ -21,12 +22,12 @@ export function SiteHeader(): React.JSX.Element {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <a href="https://app.cargoscreen.eu/login" className="hidden items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-bold text-foreground transition-colors hover:border-primary sm:inline-flex">
+          <Link to="/login" className="hidden items-center gap-2 rounded-full border border-border px-5 py-2.5 text-sm font-bold text-foreground transition-colors hover:border-primary sm:inline-flex">
             <LogIn className="size-4" />Log in
-          </a>
-          <a href="https://app.cargoscreen.eu/signup" className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90 sm:px-5">
+          </Link>
+          <Link to="/signup" className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-primary px-4 py-2.5 text-sm font-bold text-primary-foreground transition-colors hover:bg-primary/90 sm:px-5">
             <UserRound className="size-4" />Start free
-          </a>
+          </Link>
         </div>
       </div>
     </header>
