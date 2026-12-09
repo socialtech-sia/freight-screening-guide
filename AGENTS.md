@@ -41,4 +41,4 @@ use the editor.
 - All screening verdict symbols come from src/components/verdict-icons.tsx; VerdictBadge owns equal-sized vivid list labels; why: one shield standard across landing and portal.
 
 - Global route screening uses the chosen full-bleed background map in globe-section.tsx; /route-concepts redirects to the landing section; why: retire the comparison without breaking its old link.
-- Route concept maps use public-domain Natural Earth land paths and SVG motion with pause/reduced-motion support; why: accurate geography without WebGL glow or added dependencies.
+- Route maps use public-domain Natural Earth land paths and static SVG markers without zoom, pan, or control toolbars; why: the map is a background and must not intercept page scrolling.
