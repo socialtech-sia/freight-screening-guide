@@ -38,9 +38,9 @@ function Index(): React.JSX.Element {
         <ProductShowcase />
         <HowSection />
         <GlobeSection />
-        <DemoSection />
         <FeaturesSection />
         <AudienceSection />
+        <DemoSection />
         <PricingSection />
       </main>
       <SiteFooter />
