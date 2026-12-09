@@ -68,7 +68,7 @@ export function BatchScreening(): React.JSX.Element {
         </div>
         <div className="overflow-x-auto">
           <table className="w-full min-w-[520px] text-sm">
-            <thead><tr className="text-left text-xs uppercase tracking-wider text-muted-foreground"><th className="py-2 pr-3">#</th><th className="py-2 pr-3">Code</th><th className="py-2 pr-3">Route</th><th className="py-2">Verdict</th></tr></thead>
+            <thead><tr className="text-left text-xs uppercase tracking-wider text-muted-foreground"><th className="py-2 pr-3">#</th><th className="py-2 pr-3">Code</th><th className="py-2 pr-3">Route</th><th className="w-44 py-2">Verdict</th></tr></thead>
             <tbody className="divide-y divide-border">
               {visible.map((r) => {
                 const isError = !isValidCode(r.code);
@@ -83,7 +83,7 @@ export function BatchScreening(): React.JSX.Element {
                       ) : <span className="font-mono font-semibold text-foreground">{r.code}</span>}
                     </td>
                     <td className="py-3 pr-3 font-semibold text-foreground">{r.route.join(" → ")}</td>
-                    <td className="py-3">{isError ? <span className="text-xs font-bold text-destructive">Invalid code — edit it</span> : <VerdictBadge status={explainScreening(r.route).status} />}</td>
+                    <td className="py-3 align-middle">{isError ? <span className="text-xs font-bold text-destructive">Invalid code — edit it</span> : <VerdictBadge status={explainScreening(r.route).status} />}</td>
                   </tr>
                 );
               })}

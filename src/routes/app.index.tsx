@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { Activity, ArrowRight, Ban, CircleAlert, CircleCheck, Gauge, ShieldCheck } from "lucide-react";
+import { Activity, ArrowRight, Gauge, ShieldCheck } from "lucide-react";
+import { BlockIcon, ClearIcon, ReviewIcon } from "@/components/verdict-icons";
 import { GlassCard } from "@/components/portal/glass-card";
 import { PageBody, PageHeader, PortalTopBar } from "@/components/portal/portal-shell";
 import { portalHead } from "@/components/portal/portal-head";
@@ -17,9 +18,9 @@ export const Route = createFileRoute("/app/")({
 
 const STATS = [
   { label: "Screenings", value: "12", sub: "Today", Icon: Activity, cls: "text-foreground" },
-  { label: "Permitted", value: "7", sub: "58% today", Icon: CircleCheck, cls: "text-success" },
-  { label: "Clarify", value: "3", sub: "25% today", Icon: CircleAlert, cls: "text-warning" },
-  { label: "Prohibited", value: "2", sub: "17% today", Icon: Ban, cls: "text-destructive" },
+  { label: "Permitted", value: "7", sub: "58% today", Icon: ClearIcon, cls: "text-success" },
+  { label: "Clarify", value: "3", sub: "25% today", Icon: ReviewIcon, cls: "text-warning" },
+  { label: "Prohibited", value: "2", sub: "17% today", Icon: BlockIcon, cls: "text-destructive" },
 ];
 
 function Dashboard(): React.JSX.Element {

@@ -1,4 +1,5 @@
-import { Bell, CircleCheck, FileText, Mail, Pencil, Upload } from "lucide-react";
+import { Bell, FileText, Mail, Pencil, Upload } from "lucide-react";
+import { ClearIcon } from "@/components/verdict-icons";
 import { LogoSymbol } from "@/components/logo-symbol";
 import { VerdictBadge } from "@/components/portal/verdict-badge";
 import { codeDescription, explainScreening } from "@/lib/screening-engine";
@@ -15,7 +16,7 @@ const SAMPLE_ROWS = [
   { code: "9403300000", route: ["LV", "FI"] },
   { code: "7408110000", route: ["PL", "AE"] },
 ];
-const MINI_BADGE = "[&_span]:gap-1 [&_span]:px-1.5 [&_span]:py-1 [&_span]:text-[8px] [&_svg]:size-3";
+const MINI_BADGE = "[&_span]:h-6 [&_span]:w-[78px] [&_span]:grid-cols-[12px_minmax(0,1fr)] [&_span]:gap-1 [&_span]:px-1.5 [&_span]:py-1 [&_span]:text-[8px] [&_svg]:size-3";
 const WINDOW = "absolute inset-x-2 top-3 overflow-hidden rounded-2xl border border-border bg-card text-card-foreground shadow-2xl";
 
 function ManifestVisual(): React.JSX.Element {
@@ -107,7 +108,7 @@ function WatchlistVisual(): React.JSX.Element {
         <div className="p-4">
           <div className="flex items-center gap-2 rounded-lg bg-warning/10 p-2 text-[9px] font-bold"><Bell className="size-3 text-warning" />A saved code has changed</div>
           {[WATCHLIST[1], WATCHLIST[3]].map((item) => item && (
-            <div key={item.code} className="mt-3 border-b border-border pb-3 last:border-0"><div className="flex items-center justify-between"><p className="font-mono text-[10px] font-bold">{item.code}</p>{item.isAlert ? <span className="text-[8px] font-bold text-warning">Changed</span> : <CircleCheck className="size-3.5 text-success" />}</div><p className="mt-1 text-[9px] text-muted-foreground">{item.label} · {item.route}</p><p className="mt-1 text-[8px] text-muted-foreground">{item.change}</p></div>
+            <div key={item.code} className="mt-3 border-b border-border pb-3 last:border-0"><div className="flex items-center justify-between"><p className="font-mono text-[10px] font-bold">{item.code}</p>{item.isAlert ? <span className="text-[8px] font-bold text-warning">Changed</span> : <ClearIcon className="size-4 text-success" />}</div><p className="mt-1 text-[9px] text-muted-foreground">{item.label} · {item.route}</p><p className="mt-1 text-[8px] text-muted-foreground">{item.change}</p></div>
           ))}
         </div>
       </div>

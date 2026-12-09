@@ -1,6 +1,6 @@
 import { FileCheck2, Files, ListChecks, Sparkles, type LucideIcon } from "lucide-react";
-import batchScreenshot from "@/assets/portal-batch-results.webp.asset.json";
-import smartScreenshot from "@/assets/portal-smart-results.webp.asset.json";
+import batchScreenshot from "@/assets/portal-batch-shield-verdicts.webp.asset.json";
+import smartScreenshot from "@/assets/portal-smart-shield-verdicts.webp.asset.json";
 import { SectionHeading } from "./section-heading";
 import { ScreeningShowcase } from "./screening-showcase";
 import { cn } from "@/lib/utils";

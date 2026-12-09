@@ -1,5 +1,5 @@
 import { Clock, FileCheck2, Scale } from "lucide-react";
-import screenshot from "@/assets/portal-by-code-result.webp.asset.json";
+import screenshot from "@/assets/portal-by-code-shield-verdicts.webp.asset.json";
 import { ReportDocument } from "./report-document";
 
 const POINTS = [

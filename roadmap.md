@@ -1,5 +1,5 @@
 # Roadmap
 
-- [x] Put Batch screening first without changing the glass cards.
-- [x] Align miniature screens with portal data, verdict labels and icons.
-- [x] Check all feature previews and carousel on desktop and mobile, and verify build health.
+- [x] Unify verdict shields throughout the portal and landing previews.
+- [x] Align and brighten verdict labels in lists.
+- [x] Refresh portal screenshots and check desktop/mobile presentation.

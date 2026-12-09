@@ -1,4 +1,5 @@
-import { Bookmark, Ban, ClipboardList, ShieldAlert, ChevronRight } from "lucide-react";
+import { Bookmark, ChevronRight } from "lucide-react";
+import { BlockIcon, ReviewIcon } from "@/components/verdict-icons";
 import { GlassCard } from "./glass-card";
 
 const RESTRICTIONS = [
@@ -27,7 +28,7 @@ export function CodeProfile({ code }: CodeProfileProps): React.JSX.Element {
           <ul className="space-y-2">
             {RESTRICTIONS.map((r) => (
               <li key={r.text} className={r.kind === "prohibition" ? "flex items-center gap-3 rounded-2xl border border-destructive/20 bg-destructive/8 px-4 py-3 text-sm font-semibold text-destructive" : "flex items-center gap-3 rounded-2xl border border-warning/40 bg-warning/10 px-4 py-3 text-sm font-semibold text-foreground"}>
-                {r.kind === "prohibition" ? <Ban className="size-4 shrink-0" /> : <ClipboardList className="size-4 shrink-0 text-warning" />}{r.text}
+                {r.kind === "prohibition" ? <BlockIcon className="size-6 shrink-0" /> : <ReviewIcon className="size-6 shrink-0 text-warning" />}{r.text}
               </li>
             ))}
           </ul>
@@ -39,7 +40,7 @@ export function CodeProfile({ code }: CodeProfileProps): React.JSX.Element {
           <p className="mt-3 text-sm leading-relaxed text-background/85">Export from the EU is dual-use controlled (taric_478) — a Regulation 2021/821 authorisation is required. Third-country duty rate is <b className="text-primary">0.0%</b>. A ship / do-not-ship verdict depends on route, counterparties and end use.</p>
         </div>
         <GlassCard title="Facts on this code">
-          <p className="flex items-center gap-2 font-bold text-foreground"><ShieldAlert className="size-4 text-destructive" />Dual-use control</p>
+          <p className="flex items-center gap-2 font-bold text-foreground"><ReviewIcon className="size-6 text-warning" />Dual-use control</p>
           <p className="mt-1 text-sm text-muted-foreground">Export authorisation may be required (Reg. (EU) 2021/821). Verify the item against the control list before shipping.</p>
           <button type="button" className="mt-4 rounded-full border border-border bg-background/70 px-4 py-2 text-sm font-bold text-foreground">Check by characteristics</button>
         </GlassCard>
