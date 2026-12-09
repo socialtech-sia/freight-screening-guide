@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Zap, UserRound, Radio, ScanLine } from "lucide-react";
+import { Zap, UserRound, ScanLine } from "lucide-react";
 import { HeroVerdictCard } from "./hero-verdict-card";
 import portImage from "@/assets/port-at-dawn.webp.asset.json";
 
@@ -34,17 +34,16 @@ export function Hero(): React.JSX.Element {
         <div className="relative overflow-hidden rounded-[2rem] border border-border bg-foreground shadow-[0_30px_80px_-35px_color-mix(in_oklab,var(--foreground)_60%,transparent)]">
           <img src={portImage.url} alt="Container ship, port cranes and a truck at an international cargo terminal" width="1800" height="1344" fetchPriority="high" className="h-[390px] w-full object-cover sm:h-[500px]" />
           <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 via-foreground/15 to-foreground/70" aria-hidden />
-          <div className="absolute left-6 top-6 inline-flex items-center gap-2 rounded-full border border-background/20 bg-foreground/55 px-3 py-2 text-[11px] font-bold uppercase tracking-wider text-background backdrop-blur-md"><Radio className="size-3.5 text-primary" />Live primary sources</div>
-          <div className="absolute left-6 right-6 top-16 text-background">
+          <div className="absolute right-5 top-5 inline-flex items-center gap-2 rounded-full border border-background/25 bg-foreground/35 px-3.5 py-2.5 text-[11px] font-bold uppercase tracking-wider text-background shadow-lg backdrop-blur-xl">
+            <ScanLine className="size-4 shrink-0 text-primary" />
+            <span>TARIC 8457 10 90</span>
+          </div>
+          <div className="absolute left-6 right-6 top-20 text-background sm:top-7">
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-primary">One shipment · every leg</p>
             <p className="mt-2 max-w-[17rem] text-2xl font-extrabold leading-tight sm:max-w-xs sm:text-3xl">The whole route, checked before it moves.</p>
           </div>
         </div>
-        <div className="glass-panel absolute -left-5 top-[48%] hidden items-center gap-2.5 rounded-2xl px-4 py-3 lg:flex">
-          <ScanLine className="size-4 shrink-0 text-primary" />
-          <span className="text-xs font-bold tracking-wide text-foreground">TARIC 8457 10 90</span>
-        </div>
-        <HeroVerdictCard className="relative z-10 mx-auto -mt-20 w-[92%] sm:w-[80%] lg:absolute lg:-bottom-16 lg:right-0 lg:mt-0 lg:w-[78%]" />
+        <HeroVerdictCard className="relative z-10 mx-auto -mt-16 w-[92%] sm:w-[86%] lg:absolute lg:-bottom-20 lg:-left-10 lg:mt-0 lg:w-[88%] lg:origin-bottom-left lg:-rotate-2 xl:-left-14" />
       </div>
     </section>
   );
