@@ -43,7 +43,7 @@ export function ReportDocument({ className }: ReportDocumentProps): React.JSX.El
         </div>
 
         <dl className="mt-4 grid grid-cols-3 gap-px overflow-hidden rounded-lg bg-border text-[10px]">
-          {[["Commodity", "8457 10 90"], ["Route", "DE → PL → KG"], ["Consignee", "Altyn Tech LLC"]].map(([k, v]) => (
+          {[["Commodity", "8457100000"], ["Route", "DE → PL → KG"], ["Consignee", "Altyn Tech LLC"]].map(([k, v]) => (
             <div key={k} className="bg-surface p-2.5"><dt className="text-muted-foreground">{k}</dt><dd className="mt-0.5 truncate font-mono font-bold">{v}</dd></div>
           ))}
         </dl>

@@ -2,6 +2,7 @@ import { FileCheck2, Files, ListChecks, Sparkles, type LucideIcon } from "lucide
 import batchScreenshot from "@/assets/portal-batch-results.webp.asset.json";
 import smartScreenshot from "@/assets/portal-smart-results.webp.asset.json";
 import { SectionHeading } from "./section-heading";
+import { ScreeningShowcase } from "./screening-showcase";
 import { cn } from "@/lib/utils";
 
 interface ShowcaseRowProps {
@@ -58,9 +59,10 @@ export function ProductShowcase(): React.JSX.Element {
         <SectionHeading
           eyebrow="Inside CargoScreen"
           title="See the risk. Open the source. Keep the proof."
-          text="From a whole manifest to a client email — see how shipment details become clear, explainable results."
+          text="A screening and its dated report stay together — from the first code lookup to the final compliance file."
         />
-        <div className="mx-auto mt-16 max-w-6xl space-y-20 lg:space-y-28">
+        <ScreeningShowcase />
+        <div className="mx-auto mt-20 max-w-6xl space-y-20 lg:mt-28 lg:space-y-28">
           <ShowcaseRow name="Batch screening" Icon={Files} title="One manifest. Every code. A clear overview."
             text="Keep all your commodity codes and routes in one place. Review the whole shipment together instead of repeating the same check line by line."
             image={batchScreenshot.url} alt="Real CargoScreen Batch screening screen with seven commodity codes, routes, verdict filters and an editable invalid code"
