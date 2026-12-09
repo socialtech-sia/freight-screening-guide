@@ -1,5 +1,5 @@
 import { lazy, Suspense } from "react";
-import { ClientOnly } from "@tanstack/react-router";
+import { ClientOnly, Link } from "@tanstack/react-router";
 import { Globe2, MousePointer2 } from "lucide-react";
 
 const GlobeCanvas = lazy(() => import("./globe-canvas"));
@@ -33,9 +33,12 @@ export function GlobeSection(): React.JSX.Element {
               </div>
             ))}
           </div>
-          <p className="mt-6 flex items-center gap-2 text-xs font-medium text-background/45"><MousePointer2 className="size-4" />Drag the globe to explore the route network</p>
+          <p className="mt-6 flex items-center gap-2 text-xs font-medium text-background/45"><MousePointer2 className="size-4" />Click the globe to compare three new design directions</p>
         </div>
         <div className="relative -mx-6 min-w-0 lg:mx-0">
+          <Link to="/route-concepts" aria-label="Compare three global route designs" className="absolute inset-0 z-20 rounded-3xl outline-offset-4 focus-visible:outline-2 focus-visible:outline-primary">
+            <span className="absolute bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-background/20 bg-foreground/80 px-5 py-2.5 text-xs font-semibold text-background backdrop-blur-xl">Explore 3 new directions →</span>
+          </Link>
           <div className="pointer-events-none absolute inset-10 rounded-full bg-primary/10 blur-3xl" aria-hidden />
           <ClientOnly fallback={<GlobeFallback />}>
             <Suspense fallback={<GlobeFallback />}><GlobeCanvas /></Suspense>

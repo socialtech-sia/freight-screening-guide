@@ -39,3 +39,6 @@ use the editor.
 - Portal pages wrap content below PageHeader/tabs in PageBody, the only desktop scroll area; the status island (PortalTopBar) shows on the dashboard only; why: titles and tabs stay in place.
 
 - All screening verdict symbols come from src/components/verdict-icons.tsx; VerdictBadge owns equal-sized vivid list labels; why: one shield standard across landing and portal.
+
+- Temporary global-route comparison lives at /route-concepts with isolated visuals in landing/route-concepts/; why: compare three complete sections without replacing the landing before approval.
+- Route concept maps use public-domain Natural Earth land paths and SVG motion with pause/reduced-motion support; why: accurate geography without WebGL glow or added dependencies.

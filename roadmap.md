@@ -1,5 +1,5 @@
 # Roadmap
 
-- [x] Unify verdict shields throughout the portal and landing previews.
-- [x] Align and brighten verdict labels in lists.
-- [x] Refresh portal screenshots and check desktop/mobile presentation.
+- [x] Create a temporary comparison page with three full global-route sections.
+- [x] Open the comparison page from the existing planet.
+- [x] Check routes, animations, zoom/pan and desktop/mobile layouts.
