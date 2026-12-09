@@ -30,6 +30,19 @@ export const CONCEPT_ROUTES: ConceptRoute[] = [
   { id: "route-b", from: "hh", to: "dx", title: "Hamburg → Dubai", detail: "Confirm end use before shipment", status: "review", duration: 15 },
   { id: "route-c", from: "sh", to: "rt", title: "Shanghai → Rotterdam", detail: "Review the applicable restriction", status: "blocked", duration: 18 },
 ];
+interface MapRoute {
+  id: string;
+  from: string;
+  to: string;
+  duration: number;
+}
+// Extra connections enrich the background without inventing screening verdicts.
+export const MAP_ROUTES: MapRoute[] = [
+  ...CONCEPT_ROUTES,
+  { id: "atlantic", from: "ny", to: "rt", duration: 20 },
+  { id: "indian-ocean", from: "dx", to: "sg", duration: 16 },
+  { id: "asia-pacific", from: "sg", to: "sh", duration: 14 },
+];
 export const ROUTE_TONE: Record<VerdictStatus, string> = {
   cleared: "text-route-signal", review: "text-warning", blocked: "text-route-alert",
 };
