@@ -224,6 +224,12 @@
   background: linear-gradient(90deg, var(--foreground) 5%, color-mix(in oklab, var(--foreground) 95%, transparent) 29%, color-mix(in oklab, var(--foreground) 20%, transparent) 63%, transparent 85%);
 }
 
+@utility route-map-reading-veil {
+  background: color-mix(in oklab, var(--foreground) 26%, transparent);
+  backdrop-filter: blur(5px);
+  mask-image: linear-gradient(90deg, var(--foreground) 0%, var(--foreground) 62%, transparent 100%);
+}
+
 @utility route-map-control {
   display: inline-flex;
   align-items: center;

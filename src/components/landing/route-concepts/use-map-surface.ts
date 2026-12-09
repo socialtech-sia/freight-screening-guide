@@ -19,9 +19,11 @@ export function useMapSurface(): { ref: React.RefObject<SVGSVGElement | null>; v
     if (!svg) return;
     const points = new Map<number, { x: number; y: number }>();
     const position = (event: PointerEvent | WheelEvent): { x: number; y: number } => {
-      const rect = svg.getBoundingClientRect();
-      const scale = Math.min(rect.width / 1000, rect.height / 500);
-      return { x: (event.clientX - rect.left - (rect.width - 1000 * scale) / 2) / scale, y: (event.clientY - rect.top - (rect.height - 500 * scale) / 2) / scale };
+      const point = svg.createSVGPoint();
+      point.x = event.clientX; point.y = event.clientY;
+      const matrix = svg.getScreenCTM();
+      const local = matrix ? point.matrixTransform(matrix.inverse()) : point;
+      return { x: local.x, y: local.y };
     };
     const wheel = (event: WheelEvent): void => {
       event.preventDefault();
@@ -57,5 +59,8 @@ export function useMapSurface(): { ref: React.RefObject<SVGSVGElement | null>; v
       svg.removeEventListener("pointermove", move); svg.removeEventListener("pointerup", up); svg.removeEventListener("pointercancel", up);
     };
   }, []);
-  return { ref, view, zoomBy: (factor) => zoomAt(factor, 500, 250), reset: () => update(INITIAL) };
+  return { ref, view, zoomBy: (factor) => {
+    const box = ref.current?.viewBox.baseVal;
+    zoomAt(factor, box ? box.x + box.width / 2 : 500, box ? box.y + box.height / 2 : 250);
+  }, reset: () => update(INITIAL) };
 }

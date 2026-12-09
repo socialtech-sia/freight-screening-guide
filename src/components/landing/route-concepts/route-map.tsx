@@ -31,8 +31,8 @@ export function RouteMap({ variant, active }: RouteMapProps): React.JSX.Element 
     return () => { observer.disconnect(); document.removeEventListener("visibilitychange", visibility); };
   }, [isPlaying, ref]);
   return (
-    <div className="relative" data-testid={`route-map-${variant}`}>
-      <svg ref={ref} viewBox="0 0 1000 500" role="img" aria-label={isNetwork ? "Animated logistics network" : "Animated world route map"} className="block aspect-[2/1] w-full touch-none cursor-grab select-none active:cursor-grabbing">
+    <div className={cn("relative", variant === "background" && "h-full")} data-testid={`route-map-${variant}`}>
+      <svg ref={ref} viewBox={variant === "background" ? "0 0 970 500" : "0 0 1000 500"} preserveAspectRatio={variant === "background" ? "xMaxYMid slice" : "xMidYMid meet"} role="img" aria-label={isNetwork ? "Animated logistics network" : "Animated world route map"} className={cn("block w-full touch-none cursor-grab select-none active:cursor-grabbing", variant === "background" ? "h-full" : "aspect-[2/1]")}>
         <defs>
           <pattern id={`${id}-dots`} width="6" height="6" patternUnits="userSpaceOnUse" className="text-background/40"><circle cx="2" cy="2" r="1.2" fill="currentColor" /></pattern>
           <pattern id={`${id}-grid`} width="50" height="50" patternUnits="userSpaceOnUse" className="text-background/10"><path d="M 50 0 L 0 0 0 50" fill="none" stroke="currentColor" strokeWidth="0.5" /></pattern>
@@ -40,7 +40,7 @@ export function RouteMap({ variant, active }: RouteMapProps): React.JSX.Element 
         </defs>
         <g transform={`translate(${view.x} ${view.y}) scale(${view.zoom})`} data-testid="map-transform">
           <rect width="1000" height="500" fill={`url(#${id}-grid)`} className="text-background/10" />
-          {!isNetwork && (variant === "dotted" ? <g clipPath={`url(#${id}-land)`}><rect width="1000" height="500" fill={`url(#${id}-dots)`} className="text-background/30" /></g> : <path d={WORLD_LAND_PATH} className="fill-background/6 stroke-background/15" strokeWidth="0.7" />)}
+          {!isNetwork && (variant === "dotted" ? <g clipPath={`url(#${id}-land)`}><rect width="1000" height="500" fill={`url(#${id}-dots)`} className="text-background/30" /></g> : <path d={WORLD_LAND_PATH} className="fill-background/10 stroke-background/20" strokeWidth="0.7" />)}
           {isNetwork && <><path d="M110 260 Q220 30 340 170 M340 170 Q330 240 355 340 M355 340 Q490 240 600 340 M600 340 Q720 480 840 350 M340 170 Q610 40 835 170" className="fill-none stroke-background/15" strokeDasharray="3 7" /><text x="85" y="65" className="fill-background/35 text-[11px] tracking-[3px]">AMERICAS</text><text x="320" y="65" className="fill-background/35 text-[11px] tracking-[3px]">EUROPE</text><text x="790" y="65" className="fill-background/35 text-[11px] tracking-[3px]">ASIA PACIFIC</text></>}
           {CONCEPT_ROUTES.map((route, i) => {
             const from = ROUTE_NODES.find((n) => n.id === route.from);
@@ -69,8 +69,8 @@ export function RouteMap({ variant, active }: RouteMapProps): React.JSX.Element 
           })}
         </g>
       </svg>
-      <div className="relative z-30 mt-5 flex items-center justify-between gap-2 border-t border-background/10 pt-4 text-background/55">
-        <p className="text-[10px] font-medium uppercase tracking-[0.16em]">{isNetwork ? "Connected checkpoints" : "World trade network"} <span className="hidden sm:inline">/ Drag to explore</span></p>
+      <div className={cn("z-30 flex items-center justify-between gap-2 text-background/55", variant === "background" ? "absolute bottom-0 right-4 rounded-full border border-background/15 bg-foreground/65 px-3 py-2 backdrop-blur-xl sm:right-6" : "relative mt-5 border-t border-background/10 pt-4")}>
+        <p className={cn("text-[10px] font-medium uppercase tracking-[0.16em]", variant === "background" && "hidden sm:block")}>{isNetwork ? "Connected checkpoints" : "World trade network"} <span className="hidden sm:inline">/ Drag to explore</span></p>
         <div className="flex items-center gap-1">
           <button type="button" aria-label="Zoom out" onClick={() => zoomBy(1 / 1.2)} className="route-map-control"><Minus className="size-3.5" /></button>
           <button type="button" aria-label="Zoom in" onClick={() => zoomBy(1.2)} className="route-map-control"><Plus className="size-3.5" /></button>

@@ -1,5 +1,5 @@
 # Roadmap
 
-- [x] Create a temporary comparison page with three full global-route sections.
-- [x] Open the comparison page from the existing planet.
-- [x] Check routes, animations, zoom/pan and desktop/mobile layouts.
+- [x] Move chosen background world map to the landing in place of the planet.
+- [x] Extend map to the right edge and reveal softly blurred Americas behind text/cards.
+- [x] Retire the comparison page and verify desktop/mobile layout and map controls.
