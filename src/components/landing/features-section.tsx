@@ -1,10 +1,10 @@
 import { useRef } from "react";
-import { ArrowLeft, ArrowRight, Bell, Cpu, Database, FileText, Flag, MessageSquareText, ScanLine, Sheet, Users } from "lucide-react";
+import { ArrowLeft, ArrowRight, Bell, Cpu, Database, FileText, Flag, MessageSquareText, ScanLine, Files, Users } from "lucide-react";
 import { FeatureVisual, type FeatureVisualKind } from "./feature-visual";
 
 const SPOTLIGHTS = [
+  { kind: "manifest" as FeatureVisualKind, Icon: Files, title: "Batch screening. One upload.", text: "One file, all commodity codes, one screening. Review every route and verdict together — not line by line." },
   { kind: "smart" as FeatureVisualKind, Icon: MessageSquareText, title: "Smart Check from plain text", text: "Paste a client's email — CargoScreen pulls out the goods, code and route." },
-  { kind: "manifest" as FeatureVisualKind, Icon: Sheet, title: "Screen a whole manifest", text: "Upload Excel or CSV as it is. Every line is checked and every problem flagged." },
   { kind: "parties" as FeatureVisualKind, Icon: Users, title: "Check every party", text: "Screen shipper, consignee and end-user against 13 denied-party lists." },
   { kind: "report" as FeatureVisualKind, Icon: FileText, title: "A dated PDF you can defend", text: "Keep a snapshot of the verdict and the rules behind it — proof of due diligence." },
   { kind: "watchlist" as FeatureVisualKind, Icon: Bell, title: "Watchlist alerts", text: "Get an email when a measure or sanction on one of your codes changes." },
