@@ -5,10 +5,10 @@ import { LogoSymbol } from "@/components/logo-symbol";
 import { cn } from "@/lib/utils";
 
 const NAV = [
-  { href: "#demo", label: "Verdicts" },
   { href: "#product", label: "Product" },
   { href: "#how", label: "How it works" },
-  { href: "#features", label: "Features" },
+  { href: "#global-routes", label: "Global routes" },
+  { href: "#demo", label: "Verdicts" },
   { href: "#pricing", label: "Pricing" },
 ];
 

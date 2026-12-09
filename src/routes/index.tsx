@@ -35,10 +35,10 @@ function Index(): React.JSX.Element {
       <main>
         <Hero />
         <SourcesStrip />
-        <DemoSection />
-        <HowSection />
         <ProductShowcase />
+        <HowSection />
         <GlobeSection />
+        <DemoSection />
         <FeaturesSection />
         <AudienceSection />
         <PricingSection />
