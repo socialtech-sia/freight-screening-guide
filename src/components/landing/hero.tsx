@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Zap, UserRound, Radio, ScanLine } from "lucide-react";
-import { VerdictCard } from "./verdict-card";
+import { HeroVerdictCard } from "./hero-verdict-card";
 import portImage from "@/assets/port-at-dawn.webp.asset.json";
 
 export function Hero(): React.JSX.Element {
@@ -40,18 +40,11 @@ export function Hero(): React.JSX.Element {
             <p className="mt-2 max-w-[17rem] text-2xl font-extrabold leading-tight sm:max-w-xs sm:text-3xl">The whole route, checked before it moves.</p>
           </div>
         </div>
-        <div className="glass-panel absolute -left-5 top-[54%] hidden items-center gap-2.5 rounded-2xl px-4 py-3 lg:flex">
+        <div className="glass-panel absolute -left-5 top-[48%] hidden items-center gap-2.5 rounded-2xl px-4 py-3 lg:flex">
           <ScanLine className="size-4 shrink-0 text-primary" />
           <span className="text-xs font-bold tracking-wide text-foreground">TARIC 8457 10 90</span>
         </div>
-        <VerdictCard
-          className="relative z-10 mt-6 sm:ml-10 lg:absolute lg:-bottom-14 lg:right-0 lg:mt-0 lg:w-[86%] lg:-rotate-[1.2deg]"
-          direction="Export"
-          route="EU → KG"
-          verdict="block"
-          reason="Machine tool listed as dual-use item. Export flagged under anti-circumvention monitoring."
-          source="Reg. (EU) 2021/821, Annex I →"
-        />
+        <HeroVerdictCard className="relative z-10 mx-auto -mt-20 w-[92%] sm:w-[80%] lg:absolute lg:-bottom-16 lg:right-0 lg:mt-0 lg:w-[78%]" />
       </div>
     </section>
   );
