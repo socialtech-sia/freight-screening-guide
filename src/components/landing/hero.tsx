@@ -5,7 +5,7 @@ import portImage from "@/assets/port-at-dawn.webp.asset.json";
 
 export function Hero(): React.JSX.Element {
   return (
-    <section id="top" className="mx-auto grid max-w-7xl items-center gap-16 overflow-hidden px-6 py-20 lg:grid-cols-[1.05fr_1fr] lg:py-28">
+    <section id="top" className="mx-auto grid max-w-7xl items-center gap-16 px-6 py-20 lg:grid-cols-[1.05fr_1fr] lg:py-28">
       <div>
         <p className="flex items-center gap-2 text-[15px] font-medium text-foreground/80"><Zap className="size-4 text-primary" />Know what you're carrying</p>
         <h1 className="mt-5 text-5xl font-extrabold leading-[1.05] tracking-tight text-foreground sm:text-6xl">
@@ -30,7 +30,7 @@ export function Hero(): React.JSX.Element {
         <p className="mt-4 text-sm text-muted-foreground">Full Pro access for 7 days. No card required.</p>
       </div>
       <div className="relative mx-auto w-full max-w-xl">
-        <div className="absolute -inset-8 -z-10 rounded-full bg-accent blur-3xl" aria-hidden />
+        <div className="absolute -inset-4 -z-10 rounded-full bg-accent blur-3xl" aria-hidden />
         <div className="relative overflow-hidden rounded-[2rem] border border-border bg-foreground shadow-[0_30px_80px_-35px_color-mix(in_oklab,var(--foreground)_60%,transparent)]">
           <img src={portImage.url} alt="Container ship, port cranes and a truck at an international cargo terminal" width="1800" height="1344" fetchPriority="high" className="h-[390px] w-full object-cover sm:h-[500px]" />
           <div className="absolute inset-0 bg-gradient-to-b from-foreground/80 via-foreground/15 to-foreground/70" aria-hidden />

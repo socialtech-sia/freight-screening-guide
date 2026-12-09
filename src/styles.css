@@ -178,6 +178,12 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    /*
+     * Decorative glows are allowed to bleed past the page edge; clipping here
+     * instead of inside a section keeps a soft blur from being cut into a
+     * straight stripe halfway down the screen.
+     */
+    overflow-x: clip;
   }
 }
 
