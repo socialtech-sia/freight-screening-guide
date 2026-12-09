@@ -10,6 +10,8 @@ export interface VerdictCardProps {
   verdict: Verdict;
   reason: string;
   source: string;
+  code?: string;
+  product?: string;
   className?: string;
 }
 
@@ -29,12 +31,11 @@ const VERDICT_META: Record<Verdict, VerdictMeta> = {
   block: { label: "Do not ship", hint: "Prohibited on this route", text: "text-destructive", tile: "bg-destructive/12 ring-destructive/30", glow: "from-destructive/20", bar: "bg-destructive", Icon: BlockIcon },
 };
 
-export function VerdictCard({ direction, route, verdict, reason, source, className }: VerdictCardProps): React.JSX.Element {
+export function VerdictCard({ direction, route, verdict, reason, source, code, product, className }: VerdictCardProps): React.JSX.Element {
   const meta = VERDICT_META[verdict];
   const stops = route.split("→").map((s) => s.trim());
   return (
-    <div className={cn("glass-panel relative flex h-full flex-col overflow-hidden rounded-3xl", className)}>
-      <div className={cn("absolute inset-x-0 top-0 h-1.5", meta.bar)} />
+    <div className={cn("relative flex h-full flex-col overflow-hidden rounded-3xl border border-background/70 bg-card/45 shadow-[0_24px_60px_-30px_color-mix(in_oklab,var(--foreground)_35%,transparent),inset_0_1px_0_0_color-mix(in_oklab,var(--background)_90%,transparent)] backdrop-blur-2xl", className)}>
       <div className={cn("bg-linear-to-b to-transparent px-6 pb-4 pt-6", meta.glow)}>
         <div className="grid grid-cols-[auto_minmax(0,1fr)] items-center gap-4">
           <span className={cn("grid size-14 shrink-0 place-items-center rounded-2xl ring-1", meta.tile, meta.text)}>
@@ -55,6 +56,12 @@ export function VerdictCard({ direction, route, verdict, reason, source, classNa
           ))}
         </div>
       </div>
+      {code && (
+        <div className="mx-6 mb-4 rounded-2xl border border-background/70 bg-background/55 px-4 py-3 backdrop-blur-md">
+          <p className="font-mono text-base font-bold tracking-wider text-foreground">{code}</p>
+          {product && <p className="mt-0.5 truncate text-xs text-muted-foreground">{product}</p>}
+        </div>
+      )}
       <p className="flex-1 px-6 text-sm leading-relaxed text-foreground/85">{reason}</p>
       <div className="mx-6 mb-5 mt-5 flex items-center justify-between gap-3 border-t border-border pt-4 text-xs">
         <span className="min-w-0 truncate font-semibold text-primary">{source}</span>
