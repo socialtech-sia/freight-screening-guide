@@ -9,12 +9,12 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as RouteConceptsRouteImport } from './routes/route-concepts'
 import { Route as SignupRouteImport } from './routes/signup'
+import { Route as Char123LocaleChar125RouteImport } from './routes/{-$locale}'
 import { Route as AppIndexRouteImport } from './routes/app.index'
 import { Route as AppAccountRouteImport } from './routes/app.account'
 import { Route as AppAdminRouteImport } from './routes/app.admin'
@@ -22,12 +22,23 @@ import { Route as AppCodesRouteImport } from './routes/app.codes'
 import { Route as AppHistoryRouteImport } from './routes/app.history'
 import { Route as AppScreeningRouteImport } from './routes/app.screening'
 import { Route as AppWatchlistRouteImport } from './routes/app.watchlist'
+import { Route as Char123LocaleChar125IndexRouteImport } from './routes/{-$locale}.index'
+import { Route as Char123LocaleChar125AboutRouteImport } from './routes/{-$locale}.about'
+import { Route as Char123LocaleChar125ContactRouteImport } from './routes/{-$locale}.contact'
+import { Route as Char123LocaleChar125DataRouteImport } from './routes/{-$locale}.data'
+import { Route as Char123LocaleChar125PricingRouteImport } from './routes/{-$locale}.pricing'
+import { Route as Char123LocaleChar125ProductRouteImport } from './routes/{-$locale}.product'
+import { Route as Char123LocaleChar125ForComplianceTeamsRouteImport } from './routes/{-$locale}.for.compliance-teams'
+import { Route as Char123LocaleChar125ForCustomsBrokersRouteImport } from './routes/{-$locale}.for.customs-brokers'
+import { Route as Char123LocaleChar125ForFreightForwardersRouteImport } from './routes/{-$locale}.for.freight-forwarders'
+import { Route as Char123LocaleChar125HsIndexRouteImport } from './routes/{-$locale}.hs.index'
+import { Route as Char123LocaleChar125HsCodeSlugRouteImport } from './routes/{-$locale}.hs.$codeSlug'
+import { Route as Char123LocaleChar125LegalCookiesRouteImport } from './routes/{-$locale}.legal.cookies'
+import { Route as Char123LocaleChar125LegalDisclaimerRouteImport } from './routes/{-$locale}.legal.disclaimer'
+import { Route as Char123LocaleChar125LegalPrivacyRouteImport } from './routes/{-$locale}.legal.privacy'
+import { Route as Char123LocaleChar125LegalRefundRouteImport } from './routes/{-$locale}.legal.refund'
+import { Route as Char123LocaleChar125LegalTermsRouteImport } from './routes/{-$locale}.legal.terms'
 
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const AppRoute = AppRouteImport.update({
   id: '/app',
   path: '/app',
@@ -51,6 +62,11 @@ const RouteConceptsRoute = RouteConceptsRouteImport.update({
 const SignupRoute = SignupRouteImport.update({
   id: '/signup',
   path: '/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const Char123LocaleChar125Route = Char123LocaleChar125RouteImport.update({
+  id: '/{-$locale}',
+  path: '/{-$locale}',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppIndexRoute = AppIndexRouteImport.update({
@@ -88,24 +104,135 @@ const AppWatchlistRoute = AppWatchlistRouteImport.update({
   path: '/watchlist',
   getParentRoute: () => AppRoute,
 } as any)
+const Char123LocaleChar125IndexRoute =
+  Char123LocaleChar125IndexRouteImport.update({
+    id: '/',
+    path: '/',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125AboutRoute =
+  Char123LocaleChar125AboutRouteImport.update({
+    id: '/about',
+    path: '/about',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125ContactRoute =
+  Char123LocaleChar125ContactRouteImport.update({
+    id: '/contact',
+    path: '/contact',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125DataRoute =
+  Char123LocaleChar125DataRouteImport.update({
+    id: '/data',
+    path: '/data',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125PricingRoute =
+  Char123LocaleChar125PricingRouteImport.update({
+    id: '/pricing',
+    path: '/pricing',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125ProductRoute =
+  Char123LocaleChar125ProductRouteImport.update({
+    id: '/product',
+    path: '/product',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125ForComplianceTeamsRoute =
+  Char123LocaleChar125ForComplianceTeamsRouteImport.update({
+    id: '/for/compliance-teams',
+    path: '/for/compliance-teams',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125ForCustomsBrokersRoute =
+  Char123LocaleChar125ForCustomsBrokersRouteImport.update({
+    id: '/for/customs-brokers',
+    path: '/for/customs-brokers',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125ForFreightForwardersRoute =
+  Char123LocaleChar125ForFreightForwardersRouteImport.update({
+    id: '/for/freight-forwarders',
+    path: '/for/freight-forwarders',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125HsIndexRoute =
+  Char123LocaleChar125HsIndexRouteImport.update({
+    id: '/hs/',
+    path: '/hs/',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125HsCodeSlugRoute =
+  Char123LocaleChar125HsCodeSlugRouteImport.update({
+    id: '/hs/$codeSlug',
+    path: '/hs/$codeSlug',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125LegalCookiesRoute =
+  Char123LocaleChar125LegalCookiesRouteImport.update({
+    id: '/legal/cookies',
+    path: '/legal/cookies',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125LegalDisclaimerRoute =
+  Char123LocaleChar125LegalDisclaimerRouteImport.update({
+    id: '/legal/disclaimer',
+    path: '/legal/disclaimer',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125LegalPrivacyRoute =
+  Char123LocaleChar125LegalPrivacyRouteImport.update({
+    id: '/legal/privacy',
+    path: '/legal/privacy',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125LegalRefundRoute =
+  Char123LocaleChar125LegalRefundRouteImport.update({
+    id: '/legal/refund',
+    path: '/legal/refund',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
+const Char123LocaleChar125LegalTermsRoute =
+  Char123LocaleChar125LegalTermsRouteImport.update({
+    id: '/legal/terms',
+    path: '/legal/terms',
+    getParentRoute: () => Char123LocaleChar125Route,
+  } as any)
 
 export interface FileRoutesByFullPath {
-  '/': typeof IndexRoute
   '/app': typeof AppRouteWithChildren
   '/forgot-password': typeof ForgotPasswordRoute
   '/login': typeof LoginRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
+  '/{-$locale}': typeof Char123LocaleChar125RouteWithChildren
   '/app/account': typeof AppAccountRoute
   '/app/admin': typeof AppAdminRoute
   '/app/codes': typeof AppCodesRoute
   '/app/history': typeof AppHistoryRoute
   '/app/screening': typeof AppScreeningRoute
   '/app/watchlist': typeof AppWatchlistRoute
+  '/{-$locale}/about': typeof Char123LocaleChar125AboutRoute
+  '/{-$locale}/contact': typeof Char123LocaleChar125ContactRoute
+  '/{-$locale}/data': typeof Char123LocaleChar125DataRoute
+  '/{-$locale}/pricing': typeof Char123LocaleChar125PricingRoute
+  '/{-$locale}/product': typeof Char123LocaleChar125ProductRoute
   '/app/': typeof AppIndexRoute
+  '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
+  '/{-$locale}/for/compliance-teams': typeof Char123LocaleChar125ForComplianceTeamsRoute
+  '/{-$locale}/for/customs-brokers': typeof Char123LocaleChar125ForCustomsBrokersRoute
+  '/{-$locale}/for/freight-forwarders': typeof Char123LocaleChar125ForFreightForwardersRoute
+  '/{-$locale}/hs/$codeSlug': typeof Char123LocaleChar125HsCodeSlugRoute
+  '/{-$locale}/legal/cookies': typeof Char123LocaleChar125LegalCookiesRoute
+  '/{-$locale}/legal/disclaimer': typeof Char123LocaleChar125LegalDisclaimerRoute
+  '/{-$locale}/legal/privacy': typeof Char123LocaleChar125LegalPrivacyRoute
+  '/{-$locale}/legal/refund': typeof Char123LocaleChar125LegalRefundRoute
+  '/{-$locale}/legal/terms': typeof Char123LocaleChar125LegalTermsRoute
+  '/{-$locale}/hs/': typeof Char123LocaleChar125HsIndexRoute
 }
 export interface FileRoutesByTo {
-  '/': typeof IndexRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/login': typeof LoginRoute
   '/route-concepts': typeof RouteConceptsRoute
@@ -116,43 +243,90 @@ export interface FileRoutesByTo {
   '/app/history': typeof AppHistoryRoute
   '/app/screening': typeof AppScreeningRoute
   '/app/watchlist': typeof AppWatchlistRoute
+  '/{-$locale}/about': typeof Char123LocaleChar125AboutRoute
+  '/{-$locale}/contact': typeof Char123LocaleChar125ContactRoute
+  '/{-$locale}/data': typeof Char123LocaleChar125DataRoute
+  '/{-$locale}/pricing': typeof Char123LocaleChar125PricingRoute
+  '/{-$locale}/product': typeof Char123LocaleChar125ProductRoute
   '/app': typeof AppIndexRoute
+  '/{-$locale}': typeof Char123LocaleChar125IndexRoute
+  '/{-$locale}/for/compliance-teams': typeof Char123LocaleChar125ForComplianceTeamsRoute
+  '/{-$locale}/for/customs-brokers': typeof Char123LocaleChar125ForCustomsBrokersRoute
+  '/{-$locale}/for/freight-forwarders': typeof Char123LocaleChar125ForFreightForwardersRoute
+  '/{-$locale}/hs/$codeSlug': typeof Char123LocaleChar125HsCodeSlugRoute
+  '/{-$locale}/legal/cookies': typeof Char123LocaleChar125LegalCookiesRoute
+  '/{-$locale}/legal/disclaimer': typeof Char123LocaleChar125LegalDisclaimerRoute
+  '/{-$locale}/legal/privacy': typeof Char123LocaleChar125LegalPrivacyRoute
+  '/{-$locale}/legal/refund': typeof Char123LocaleChar125LegalRefundRoute
+  '/{-$locale}/legal/terms': typeof Char123LocaleChar125LegalTermsRoute
+  '/{-$locale}/hs': typeof Char123LocaleChar125HsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
-  '/': typeof IndexRoute
   '/app': typeof AppRouteWithChildren
   '/forgot-password': typeof ForgotPasswordRoute
   '/login': typeof LoginRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
+  '/{-$locale}': typeof Char123LocaleChar125RouteWithChildren
   '/app/account': typeof AppAccountRoute
   '/app/admin': typeof AppAdminRoute
   '/app/codes': typeof AppCodesRoute
   '/app/history': typeof AppHistoryRoute
   '/app/screening': typeof AppScreeningRoute
   '/app/watchlist': typeof AppWatchlistRoute
+  '/{-$locale}/about': typeof Char123LocaleChar125AboutRoute
+  '/{-$locale}/contact': typeof Char123LocaleChar125ContactRoute
+  '/{-$locale}/data': typeof Char123LocaleChar125DataRoute
+  '/{-$locale}/pricing': typeof Char123LocaleChar125PricingRoute
+  '/{-$locale}/product': typeof Char123LocaleChar125ProductRoute
   '/app/': typeof AppIndexRoute
+  '/{-$locale}/': typeof Char123LocaleChar125IndexRoute
+  '/{-$locale}/for/compliance-teams': typeof Char123LocaleChar125ForComplianceTeamsRoute
+  '/{-$locale}/for/customs-brokers': typeof Char123LocaleChar125ForCustomsBrokersRoute
+  '/{-$locale}/for/freight-forwarders': typeof Char123LocaleChar125ForFreightForwardersRoute
+  '/{-$locale}/hs/$codeSlug': typeof Char123LocaleChar125HsCodeSlugRoute
+  '/{-$locale}/legal/cookies': typeof Char123LocaleChar125LegalCookiesRoute
+  '/{-$locale}/legal/disclaimer': typeof Char123LocaleChar125LegalDisclaimerRoute
+  '/{-$locale}/legal/privacy': typeof Char123LocaleChar125LegalPrivacyRoute
+  '/{-$locale}/legal/refund': typeof Char123LocaleChar125LegalRefundRoute
+  '/{-$locale}/legal/terms': typeof Char123LocaleChar125LegalTermsRoute
+  '/{-$locale}/hs/': typeof Char123LocaleChar125HsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    | '/'
     | '/app'
     | '/forgot-password'
     | '/login'
     | '/route-concepts'
     | '/signup'
+    | '/{-$locale}'
     | '/app/account'
     | '/app/admin'
     | '/app/codes'
     | '/app/history'
     | '/app/screening'
     | '/app/watchlist'
+    | '/{-$locale}/about'
+    | '/{-$locale}/contact'
+    | '/{-$locale}/data'
+    | '/{-$locale}/pricing'
+    | '/{-$locale}/product'
     | '/app/'
+    | '/{-$locale}/'
+    | '/{-$locale}/for/compliance-teams'
+    | '/{-$locale}/for/customs-brokers'
+    | '/{-$locale}/for/freight-forwarders'
+    | '/{-$locale}/hs/$codeSlug'
+    | '/{-$locale}/legal/cookies'
+    | '/{-$locale}/legal/disclaimer'
+    | '/{-$locale}/legal/privacy'
+    | '/{-$locale}/legal/refund'
+    | '/{-$locale}/legal/terms'
+    | '/{-$locale}/hs/'
   fileRoutesByTo: FileRoutesByTo
   to:
-    | '/'
     | '/forgot-password'
     | '/login'
     | '/route-concepts'
@@ -163,42 +337,67 @@ export interface FileRouteTypes {
     | '/app/history'
     | '/app/screening'
     | '/app/watchlist'
+    | '/{-$locale}/about'
+    | '/{-$locale}/contact'
+    | '/{-$locale}/data'
+    | '/{-$locale}/pricing'
+    | '/{-$locale}/product'
     | '/app'
+    | '/{-$locale}'
+    | '/{-$locale}/for/compliance-teams'
+    | '/{-$locale}/for/customs-brokers'
+    | '/{-$locale}/for/freight-forwarders'
+    | '/{-$locale}/hs/$codeSlug'
+    | '/{-$locale}/legal/cookies'
+    | '/{-$locale}/legal/disclaimer'
+    | '/{-$locale}/legal/privacy'
+    | '/{-$locale}/legal/refund'
+    | '/{-$locale}/legal/terms'
+    | '/{-$locale}/hs'
   id:
     | '__root__'
-    | '/'
     | '/app'
     | '/forgot-password'
     | '/login'
     | '/route-concepts'
     | '/signup'
+    | '/{-$locale}'
     | '/app/account'
     | '/app/admin'
     | '/app/codes'
     | '/app/history'
     | '/app/screening'
     | '/app/watchlist'
+    | '/{-$locale}/about'
+    | '/{-$locale}/contact'
+    | '/{-$locale}/data'
+    | '/{-$locale}/pricing'
+    | '/{-$locale}/product'
     | '/app/'
+    | '/{-$locale}/'
+    | '/{-$locale}/for/compliance-teams'
+    | '/{-$locale}/for/customs-brokers'
+    | '/{-$locale}/for/freight-forwarders'
+    | '/{-$locale}/hs/$codeSlug'
+    | '/{-$locale}/legal/cookies'
+    | '/{-$locale}/legal/disclaimer'
+    | '/{-$locale}/legal/privacy'
+    | '/{-$locale}/legal/refund'
+    | '/{-$locale}/legal/terms'
+    | '/{-$locale}/hs/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
-  IndexRoute: typeof IndexRoute
   AppRoute: typeof AppRouteWithChildren
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   LoginRoute: typeof LoginRoute
   RouteConceptsRoute: typeof RouteConceptsRoute
   SignupRoute: typeof SignupRoute
+  Char123LocaleChar125Route: typeof Char123LocaleChar125RouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/app': {
       id: '/app'
       path: '/app'
@@ -232,6 +431,13 @@ declare module '@tanstack/react-router' {
       path: '/signup'
       fullPath: '/signup'
       preLoaderRoute: typeof SignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/{-$locale}': {
+      id: '/{-$locale}'
+      path: '/{-$locale}'
+      fullPath: '/{-$locale}'
+      preLoaderRoute: typeof Char123LocaleChar125RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/app/': {
@@ -283,6 +489,118 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppWatchlistRouteImport
       parentRoute: typeof AppRoute
     }
+    '/{-$locale}/': {
+      id: '/{-$locale}/'
+      path: '/'
+      fullPath: '/{-$locale}/'
+      preLoaderRoute: typeof Char123LocaleChar125IndexRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/about': {
+      id: '/{-$locale}/about'
+      path: '/about'
+      fullPath: '/{-$locale}/about'
+      preLoaderRoute: typeof Char123LocaleChar125AboutRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/contact': {
+      id: '/{-$locale}/contact'
+      path: '/contact'
+      fullPath: '/{-$locale}/contact'
+      preLoaderRoute: typeof Char123LocaleChar125ContactRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/data': {
+      id: '/{-$locale}/data'
+      path: '/data'
+      fullPath: '/{-$locale}/data'
+      preLoaderRoute: typeof Char123LocaleChar125DataRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/pricing': {
+      id: '/{-$locale}/pricing'
+      path: '/pricing'
+      fullPath: '/{-$locale}/pricing'
+      preLoaderRoute: typeof Char123LocaleChar125PricingRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/product': {
+      id: '/{-$locale}/product'
+      path: '/product'
+      fullPath: '/{-$locale}/product'
+      preLoaderRoute: typeof Char123LocaleChar125ProductRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/for/compliance-teams': {
+      id: '/{-$locale}/for/compliance-teams'
+      path: '/for/compliance-teams'
+      fullPath: '/{-$locale}/for/compliance-teams'
+      preLoaderRoute: typeof Char123LocaleChar125ForComplianceTeamsRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/for/customs-brokers': {
+      id: '/{-$locale}/for/customs-brokers'
+      path: '/for/customs-brokers'
+      fullPath: '/{-$locale}/for/customs-brokers'
+      preLoaderRoute: typeof Char123LocaleChar125ForCustomsBrokersRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/for/freight-forwarders': {
+      id: '/{-$locale}/for/freight-forwarders'
+      path: '/for/freight-forwarders'
+      fullPath: '/{-$locale}/for/freight-forwarders'
+      preLoaderRoute: typeof Char123LocaleChar125ForFreightForwardersRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/hs/': {
+      id: '/{-$locale}/hs/'
+      path: '/hs'
+      fullPath: '/{-$locale}/hs/'
+      preLoaderRoute: typeof Char123LocaleChar125HsIndexRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/hs/$codeSlug': {
+      id: '/{-$locale}/hs/$codeSlug'
+      path: '/hs/$codeSlug'
+      fullPath: '/{-$locale}/hs/$codeSlug'
+      preLoaderRoute: typeof Char123LocaleChar125HsCodeSlugRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/legal/cookies': {
+      id: '/{-$locale}/legal/cookies'
+      path: '/legal/cookies'
+      fullPath: '/{-$locale}/legal/cookies'
+      preLoaderRoute: typeof Char123LocaleChar125LegalCookiesRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/legal/disclaimer': {
+      id: '/{-$locale}/legal/disclaimer'
+      path: '/legal/disclaimer'
+      fullPath: '/{-$locale}/legal/disclaimer'
+      preLoaderRoute: typeof Char123LocaleChar125LegalDisclaimerRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/legal/privacy': {
+      id: '/{-$locale}/legal/privacy'
+      path: '/legal/privacy'
+      fullPath: '/{-$locale}/legal/privacy'
+      preLoaderRoute: typeof Char123LocaleChar125LegalPrivacyRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/legal/refund': {
+      id: '/{-$locale}/legal/refund'
+      path: '/legal/refund'
+      fullPath: '/{-$locale}/legal/refund'
+      preLoaderRoute: typeof Char123LocaleChar125LegalRefundRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
+    '/{-$locale}/legal/terms': {
+      id: '/{-$locale}/legal/terms'
+      path: '/legal/terms'
+      fullPath: '/{-$locale}/legal/terms'
+      preLoaderRoute: typeof Char123LocaleChar125LegalTermsRouteImport
+      parentRoute: typeof Char123LocaleChar125Route
+    }
   }
 }
 
@@ -308,13 +626,58 @@ const AppRouteChildren: AppRouteChildren = {
 
 const AppRouteWithChildren = AppRoute._addFileChildren(AppRouteChildren)
 
+interface Char123LocaleChar125RouteChildren {
+  Char123LocaleChar125AboutRoute: typeof Char123LocaleChar125AboutRoute
+  Char123LocaleChar125ContactRoute: typeof Char123LocaleChar125ContactRoute
+  Char123LocaleChar125DataRoute: typeof Char123LocaleChar125DataRoute
+  Char123LocaleChar125PricingRoute: typeof Char123LocaleChar125PricingRoute
+  Char123LocaleChar125ProductRoute: typeof Char123LocaleChar125ProductRoute
+  Char123LocaleChar125IndexRoute: typeof Char123LocaleChar125IndexRoute
+  Char123LocaleChar125ForComplianceTeamsRoute: typeof Char123LocaleChar125ForComplianceTeamsRoute
+  Char123LocaleChar125ForCustomsBrokersRoute: typeof Char123LocaleChar125ForCustomsBrokersRoute
+  Char123LocaleChar125ForFreightForwardersRoute: typeof Char123LocaleChar125ForFreightForwardersRoute
+  Char123LocaleChar125HsCodeSlugRoute: typeof Char123LocaleChar125HsCodeSlugRoute
+  Char123LocaleChar125LegalCookiesRoute: typeof Char123LocaleChar125LegalCookiesRoute
+  Char123LocaleChar125LegalDisclaimerRoute: typeof Char123LocaleChar125LegalDisclaimerRoute
+  Char123LocaleChar125LegalPrivacyRoute: typeof Char123LocaleChar125LegalPrivacyRoute
+  Char123LocaleChar125LegalRefundRoute: typeof Char123LocaleChar125LegalRefundRoute
+  Char123LocaleChar125LegalTermsRoute: typeof Char123LocaleChar125LegalTermsRoute
+  Char123LocaleChar125HsIndexRoute: typeof Char123LocaleChar125HsIndexRoute
+}
+
+const Char123LocaleChar125RouteChildren: Char123LocaleChar125RouteChildren = {
+  Char123LocaleChar125AboutRoute: Char123LocaleChar125AboutRoute,
+  Char123LocaleChar125ContactRoute: Char123LocaleChar125ContactRoute,
+  Char123LocaleChar125DataRoute: Char123LocaleChar125DataRoute,
+  Char123LocaleChar125PricingRoute: Char123LocaleChar125PricingRoute,
+  Char123LocaleChar125ProductRoute: Char123LocaleChar125ProductRoute,
+  Char123LocaleChar125IndexRoute: Char123LocaleChar125IndexRoute,
+  Char123LocaleChar125ForComplianceTeamsRoute:
+    Char123LocaleChar125ForComplianceTeamsRoute,
+  Char123LocaleChar125ForCustomsBrokersRoute:
+    Char123LocaleChar125ForCustomsBrokersRoute,
+  Char123LocaleChar125ForFreightForwardersRoute:
+    Char123LocaleChar125ForFreightForwardersRoute,
+  Char123LocaleChar125HsCodeSlugRoute: Char123LocaleChar125HsCodeSlugRoute,
+  Char123LocaleChar125LegalCookiesRoute: Char123LocaleChar125LegalCookiesRoute,
+  Char123LocaleChar125LegalDisclaimerRoute:
+    Char123LocaleChar125LegalDisclaimerRoute,
+  Char123LocaleChar125LegalPrivacyRoute: Char123LocaleChar125LegalPrivacyRoute,
+  Char123LocaleChar125LegalRefundRoute: Char123LocaleChar125LegalRefundRoute,
+  Char123LocaleChar125LegalTermsRoute: Char123LocaleChar125LegalTermsRoute,
+  Char123LocaleChar125HsIndexRoute: Char123LocaleChar125HsIndexRoute,
+}
+
+const Char123LocaleChar125RouteWithChildren =
+  Char123LocaleChar125Route._addFileChildren(Char123LocaleChar125RouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
-  IndexRoute: IndexRoute,
   AppRoute: AppRouteWithChildren,
   ForgotPasswordRoute: ForgotPasswordRoute,
   LoginRoute: LoginRoute,
   RouteConceptsRoute: RouteConceptsRoute,
   SignupRoute: SignupRoute,
+  Char123LocaleChar125Route: Char123LocaleChar125RouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

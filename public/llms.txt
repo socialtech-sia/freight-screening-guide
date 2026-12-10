@@ -1,0 +1,47 @@
+# CargoScreen
+
+> Per-leg EU sanctions and TARIC screening. Clear verdicts with the regulation attached and a dated audit trail — built for brokers and forwarders. CargoScreen is an informational tool by social.tech SIA (Rīga, Latvia; Reģ. nr. 40203514705) and does not constitute legal advice.
+
+Per-leg sanctions screening on primary EU sources. One HS code can sit in three sanction annexes at once, each with different conditions — and the fine, the seizure and the demurrage land on freight forwarders, not on the shipper. CargoScreen turns a TARIC code and a route into a clear verdict, with the regulation attached.
+
+Primary sources: EU TARIC (daily distribution), EUR-Lex consolidated sanctions texts (Regulations 833/2014 and 765/2006), the EU Common High Priority List; party screening against EU, OFAC, UN and UK OFSI lists. Interface languages: English, Russian, Ukrainian, Latvian, Polish, German, Lithuanian, Estonian.
+
+## Product
+- [Product overview](https://cargoscreen.eu/product): screening, smart check, HS classification, batch, counterparty checks, dated PDF snapshots, wind-down windows, code profiles
+- [Pricing](https://cargoscreen.eu/pricing): Transparent EU pricing. Free plan, no card required. Higher tiers add volume, automation and API. Every plan runs on the same primary-source data.
+- [Data sources & methodology](https://cargoscreen.eu/data): Every CargoScreen verdict traces back to primary EU sources: TARIC daily distribution, EUR-Lex sanctions texts and the Common High Priority List.
+- [HS code directory](https://cargoscreen.eu/hs): EU sanctions, export-control and tariff measures per HS / TARIC code
+
+## Who it's for
+- [Customs brokers](https://cargoscreen.eu/for/customs-brokers): The liability is on the declaration you sign. Get a per-leg verdict with the source regulation attached and a dated PDF for the file, in seconds.
+- [Freight forwarders](https://cargoscreen.eu/for/freight-forwarders): You carry it, you pay the fine. Screen every leg of the route against sanctions and TARIC before you confirm the booking.
+- [Compliance teams](https://cargoscreen.eu/for/compliance-teams): Reading EUR-Lex by hand doesn't scale. Per-leg screening from primary sources with a dated audit trail on every check.
+
+## FAQ
+### Is this legal advice?
+No. CargoScreen is an informational tool and does not replace a qualified customs or sanctions professional.
+
+### Where does the data come from?
+EU TARIC via the official daily distribution, and sanctions annexes from the consolidated EUR-Lex texts of Regulations 833/2014 and 765/2006, plus the Common High Priority List. Updated daily.
+
+### Do you cover Ukrainian and EAEU codes?
+CargoScreen covers EU TARIC/CN, Ukrainian UKTZED and EAEU TN VED (RU·BY·KZ·KG·AM) commodity codes — enter your code in your own system — and UK goods sanctions on Great Britain legs (UK Russia & Belarus Sanctions Regulations).
+
+### Can you suggest an alternative route?
+Only when a restriction is specific to a transit leg and the goods are legal end to end. For prohibited goods, never.
+
+### Do you serve companies registered in Russia?
+No.
+
+### Is my screening data confidential?
+Your checks are yours. We don't sell or share them.
+
+## Company & legal
+- [About](https://cargoscreen.eu/about): CargoScreen is an independent compliance-screening product developed and operated by social.tech SIA in Rīga, Latvia.
+- [Contact](https://cargoscreen.eu/contact): info@cargoscreen.eu
+- [Disclaimer](https://cargoscreen.eu/legal/disclaimer)
+- [Terms of use](https://cargoscreen.eu/legal/terms)
+- [Privacy policy](https://cargoscreen.eu/legal/privacy)
+
+## Optional
+- Localized versions: https://cargoscreen.eu/ru, https://cargoscreen.eu/uk, https://cargoscreen.eu/lv, https://cargoscreen.eu/pl, https://cargoscreen.eu/de, https://cargoscreen.eu/lt, https://cargoscreen.eu/et

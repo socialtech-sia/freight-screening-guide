@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { SITE } from "@/content/site";
 import { Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SectionHeading } from "./section-heading";
@@ -27,11 +27,11 @@ export function PricingSection(): React.JSX.Element {
               <ul className="mt-6 flex-1 space-y-3">
                 {p.items.map((i) => <li key={i} className="flex items-start gap-2 text-sm text-foreground"><Check className="mt-0.5 size-4 shrink-0 text-primary" />{i}</li>)}
               </ul>
-              <Link to="/signup" className={cn("mt-8 rounded-full py-3 text-center text-sm font-bold transition-colors", p.popular ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary")}>{p.cta}</Link>
+              <a href={SITE.signupUrl} className={cn("mt-8 rounded-full py-3 text-center text-sm font-bold transition-colors", p.popular ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary")}>{p.cta}</a>
             </div>
           ))}
         </div>
-        <p className="mt-8 text-center text-sm text-muted-foreground">Enterprise with custom limits and a dedicated SLA — <a href="https://cargoscreen.eu/contact" className="font-semibold text-primary">contact sales</a>.</p>
+        <p className="mt-8 text-center text-sm text-muted-foreground">Enterprise with custom limits and a dedicated SLA — <a href="/contact" className="font-semibold text-primary">contact sales</a>.</p>
       </div>
     </section>
   );

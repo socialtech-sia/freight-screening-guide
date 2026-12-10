@@ -7,6 +7,7 @@ export const Route = createFileRoute("/login")({
   head: () => ({
     meta: [
       { title: "Sign in — CargoScreen" },
+      { name: "robots", content: "noindex,nofollow" },
       { name: "description", content: "Sign in to your CargoScreen account to screen cargo before it moves." },
       { property: "og:title", content: "Sign in — CargoScreen" },
       { property: "og:description", content: "Sign in to your CargoScreen account." },

@@ -1,0 +1,23 @@
+{
+  "name": "CargoScreen",
+  "short_name": "CargoScreen",
+  "description": "Per-leg EU sanctions and TARIC screening. Clear verdicts with the regulation attached and a dated audit trail — built for brokers and forwarders.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#279936",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

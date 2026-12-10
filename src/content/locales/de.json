@@ -1,0 +1,1287 @@
+{
+ "common": {
+  "nav": {
+   "product": "Produkt",
+   "pricing": "Preise",
+   "data": "Daten",
+   "insights": "Einblicke",
+   "login": "Anmelden",
+   "signup": "Kostenlos starten",
+   "whoFor": "Für wen es ist",
+   "whoForSub": "Wählen Sie Ihre Rolle – sehen Sie, wie CargoScreen passt.",
+   "segments": {
+    "brokers": {
+     "title": "Zollagenten",
+     "desc": "Pro-Leg TARIC & Sanktionsprüfungen mit eingefrorenem Audit-Trail."
+    },
+    "forwarders": {
+     "title": "Spediteure",
+     "desc": "Überprüfen Sie jede Etappe, bevor Sie ein Angebot abgeben – vermeiden Sie eingeschränkte Routen."
+    },
+    "compliance": {
+     "title": "Compliance-Teams",
+     "desc": "Beweisfähige Urteile, zitierte Quellen, protokollierte Entscheidungen."
+    }
+   }
+  },
+  "footer": {
+   "tagline": "Sanktionen pro Etappe und TARIC-Überprüfung für Zollagenten, Spediteure und Compliance-Teams im gesamten EU.",
+   "columns": {
+    "product": "Produkt",
+    "legal": "Rechtliches",
+    "contact": "Kontakt"
+   },
+   "links": {
+    "terms": "Nutzungsbedingungen",
+    "privacy": "Datenschutzrichtlinie",
+    "cookies": "Cookie-Richtlinie",
+    "disclaimer": "Vollständiger Haftungsausschluss",
+    "refund": "Rückerstattungsrichtlinie",
+    "cookieSettings": "Cookie-Einstellungen",
+    "contactForm": "Kontaktformular",
+    "features": "Funktionen",
+    "about": "Über",
+    "hsDirectory": "HS-Code-Verzeichnis",
+    "pricing": "Preispläne",
+    "data": "Datenquellen"
+   },
+   "rights": "© 2026",
+   "productOf": "{brand} ist ein Produkt von {legalEntity} · Reģ.nr. {regNr} · {city} · © {year}"
+  },
+  "comingSoon": "Demnächst erhältlich",
+  "cta": {
+   "startFree": "Kostenlos starten",
+   "talkToUs": "Sprechen Sie mit uns",
+   "bookDemo": "Buchen Sie eine Demo",
+   "contactSales": "Kontaktieren Sie den Vertrieb",
+   "sendMessage": "Nachricht senden"
+  },
+  "offerPopup": {
+   "eyebrow": "Stapelprüfung",
+   "offerTitle": "Prüfen Sie 200 Codes in Sekunden",
+   "bullets": [
+    "Laden Sie 50–200 HS-Codes hoch — ein Urteil zu jeder Zeile in etwa 2 Sekunden.",
+    "Dual-Use- und Sanktionshinweise: Urteil pro Streckenabschnitt mit Angabe der konkreten EU-Verordnung.",
+    "Basiert auf 34.000+ Warencodes und 785.000+ EU-Handelsmaßnahmen, täglich aus TARIC aktualisiert.",
+    "Datierter PDF-Bericht für die Zollprüfung."
+   ],
+   "formTitle": "Starten Sie Ihre kostenlose 7-Tage-Testphase — ohne Karte",
+   "formSub": "Geben Sie Ihre Arbeits-E-Mail ein — im nächsten Schritt legen Sie ein Passwort fest und geben Firma und Land an.",
+   "emailLabel": "Arbeits-E-Mail",
+   "emailPlaceholder": "you@company.com",
+   "submit": "Kostenlose Testphase starten",
+   "invalidEmail": "Geben Sie eine gültige E-Mail-Adresse ein.",
+   "note": "Keine Karte erforderlich. Jederzeit kündbar.",
+   "close": "Schließen"
+  },
+  "misc": {
+   "learnMore": "Erfahren Sie mehr",
+   "explore": "Entdecken",
+   "seeHowItFits": "CargoScreen für Ihre Rolle",
+   "compareAllPlans": "Alle Pläne vergleichen →",
+   "seePricing": "Siehe Preise",
+   "liveExamples": "Live-Beispiele",
+   "step": "Schritt {n}",
+   "pain": "Schmerz",
+   "win": "Sieg",
+   "related": "Verwandte",
+   "example": "Beispiel",
+   "forYourRole": "CargoScreen für Ihre Rolle",
+   "snapshotPdf": "Schnappschuss · PDF",
+   "preview": "Vorschau",
+   "seeLiveVerdict": "Sehen Sie sich ein Live-Urteil an",
+   "detailsTitle": "Firmendetails"
+  },
+  "language": {
+   "title": "Sprache",
+   "change": "Sprache ändern"
+  },
+  "notFound": {
+   "code": "404",
+   "title": "Seite nicht gefunden",
+   "subtitle": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+   "home": "Geh nach Hause"
+  },
+  "errorBoundary": {
+   "title": "Diese Seite wurde nicht geladen",
+   "body": "Bei uns ist etwas schief gelaufen. Sie können es mit einer Erfrischung versuchen oder sich auf den Heimweg machen.",
+   "retry": "Versuchen Sie es erneut",
+   "home": "Geh nach Hause"
+  },
+  "verdicts": {
+   "green": "Versand freigegeben",
+   "amber": "Prüfung erforderlich",
+   "red": "Nicht versenden"
+  },
+  "legRoles": {
+   "Export": "Export",
+   "Transit": "Transit",
+   "Import": "Import"
+  },
+  "verdictCard": {
+   "hs": "HS",
+   "reason": "Grund",
+   "windDown": "Abwicklung",
+   "source": "Quelle",
+   "sourceFallback": "Regulierung",
+   "pdfReport": "PDF Bericht"
+  },
+  "cookies": {
+   "title": "Wir verwenden Cookies",
+   "body": "Unbedingt notwendige Cookies sorgen dafür, dass CargoScreen läuft. Mit Ihrer Einwilligung verwenden wir auch Funktions-, Analyse- und Marketing-Cookies. Sie können alle akzeptieren, alle ablehnen oder pro Kategorie auswählen. Weitere Informationen finden Sie in unserem {policy}.",
+   "policyLink": "Cookie-Richtlinie",
+   "acceptAll": "Alle akzeptieren",
+   "rejectAll": "Alle ablehnen",
+   "settings": "Cookie-Einstellungen",
+   "dialogTitle": "Cookie-Einstellungen",
+   "dialogDescription": "Wählen Sie aus, welche Kategorien von Cookies CargoScreen verwenden darf. Sie können dies jederzeit in der Fußzeile ändern. Sehen Sie sich unseren {policy} an.",
+   "alwaysOn": "Immer an",
+   "savePreferences": "Einstellungen speichern",
+   "ariaConsent": "Cookie-Zustimmung",
+   "categories": {
+    "necessary": {
+     "title": "Unbedingt erforderlich",
+     "description": "Erforderlich, um den Dienst auszuführen – Authentifizierung, Sicherheit und Speicherung Ihrer Cookie-Auswahl. Immer an."
+    },
+    "functional": {
+     "title": "Funktional",
+     "description": "Merken Sie sich Einstellungen wie Sprache und Schnittstellenoptionen."
+    },
+    "analytics": {
+     "title": "Analytics",
+     "description": "Helfen Sie uns, die Nutzung insgesamt zu verstehen, damit wir CargoScreen verbessern können."
+    },
+    "marketing": {
+     "title": "Marketing",
+     "description": "Unterstützen Sie Kampagnen und Attribution. Aus, es sei denn, Sie entscheiden sich dafür."
+    }
+   }
+  },
+  "plans": {
+   "names": {
+    "free": "Kostenlos",
+    "pro": "Pro",
+    "team": "-Team",
+    "business": "Geschäft",
+    "enterprise": "Unternehmen"
+   },
+   "taglines": {
+    "free": "Für gelegentliche Kontrollen und Erstbenutzer.",
+    "pro": "Für einen aktiven Makler- oder Speditionsschalter.",
+    "team": "Für ein kleines Compliance-Team.",
+    "business": "Für hochvolumige Vorgänge.",
+    "enterprise": "Für große Gruppen mit individuellen Bedürfnissen."
+   },
+   "ctas": {
+    "startFree": "Kostenlos starten",
+    "contactSales": "Kontaktieren Sie den Vertrieb"
+   },
+   "support": {
+    "community": "Community",
+    "standard": "Standard",
+    "priority": "Priorität",
+    "dedicated_sla": "Dediziertes SLA"
+   },
+   "api": {
+    "full": "Voll",
+    "readOnly": "Schreibgeschützt ({calls}/Monat)",
+    "calls": "{calls}/Monat",
+    "none": "—"
+   },
+   "history": {
+    "one": "1 Monat",
+    "n": "{n} Monate",
+    "unlimited": "∞"
+   },
+   "infinity": "∞",
+   "custom": "Benutzerdefiniert",
+   "mostPopular": "Am beliebtesten",
+   "annualDiscountNote": "Sparen Sie ~17 % – zwei Monate kostenlos",
+   "billedAnnually": "≈ {price}/Monat, jährliche Abrechnung",
+   "perMonth": "/Monat",
+   "perYear": "/Jahr",
+   "comingBadge": "Kommt",
+   "annualBadge": "-17%",
+   "ariaBilling": "Abrechnungszeitraum",
+   "rows": {
+    "screensPerMonth": "Vorführungen / Monat",
+    "seats": "Sitze",
+    "history": "Verlauf",
+    "batch": "Batch (Excel/CSV) Zeilen/Monat",
+    "watchlist": "Watchlist-Codes",
+    "api": "API Zugang",
+    "support": "-Unterstützung",
+    "perLegVerdict": "Routenurteil pro Abschnitt",
+    "pdfReport": "PDF Snapshot-Bericht",
+    "classification": "Beschreibung Klassifizierung Zeilen/Monat",
+    "alerts": "Änderungswarnungen",
+    "level3": "Alternative Routen (Ebene 3)",
+    "sso": "SSO",
+    "feature": "-Funktion"
+   }
+  }
+ },
+ "disclaimers": {
+  "D1": "CargoScreen ist ein Informationstool. Die Ergebnisse stellen keine Rechtsberatung dar und ersetzen nicht die Beratung durch einen qualifizierten Zoll- oder Sanktionsexperten. Die Urteile spiegeln die zum Zeitpunkt der Prüfung in CargoScreen verfügbaren Daten wider.",
+  "D2": "Dieser Warencode wurde automatisch aus einer Textbeschreibung vorgeschlagen (Konfidenz angezeigt). Eine rechtsverbindliche Einreihung erfolgt ausschließlich durch die Zollbehörden als verbindliche Zolltarifauskunft (BTI).",
+  "D3": "Die Beförderung dieser Güter auf dieser Strecke ist eingeschränkt."
+ },
+ "home": {
+  "meta": {
+   "title": "Sanktionslistenprüfung für Fracht und Export | CargoScreen",
+   "description": "Sanktionslistenprüfung und Exportkontrolle für jede Teilstrecke der Route. Zolltarifnummer, Dual-Use-Güter und EU-Sanktionen in einem Ergebnis — mit Verordnung als Beleg, für Spedition und Zoll."
+  },
+  "numbers": {
+   "daily": "Täglich",
+   "labels": {
+    "codes": "Warennummern (3 Systeme)",
+    "measures": "Erfasste Zollmaßnahmen",
+    "lists": "Sanktionslisten (USA · EU · UK · UN · CH · CA)",
+    "languages": "Oberflächensprachen",
+    "updates": "TARIC-Aktualisierungen aus offiziellen Quellen"
+   },
+   "asOf": "Daten mit Stand August 2026 · Quellen: EUR-Lex, EU TARIC (Tullverket), OFAC, UN, UK OFSI"
+  },
+  "radar": {
+   "label": "Regulatorik-Radar",
+   "tail": "— CargoScreen verfolgt das täglich für Sie."
+  },
+  "codeSystems": {
+   "title": "Ihr Code. Ihr System.",
+   "chips": [
+    "EU TARIC/CN",
+    "UKTZED (Україна)",
+    "ТН ВЕД (ЕАЭС)"
+   ],
+   "body": "Broker in Riga, Kyjiw und Almaty geben Codes in ihrer eigenen Klassifikation ein. CargoScreen findet den Code in seiner nationalen Nomenklatur — mit Beschreibungen in der Landessprache — und prüft ihn über die gemeinsame HS6-Wurzel gegen EU-Sanktionen.",
+   "note": "Nationale Zollsätze für UKTZED/EAWU stehen auf der Roadmap; das EU-Sanktions-Screening ist heute live."
+  },
+  "sources": {
+   "title": "Auf Primärquellen aufgebaut — nicht auf Zusammenfassungen.",
+   "note": "Amtsblätter und maschinenlesbare Feeds, die nach eigenen Zeitplänen aktualisiert werden."
+  },
+  "hero": {
+   "kicker": "Wissen, was Sie transportieren.",
+   "h1": "Sanktionslistenprüfung und Exportkontrolle für Spedition und Zoll",
+   "sub": "Sanktionsprüfung für Fracht auf Basis der EU-Primärquellen, Teilstrecke für Teilstrecke. Eine Warennummer kann gleichzeitig in drei Sanktionsanhängen stehen, jeweils mit anderen Bedingungen — und Bußgeld, Beschlagnahme und Standgeld treffen die Spedition, nicht den Versender. CargoScreen wandelt einen Warencode und eine Route in ein klares Urteil mit angehängter Verordnung um.",
+   "ctaPrimary": "Kostenlos starten — 7 Tage Pro",
+   "ctaSecondary": "Sehen Sie sich das Live-Urteil an ↓",
+   "ctaNote": "Voller Pro-Zugang für 7 Tage. Ohne Kreditkarte.",
+   "trustLine": "Basierend auf den Primärquellen EU TARIC und EUR-Lex · täglich aktualisiert.",
+   "heroCase": {
+    "hsCode": "0302",
+    "goods": "Gefrorener Fisch, Süßwasser",
+    "overall": "green",
+    "legs": [
+     {
+      "id": "hl1",
+      "role": "Import",
+      "from": "DE",
+      "to": "FR",
+      "verdict": "green"
+     }
+    ],
+    "reason": "Intra-EU Bewegung von gefrorenem Fisch. Keine Übereinstimmung mit den Sanktionen. Keine Ausfuhrgenehmigung erforderlich.",
+    "sourceHref": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028"
+   }
+  },
+  "oneCode": {
+   "eyebrow": "Ein Code — drei Routen",
+   "title": "Gleiche Ware. Andere Route. Anderes Urteil.",
+   "sub": "Wählen Sie ein Ziel — das Urteil ändert sich.",
+   "code": "8471 30 00",
+   "goods": "Tragbare Computer (Laptops)",
+   "origin": "Ursprung: Lettland",
+   "destinations": {
+    "de": "Deutschland",
+    "rs": "Serbien",
+    "by": "Belarus"
+   },
+   "panels": {
+    "de": {
+     "status": "Zulässig",
+     "reason": "Innergemeinschaftliche Verbringung — keine Ausfuhrbeschränkungen für diesen Code.",
+     "note": "Es gelten die üblichen Zollformalitäten."
+    },
+    "rs": {
+     "status": "Bedingt",
+     "reason": "Eine Ausfuhrgenehmigung kann erforderlich sein — für diesen Code wird eine Dual-Use-Prüfung empfohlen.",
+     "note": "Prüfen Sie die Genehmigungspflichten vor der Buchung."
+    },
+    "by": {
+     "status": "Verboten",
+     "reason": "Verboten nach EU-Verordnung 765/2006 — Laptops zählen zu den für Belarus verbotenen Gütern.",
+     "note": "Quelle: EUR-Lex, Verordnung (EU) 765/2006"
+    }
+   },
+   "disclaimer": "Illustratives Beispiel — Urteile werden je Sendung zum Prüfdatum erstellt.",
+   "cta": "Kostenlos starten"
+  },
+  "proof": {
+   "eyebrow": "Datierter Nachweis",
+   "title": "Ein Nachweis, der später standhält.",
+   "body": "Eine Zollprüfung kann Monate nach dem Versand kommen. Ihr CargoScreen-Bericht ist eine datierte Momentaufnahme: was die Vorschriften sagten, welche Quellen, welches Urteil — genau zum Tag Ihrer Prüfung.",
+   "caption": "Jede Prüfung wird zum Datum eingefroren — Gründe, Quellen, Urteile.",
+   "footnote": "Berichte bleiben in Ihrer Historie und können jederzeit erneut heruntergeladen werden.",
+   "stamp": "SNAPSHOT · 12. März 2026 · 14:32 MEZ",
+   "doc": {
+    "kicker": "Prüfbericht",
+    "reportNo": "Prüfbericht Nr. CS-2026-0312-114",
+    "routeLabel": "Route",
+    "route": "Riga (LV) → Taschkent (UZ)",
+    "thCode": "Code",
+    "thVerdict": "Urteil",
+    "thReason": "Begründung",
+    "rows": [
+     {
+      "code": "8471 30 00",
+      "verdict": "green",
+      "status": "Zulässig",
+      "reason": "Keine Ausfuhrbeschränkung für diesen Code und diese Route."
+     },
+     {
+      "code": "8537 10 91",
+      "verdict": "green",
+      "status": "Zulässig",
+      "reason": "Nicht in Anhang VII der Verordnung (EU) 833/2014 gelistet."
+     },
+     {
+      "code": "8457 10 10",
+      "verdict": "amber",
+      "status": "Bedingt",
+      "reason": "Dual-Use-Prüfung vor der Ausfuhr erforderlich."
+     }
+    ],
+    "sourcesLabel": "Quellen",
+    "sources": "EU TARIC (Stand 12.03.2026) · Verordnung (EU) 833/2014, konsolidiert 17.07.2026 · OFAC SDN (12.03.2026)",
+    "disclaimer": "Informatives Prüfergebnis. Keine Rechtsberatung. Das Urteil gibt die Quellen zum oben genannten Datum wieder."
+   },
+   "timeline": [
+    "12. März — Sendung geprüft, PDF gespeichert",
+    "20. Juni — die Zollprüfung stellt Fragen",
+    "Sie zeigen die Momentaufnahme vom 12. März — die Regeln, wie sie an diesem Tag galten"
+   ]
+  },
+  "routeMap": {
+   "title": "Jede Route erzählt eine andere Geschichte",
+   "sub": "Dieselbe Ware kann in ein Land zulässig und in ein anderes beschränkt sein. CargoScreen prüft Code und Route zusammen.",
+   "coverage": "EU-Sanktionen und TARIC-Abdeckung",
+   "hub": "Riga",
+   "mapAlt": "Beispielhafte Prüfrouten von Riga in die EU und benachbarte Märkte.",
+   "tooltipNote": "Route gegen EU-Sanktionen geprüft",
+   "tooltipNoteDualUse": "Genehmigung für Dual-Use-Güter kann erforderlich sein",
+   "statuses": {
+    "permitted": "Zulässig",
+    "conditional": "Bedingt",
+    "restricted": "Beschränkt"
+   },
+   "note": "Beispielhafte Routen — jede Sendung wird einzeln geprüft"
+  },
+  "demo": {
+   "eyebrow": "Live-Beispiele",
+   "title": "Wie sieht ein CargoScreen-Ergebnis aus?",
+   "leadIn": "Jedes CargoScreen-Ergebnis ist ein einziges Urteil — „Nicht versenden“, „Prüfung erforderlich“ oder „Freigegeben“ — verknüpft mit genau der Vorschrift, die es hervorgebracht hat. Die drei Fälle unten sind echte Screenings aus Live-Daten von EU TARIC und EUR-Lex vom 17. Juli 2026: eine Exportsperre, ein Import mit Auslauffrist und eine grüne Binnenbewegung in der EU.",
+   "subtitle": "Echte Vorführungen von CargoScreen. Wählen Sie einen Fall aus.",
+   "asOf": "Live-Daten vom 17. Juli 2026.",
+   "cases": [
+    {
+     "id": "cnc-kg",
+     "title": "CNC Bearbeitungszentrum → Kirgisistan",
+     "goods": "CNC Bearbeitungszentrum",
+     "code": "8457 10",
+     "codeLabel": "HS 8457.10",
+     "legs": [
+      {
+       "label": "Export",
+       "from": "EU",
+       "to": "KG",
+       "verdict": "red"
+      }
+     ],
+     "verdict": "red",
+     "reason": "Werkzeugmaschine ist als Artikel mit doppeltem Verwendungszweck/gemeinsamer Artikel mit hoher Priorität aufgeführt. Export nach Kirgisistan steht unter Antiumgehungsüberwachung wegen mutmaßlicher Wiederausfuhr nach Russland.",
+     "source_regulation": "Verordnung (EU) 2021/821, Anhang I (Dual-Use) · Liste gemeinsamer Güter mit hoher Priorität",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+     "wind_down": null
+    },
+    {
+     "id": "cu-ru-de",
+     "title": "Raffiniertes Kupfer → Deutschland",
+     "goods": "Raffinierte Kupferkathoden",
+     "code": "7403",
+     "codeLabel": "HS 7403",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "RU",
+       "to": "DE",
+       "verdict": "amber"
+      }
+     ],
+     "verdict": "amber",
+     "reason": "Einschränkung gilt mit einer Abwicklungsfrist für Verträge, die vor dem Stichtag abgeschlossen wurden. Einfuhr nach Übergangsbestimmungen erlaubt; dokumentarischer Nachweis des Vertragsdatums erforderlich.",
+     "source_regulation": "Verordnung (EU) 833/2014, Artikel 3g",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0833",
+     "wind_down": "Übergangsfrist für bereits bestehende Verträge."
+    },
+    {
+     "id": "fish-de-fr",
+     "title": "Gefrorener Fisch → Frankreich",
+     "goods": "Gefrorener Fisch, Süßwasser",
+     "code": "0302",
+     "codeLabel": "HS 0302",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "DE",
+       "to": "FR",
+       "verdict": "green"
+      }
+     ],
+     "verdict": "green",
+     "reason": "Intra-EU-Bewegung. Keine Zölle, keine Sanktionen, keine Ausfuhrgenehmigung erforderlich.",
+     "source_regulation": "TFEU Art.-Nr. 28 (freier Warenverkehr innerhalb der Zollunion)",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028",
+     "wind_down": null
+    }
+   ]
+  },
+  "how": {
+   "title": "Wie prüft CargoScreen eine Sendung?",
+   "leadIn": "Sie geben CargoScreen einen TARIC-Code oder eine Warenbeschreibung und eine Route; das System liefert ein Urteil je Teilstrecke — Export, Transit, Import —, zitiert die Vorschrift hinter jeder Entscheidung und friert die Antwort als datierten PDF-Snapshot ein. Drei Schritte, fünf Sekunden und ein belastbarer Nachweis am Tag der Verladung.",
+   "steps": [
+    {
+     "t": "Code und Route eingeben",
+     "d": "Ein TARIC-, UKTZED- oder TN VED-Code – oder eine Produktbeschreibung – plus Herkunft, Transit und Bestimmungsort."
+    },
+    {
+     "t": "Holen Sie sich ein Urteil pro Bein",
+     "d": "Export vom Ursprungsort, jede Transitstrecke, Import zum Zielort – jeweils geprüft anhand seiner eigenen Regelebene. Sie sehen genau, wo das Problem liegt."
+    },
+    {
+     "t": "Bewahren Sie den Beweis auf",
+     "d": "Jedem Urteil liegen die Quellverordnung und ein datiertes PDF-Schnappschuss bei – was in der Regel am Tag des Versands stand."
+    }
+   ],
+   "snapshotHint": "Dieser Schnappschuss dient Ihrer Verteidigung, wenn der Zoll Monate später eine Anfrage stellt."
+  },
+  "capabilities": {
+   "eyebrow": "Was Sie tun können",
+   "title": "Ein Tool für die gesamte Frage – Waren, Route und Parteien.",
+   "sub": "Keine Codesuche. Eine Antwort auf die Frage „Kann dieser Deal zustande kommen?“ mit der beigefügten Verordnung.",
+   "items": [
+    {
+     "id": "screening",
+     "t": "Code + Routenüberprüfung",
+     "d": "Geben Sie einen Code und eine Route ein – Sie erhalten ein Urteil pro Strecke: Export, Transit, Import, jeweils einzeln geprüft."
+    },
+    {
+     "id": "smart-check",
+     "t": "Smart Screening aus Klartext",
+     "d": "Fügen Sie die E-Mail eines Kunden oder eine lose Produktliste ein – das System ruft die Waren und die Route ab und gibt ein Urteil zurück."
+    },
+    {
+     "id": "batch",
+     "t": "Überprüfen Sie ein gesamtes Manifest",
+     "d": "Laden Sie ein Excel oder CSV so wie es ist hoch – CargoScreen findet die Codes, überprüft jede Zeile und markiert die problematischen Elemente."
+    },
+    {
+     "id": "counterparty",
+     "t": "Überprüfen Sie die Parteien, nicht nur die Waren",
+     "d": "Optional können Versender, Empfänger und Endbenutzer gegen 13 offizielle Denied-Party-Listen geprüft werden, inkl. US BIS Entity List."
+    },
+    {
+     "id": "snapshot",
+     "t": "Ein datiertes PDF, das Sie verteidigen können",
+     "d": "Jeder Prüfung wird als Momentaufnahme des Tages gespeichert – ein Nachweis der Sorgfaltspflicht, wenn der Zoll Monate später danach fragt."
+    },
+    {
+     "id": "data",
+     "t": "Primärquellen, täglich aktualisiert",
+     "d": "Basierend auf EU TARIC und den konsolidierten EUR-Lex-Sanktionstexten – keine gebrauchten Aggregatoren."
+    },
+    {
+     "id": "watchlist",
+     "t": "Codes beobachten, Alarm bei Regeländerungen",
+     "d": "Setzen Sie Codes auf eine Beobachtungsliste und erhalten Sie eine E-Mail, wenn sich eine Maßnahme oder Sanktion dazu ändert — Sie erfahren vom neuen Paket vor Ihrem Kunden."
+    },
+    {
+     "id": "dual-use",
+     "t": "Dual-Use — anhand von Parametern",
+     "d": "Beantworten Sie einen kurzen Fragebogen zum Artikel — oder lassen Sie CargoScreen ihn aus einem Datenblatt vorbefüllen — um zu sehen, ob er unter eine Kontrollposition fällt."
+    },
+    {
+     "id": "uk-goods",
+     "t": "UK-Sanktionen auf GB-Abschnitten",
+     "d": "Routen über Großbritannien werden nach den britischen Russland- und Belarus-Sanktionsregimen geprüft, mit Links zu legislation.gov.uk — nicht nur das EU-Bild."
+    }
+   ],
+   "cta": "Sehen Sie alles, was CargoScreen macht →"
+  },
+  "why": {
+   "title": "Warum reichen TARIC-Portal oder Berater nicht aus?",
+   "leadIn": "Tarifportale, Berater und Tabellen lösen jeweils nur einen Teil der Frage und überlassen den Rest Ihnen. CargoScreen macht aus TARIC-Daten, Sanktionsanhängen und Dual-Use-Listen ein einziges Urteil — schneller als ein Zollanwalt, aktuell mit dem letzten Sanktionspaket und günstiger als eine veraltete interne Tabelle.",
+   "columns": [
+    {
+     "t": "Ein Tarifbrowser",
+     "d": "Nationale TARIC-Portale zeigen Ihnen Maßnahmen – aber kein Urteil, und sie kennen keine Sanktionsanhänge. Sie lesen selbst noch drei Verordnungen."
+    },
+    {
+     "t": "Ein Berater",
+     "d": "Eine Stunde Zollanwalt kostet 150–300 € und dauert Tage. Eine Vorführung dauert fünf Sekunden und zitiert dieselben Primärquellen."
+    },
+    {
+     "t": "Eine Tabelle",
+     "d": "Ihre Compliance-Liste ist an dem Tag veraltet, an dem das nächste Sanktionspaket eintrifft. Unsere Updates werden täglich aktualisiert und für jedes Paket neu herausgegeben."
+    }
+   ]
+  },
+  "trust": {
+   "title": "Woher stammen die Daten von CargoScreen?",
+   "leadIn": "CargoScreen liest direkt aus der EU-TARIC-Distribution und den konsolidierten EUR-Lex-Sanktionstexten — denselben Primärquellen, die auch eine Zollbehörde nutzt. 785.867 Maßnahmen auf 34.075 Codes werden täglich aktualisiert, und jedes Urteil auf der Seite ist mit einer Fußnote auf die konkrete Vorschrift versehen, nicht auf einen Zweitverwerter.",
+   "stats": [
+    {
+     "k": "EU-27 · TARIC",
+     "v": "Jede Zollmaßnahme EU, alle 27 Mitgliedsstaaten."
+    },
+    {
+     "k": "785.867 Maße · 34.075 Codes",
+     "v": "Das vollständige EU-Bild der Tarife und Nichttarife – Zölle, Antidumping, Quoten, CBAM, Lizenzen und Verbote."
+    },
+    {
+     "k": "Täglich aktualisiert",
+     "v": "Jeden Tag aus der offiziellen EU-Distribution entnommen – nie ein veraltetes Urteil am Tag der Auslieferung."
+    },
+    {
+     "k": "EUR-Lex 833/2014 & 765/2006",
+     "v": "Sanktionsanhänge, analysiert aus den konsolidierten Rechtstexten, plus Common High Priority List."
+    },
+    {
+     "k": "Jedes Urteil gibt seine Quelle an",
+     "v": "Kein Urteil ohne die Regelung dahinter."
+    },
+    {
+     "k": "Prüfprotokoll für jede Prüfung",
+     "v": "Jede Vorführung wird als datierter Schnappschuss gespeichert."
+    }
+   ],
+   "packages": "Aktuelle EU-Sanktionspakete enthalten. Wenn ein neues Paket eintrifft, werden unsere Anhänge neu herausgegeben – nicht von Hand gepatcht.",
+   "cta": "Siehe unsere Datenquellen →"
+  },
+  "snapshot": {
+   "title": "Das Urteil, eingefroren am Tag des Versands.",
+   "body": "Der Zoll kann eine Sendung Monate nach dem Transport befragen. CargoScreen zeichnet jede Vorführung als datierte Momentaufnahme auf: den Code, die Route, das Urteil und die genaue Regel, die an diesem Tag galt. Wenn die Frage kommt, zeigen Sie die Aufzeichnung – nicht Ihr Gedächtnis.",
+   "caption": "Einen vertretbaren Audit-Trail bietet Ihnen kein manueller Prozess.",
+   "badgeDate": "vom 17. Juli 2026",
+   "pdfLabel": "Snapshot · PDF",
+   "rows": [
+    {
+     "k": "HS-Code",
+     "v": "8457 10"
+    },
+    {
+     "k": "Route",
+     "v": "EU → KG"
+    },
+    {
+     "k": "Urteil",
+     "v": "Nicht versenden – eingeschränkt"
+    },
+    {
+     "k": "Quelle",
+     "v": "-Reg. (EU) 2021/821 · Anhang I"
+    },
+    {
+     "k": "Geprüft am",
+     "v": "17. Juli 2026, 09:14 UTC"
+    }
+   ]
+  },
+  "who": {
+   "title": "Wer nutzt CargoScreen täglich?",
+   "leadIn": "CargoScreen ist für die Menschen gebaut, die Zollanmeldungen unterschreiben, LKWs buchen und dem Prüfer Rede und Antwort stehen. Zollagenten, Spediteure und interne Compliance-Teams nutzen es, um Waren, Routen und Vertragspartner vor dem Versand zu prüfen — mit einem datierten PDF für die Akte.",
+   "segments": [
+    {
+     "role": "Zollagenten",
+     "pain": "Die Haftung ergibt sich aus der von Ihnen unterzeichneten Erklärung.",
+     "win": "Ein vertretbares Urteil und ein PDF für die Datei, in Sekunden.",
+     "href": "/for/customs-brokers"
+    },
+    {
+     "role": "Spediteure",
+     "pain": "Sie tragen es, Sie zahlen die Strafe.",
+     "win": "Überprüfen Sie die Fracht, bevor Sie sie annehmen.",
+     "href": "/for/freight-forwarders"
+    },
+    {
+     "role": "Compliance-Teams",
+     "pain": "Das manuelle Lesen von EUR-Lex skaliert nicht.",
+     "win": "Einzelabschnitts-Screening mit Quellen und Prüfpfad.",
+     "href": "/for/compliance-teams"
+    }
+   ]
+  },
+  "pricing": {
+   "title": "Einfache Preisgestaltung. Schwerwiegender Nachteil, wenn Sie den Prüfung überspringen.",
+   "monthly": "Monatlich",
+   "annual": "Jährlich",
+   "anchor": "Eine Stunde eines Zollanwalts kostet 150–300 €. Eine beschlagnahmte Sendung umfasst Zehntausende. Sieben Tage Pro — kostenlos und ohne Karte.",
+   "compareAll": "Alle Funktionen vergleichen →"
+  },
+  "faq": {
+   "title": "Klare Antworten.",
+   "items": [
+    {
+     "id": "legal",
+     "q": "Ist das eine Rechtsberatung?",
+     "a": "Nr. CargoScreen ist ein Informationstool und ersetzt nicht einen qualifizierten Zoll- oder Sanktionsexperten.",
+     "withD1": true
+    },
+    {
+     "id": "data",
+     "q": "Woher kommen die Daten?",
+     "a": "EU TARIC über die offizielle Tagesverteilung und Sanktionsanhänge aus den konsolidierten EUR-Lex-Texten der Verordnungen 833/2014 und 765/2006 sowie Common High Priority List. Täglich aktualisiert."
+    },
+    {
+     "id": "codes",
+     "q": "Decken Sie ukrainische und EAEU-Codes ab?",
+     "a": "CargoScreen deckt EU TARIC/CN, die ukrainische UKTZED und die EAWU TN VED (RU·BY·KZ·KG·AM) Warennummern ab — geben Sie Ihren Code in Ihrem eigenen System ein — sowie britische Sanktionsmaßnahmen für Warenlieferungen auf Großbritannien-Abschnitten (UK Russia & Belarus Sanctions Regulations)."
+    },
+    {
+     "id": "alt-route",
+     "q": "Können Sie eine alternative Route vorschlagen?",
+     "a": "Nur wenn eine Beschränkung spezifisch für eine Transitstrecke ist und die Waren legal durchgehend sind. Bei verbotenen Gütern niemals."
+    },
+    {
+     "id": "ru-companies",
+     "q": "Betreuen Sie in Russland registrierte Unternehmen?",
+     "a": "Nr."
+    },
+    {
+     "id": "confidential",
+     "q": "Sind meine Screening-Daten vertraulich?",
+     "a": "Ihre Prüfungen gehören Ihnen. Wir verkaufen oder teilen sie nicht."
+    }
+   ]
+  },
+  "finalCta": {
+   "slogan": "Die Haftung liegt bei Ihnen. Die Antwort ist hier.",
+   "primary": "Kostenlos starten — 7 Tage Pro",
+   "secondary": "Sprechen Sie mit uns"
+  }
+ },
+ "pricing": {
+  "meta": {
+   "title": "CargoScreen Preise – Sanktionen und Tarifprüfungspläne",
+   "description": "Transparente EU-Preise. Kostenloser Plan, keine Karte erforderlich. Höhere Stufen sorgen für mehr Volumen, Automatisierung und API. Jeder Plan basiert auf denselben Primärquellendaten."
+  },
+  "h1": "Preisgestaltung, die weniger kostet als eine beschlagnahmte Sendung.",
+  "sub": "Jeder Plan basiert auf denselben Primärquellendaten. Höhere Stufen sorgen für mehr Volumen, Automatisierung und API.",
+  "anchor": "Eine Stunde eines Zollanwalts kostet 150–300 €. Eine beschlagnahmte Sendung umfasst Zehntausende. Sieben Tage Pro — kostenlos und ohne Karte.",
+  "monthly": "Monatlich",
+  "annual": "Jährlich",
+  "compareTitle": "Vergleichen Sie alle Funktionen",
+  "compareSub": "Das Gesamtbild – alles, was in jedem Plan enthalten ist, nebeneinander.",
+  "columns": {
+   "feature": "-Funktion",
+   "coming": "kommt"
+  },
+  "billingFaq": {
+   "title": "Fragen zur Abrechnung",
+   "items": [
+    {
+     "id": "vat",
+     "q": "Sind Preise mit oder ohne VAT?",
+     "a": "Preise exklusive VAT. Bei EU registrierte Unternehmen werden gegebenenfalls im Rahmen des Reverse-Charge-Mechanismus belastet."
+    },
+    {
+     "id": "pay",
+     "q": "Wie bezahle ich?",
+     "a": "-Karte und SEPA-Lastschrift. Die Abrechnung erfolgt monatlich oder jährlich – jährlich sparen Sie zwei Monate."
+    },
+    {
+     "id": "cancel",
+     "q": "Kann ich jederzeit kündigen?",
+     "a": "Ja. Sie behalten den Zugriff bis zum Ende des bezahlten Zeitraums."
+    },
+    {
+     "id": "limit",
+     "q": "Was passiert, wenn ich ein Limit erreiche?",
+     "a": "Sie werden zum Upgrade aufgefordert. Wir erheben keine überraschenden Überschreitungsgebühren."
+    }
+   ]
+  }
+ },
+ "data": {
+  "meta": {
+   "title": "CargoScreen-Datenquellen – EU TARIC und EUR-Lex Sanktionen",
+   "description": "Jedes CargoScreen-Urteil geht auf eine Primärquelle zurück: EU TARIC tägliche Verteilung, EUR-Lex konsolidierte Sanktionstexte und Common High Priority List."
+  },
+  "h1": "Jedes Urteil geht auf eine Primärquelle zurück.",
+  "sub": "Keine Aggregatoren, keine „informativen“ Drittanbieterlisten hinter einem Urteil. CargoScreen baut direkt auf den offiziellen EU-Daten und Gesetzestexten auf – und das steht auch bei jeder Vorführung.",
+  "coverageTitle": "Was wir heute behandeln",
+  "layers": [
+   {
+    "id": "taric",
+    "title": "Tarif & Maßnahmen (EU-27)",
+    "body": "Das vollständige TARIC-Bild aus der offiziellen EU-Tagesverteilung: Zölle, Antidumping, Quoten, CBAM, Lizenzen, Verbote. {measures} misst über die Warennummern {codes} hinweg.",
+    "measures": "785,867",
+    "codes": "34,075",
+    "coming": false
+   },
+   {
+    "id": "sanctions",
+    "title": "Sanktionsanhänge",
+    "body": "Aus den konsolidierten EUR-Lex-Texten der Verordnungen (EU) 833/2014 und 765/2006 geparst, mit Common High Priority List – Import-, Export- und Transitbeschränkungen, mit Abwicklungszeiträumen und -stufen.",
+    "coming": false
+   },
+   {
+    "id": "parties",
+    "title": "Sanktionierte Parteien",
+    "body": "Screening gegen 13 offizielle Denied-Party-Listen — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred und Nonproliferation, EU, UK OFSI, UN, Swiss SECO und Canadian SEMA.",
+    "coming": true
+   }
+  ],
+  "cadenceTitle": "Aktualisierungsrhythmus",
+  "cadence": "Tarif- und Messdaten werden täglich aus der offiziellen EU-Distribution aktualisiert. Sanktionsanhänge werden auf jedem EU-Sanktionspaket neu herausgegeben – nicht von Hand gepatcht. Jedes Screening wird mit dem Datum versehen, an dem die Daten aktuell waren.",
+  "roadmapTitle": "Auf der Roadmap\nAuf der Roadmap stehen die ukrainischen",
+  "roadmap": "-Nomenklaturen UKTZED und EAEU TN VED, nationale Steuerebenen und zusätzliche Sanktionslisten. Wir fügen Quellen nur dann hinzu, wenn wir sie in einer primären Regelung verankern können.",
+  "methodTitle": "Methodik",
+  "method": "Wenn eine Quelle nur ein sekundärer Aggregator ist, verwenden wir sie für Gegenprüfungen – niemals als Grundlage für ein Urteil. In jedem Urteil wird die Verordnung selbst zitiert.",
+  "ctaPrimary": "Sehen Sie es in Aktion",
+  "ctaSecondary": "Kostenlos starten"
+ },
+ "contact": {
+  "meta": {
+   "title": "Kontaktieren Sie CargoScreen",
+   "description": "Sprechen Sie mit dem CargoScreen-Team über Abdeckung, Enterprise-Bedingungen oder ein Pilotprojekt."
+  },
+  "h1": "Sprechen Sie mit uns.",
+  "sub": "Fragen zum Versicherungsschutz, zu den Enterprise-Bedingungen oder zu einem Pilotprojekt – wir melden uns bei Ihnen.",
+  "enterprise": "Auf der Suche nach einem Unternehmen? Geben Sie Ihre Bände an und wir bereiten die Konditionen vor.",
+  "form": {
+   "name": "Name",
+   "company": "Unternehmen",
+   "email": "Geschäftliche E-Mail",
+   "role": "Rolle",
+   "roles": [
+    "Zollagent",
+    "Spediteur",
+    "-Konformität",
+    "Träger",
+    "Sonstiges"
+   ],
+   "message": "Nachricht",
+   "submit": "Nachricht senden",
+   "submitting": "Wird gesendet…",
+   "success": "Vielen Dank – wir werden uns unter der von Ihnen angegebenen Adresse mit Ihnen in Verbindung setzen.",
+   "successTitle": "Nachricht gesendet",
+   "sendAnother": "Senden Sie eine weitere Nachricht",
+   "error": "Etwas ist schief gelaufen. Bitte versuchen Sie es erneut oder senden Sie uns direkt eine E-Mail.",
+   "errorTitle": "Nachricht konnte nicht gesendet werden",
+   "rateLimitedTitle": "Zu viele Anfragen",
+   "rateLimited": "Sie haben zu viele Nachrichten gesendet. Bitte versuchen Sie es in einigen Minuten erneut.",
+   "required": "Erforderlich",
+   "invalidEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+   "tooShort": "Bitte fügen Sie etwas mehr Details hinzu (mindestens 10 Zeichen).",
+   "tooLong": "Bitte bewahren Sie es unter den Zeichen {max} auf.",
+   "fixErrors": "Bitte korrigieren Sie die hervorgehobenen Felder.",
+   "charCount": "{count}/{max}"
+  },
+  "detailsTitle": "Firmendetails"
+ },
+ "legal": {
+  "common": {
+   "lastUpdatedLabel": "Letzte Aktualisierung",
+   "draftNotice": "-Entwurf – Prüfung durch Eigentümer und Rechtsbeistand ausstehend. Kein Ersatz für professionelle Beratung.",
+   "tocLabel": "Inhalt"
+  },
+  "disclaimer": {
+   "meta": {
+    "title": "Haftungsausschluss – CargoScreen",
+    "description": "Vollständiger Haftungsausschluss für CargoScreen: Informationstool, keine Rechtsberatung, keine verbindliche Klassifizierung."
+   },
+   "h1": "Vollständiger Haftungsausschluss",
+   "sections": [
+    {
+     "id": "informational",
+     "h": "Informationstool",
+     "p": "CargoScreen bietet Informationsprüfungen auf der Grundlage öffentlicher Regulierungsdaten. Sie erlässt keine verbindlichen Tarifeinreihungen, Zollbescheide oder Rechtsgutachten. Eine verbindliche Einreihung erfolgt ausschließlich durch die Zollbehörden als verbindliche Zolltarifauskunft (BTI)."
+    },
+    {
+     "id": "as-of",
+     "h": "Daten zum Zeitpunkt der Prüfung",
+     "p": "Urteile spiegeln die in CargoScreen zum Zeitpunkt der Prüfung verfügbaren Daten wider und können sich aufgrund geänderter Vorschriften ändern. Benutzer bleiben für ihre eigenen Compliance-Entscheidungen verantwortlich."
+    },
+    {
+     "id": "no-circumvention",
+     "h": "Keine Umgehungsempfehlung",
+     "p": "Wenn die Beförderung von Gütern auf einer Route eingeschränkt ist, gibt CargoScreen die Einschränkung an und schlägt keine Umgehungsmöglichkeiten vor."
+    }
+   ]
+  },
+  "privacy": {
+   "meta": {
+    "title": "Datenschutzrichtlinie – CargoScreen",
+    "description": "Wie CargoScreen mit personenbezogenen Daten gemäß GDPR umgeht. Verantwortlicher, Zwecke, Auftragsverarbeiter, Rechte."
+   },
+   "h1": "Datenschutzrichtlinie",
+   "intro": "In dieser Richtlinie wird erläutert, wie CargoScreen personenbezogene Daten erhebt und verarbeitet. Wir sind der Datenverantwortliche für die Informationen, die Sie bei der Nutzung des Dienstes bereitstellen.",
+   "sections": [
+    {
+     "id": "controller",
+     "h": "-Controller",
+     "p": "Der Controller ist {legalEntity}, Reģ.nr. {regNr}, {address}. Bei Datenschutzanfragen wenden Sie sich bitte an {privacyEmail}."
+    },
+    {
+     "id": "collect",
+     "h": "Was wir sammeln",
+     "p": "Kontodaten (E-Mail, Name, Unternehmen), Überprüfungseingaben und -ausgaben (zur Historie und Prüfung aufbewahrt), von Stripe verarbeitete Rechnungsdaten (wir speichern keine Kartennummern), technische Protokolle und Cookies, wie in der Cookie-Richtlinie beschrieben."
+    },
+    {
+     "id": "why",
+     "h": "Warum wir es verarbeiten (Rechtsgrundlage)",
+     "p": "Bereitstellung der Dienstleistung (Vertrag), Sicherheit und Prüfung (berechtigtes Interesse), Rechnungsstellung und Steuerunterlagen (gesetzliche Verpflichtung) sowie Marketing nur mit Zustimmung."
+    },
+    {
+     "id": "processors",
+     "h": "-Prozessoren",
+     "p": "Stripe (Zahlungen), Hetzner (Hosting, EU), ein Anbieter für Transaktions-E-Mails sowie — ausschließlich mit Ihrer Einwilligung — Google (Google Analytics) und Meta (Meta Pixel). Diese Liste wird geprüft und vom Inhaber finalisiert."
+    },
+    {
+     "id": "location",
+     "h": "Datenspeicherung und -speicherung",
+     "p": "Daten werden im EU gespeichert. Überprüfungsaufzeichnungen und Kontodaten werden aufbewahrt, solange Ihr Konto aktiv ist, und für Prüfzeiträume danach, und dann gelöscht."
+    },
+    {
+     "id": "rights",
+     "h": "Ihre Rechte",
+     "p": "Sie haben das Recht, auf Ihre Daten zuzugreifen, diese zu korrigieren, zu löschen und zu übertragen, der Verarbeitung zu widersprechen und eine Beschwerde bei der lettischen Datenschutzbehörde (Datu valsts inspekcija) einzureichen."
+    },
+    {
+     "id": "transfers",
+     "h": "Internationale Überweisungen",
+     "p": "Wenn sich ein Auftragsverarbeiter außerhalb des EU/EWR befindet, unterliegen Übertragungen den Standardvertragsklauseln."
+    },
+    {
+     "id": "changes",
+     "h": "Änderungen an dieser Richtlinie",
+     "p": "Wir können diese Richtlinie aktualisieren. Wesentliche Änderungen werden den Kontoinhabern mitgeteilt."
+    }
+   ]
+  },
+  "terms": {
+   "meta": {
+    "title": "Nutzungsbedingungen – CargoScreen",
+    "description": "Nutzungsbedingungen für CargoScreen. Informationstool, keine Rechtsberatung."
+   },
+   "h1": "Nutzungsbedingungen",
+   "intro": "Diese Bedingungen regeln die Nutzung von CargoScreen. Indem Sie ein Konto erstellen oder den Dienst nutzen, akzeptieren Sie diese.",
+   "sections": [
+    {
+     "id": "definitions",
+     "h": "Definitionen",
+     "p": "„CargoScreen“, „wir“, „uns“ bedeuten {legalEntity}, Reģ.nr. {regNr}. „Sie“ bezeichnet den Kontoinhaber oder seine Organisation. „Dienst“ bezeichnet die CargoScreen-Webanwendung und zugehörige APIs."
+    },
+    {
+     "id": "service",
+     "h": "Beschreibung des Dienstes",
+     "p": "CargoScreen ist ein informatives Compliance-Tool, das Urteile zu Warencodes und Versandwegen anhand der Tarif- und Sanktionsregeln von EU zurückgibt. Es handelt sich nicht um eine Rechtsberatung und ersetzt nicht die Beratung durch einen qualifizierten Zoll- oder Sanktionsexperten."
+    },
+    {
+     "id": "accounts",
+     "h": "Konten",
+     "p": "Sie sind für die Sicherheit der Kontoanmeldeinformationen und für die Aktivitäten unter Ihrem Konto verantwortlich."
+    },
+    {
+     "id": "billing",
+     "h": "Pläne, Abrechnung und Stornierung",
+     "p": "Die Preise werden auf der Preisseite angezeigt und schließen VAT aus. Die Zahlungsabwicklung erfolgt über Stripe. Sie können einen kostenpflichtigen Plan jederzeit kündigen und den Zugriff bis zum Ende des bezahlten Zeitraums behalten. Rückerstattungen werden von Fall zu Fall gemäß dem EU-Verbraucherrecht, sofern anwendbar, gehandhabt."
+    },
+    {
+     "id": "acceptable-use",
+     "h": "Akzeptable Verwendung",
+     "p": "Sie dürfen den Dienst nicht dazu nutzen, Sanktionen oder Exportkontrollen zu planen, zu erleichtern oder zu umgehen. Automatisiertes Scraping und Reverse Engineering sind verboten."
+    },
+    {
+     "id": "ru",
+     "h": "In der Russischen Föderation registrierte Unternehmen",
+     "p": "CargoScreen wird nicht für in der Russischen Föderation registrierte Unternehmen angeboten."
+    },
+    {
+     "id": "liability",
+     "h": "Haftungsbeschränkung",
+     "p": "Urteile dienen der Information. Die endgültigen Klassifizierungs- und Compliance-Entscheidungen liegen bei Ihnen. Soweit gesetzlich zulässig, haften wir nicht für indirekte Schäden oder Folgeschäden, die sich aus dem Vertrauen auf den Dienst ergeben."
+    },
+    {
+     "id": "ip",
+     "h": "Geistiges Eigentum",
+     "p": "Die CargoScreen-Software, die Marke und der Inhalt sind Eigentum von uns oder unseren Lizenzgebern. Sie behalten sich die Rechte an den von Ihnen eingegebenen Daten vor."
+    },
+    {
+     "id": "termination",
+     "h": "Kündigung",
+     "p": "Wir können Konten sperren oder kündigen, die gegen diese Bedingungen oder geltendes Recht verstoßen."
+    },
+    {
+     "id": "law",
+     "h": "Geltendes Recht",
+     "p": "Diese Bedingungen unterliegen den Gesetzen Lettlands und dem geltenden EU-Recht."
+    },
+    {
+     "id": "changes",
+     "h": "Änderungen",
+     "p": "Wir können diese Bedingungen aktualisieren. Wesentliche Änderungen werden den Kontoinhabern vorab mitgeteilt."
+    }
+   ]
+  },
+  "cookies": {
+   "meta": {
+    "title": "Cookie-Richtlinie – CargoScreen",
+    "description": "CargoScreen verwendet nur unbedingt erforderliche Cookies. Derzeit keine Werbe- oder Analyse-Cookies."
+   },
+   "h1": "Cookie-Richtlinie",
+   "intro": "CargoScreen verwendet unbedingt erforderliche Cookies für den Betrieb der Website. Mit Ihrer Einwilligung setzen wir zusätzlich funktionale, Analyse- und Marketing-Cookies ein. Sie können alle akzeptieren, alle ablehnen oder je Kategorie entscheiden — und Ihre Wahl jederzeit über „Cookie-Einstellungen“ im Footer ändern.",
+   "whatWeUse": "Analyse: Google Analytics — wird erst nach Einwilligung in die Kategorie Analyse geladen. Marketing: Meta Pixel — erst nach Einwilligung in die Kategorie Marketing. Bei Ablehnung oder späterem Widerruf werden sie nicht geladen und die von ihnen gesetzten Cookies gelöscht."
+  }
+ },
+ "segments": {
+  "customsBrokers": {
+   "meta": {
+    "title": "CargoScreen für Zollagenten – prüfen Sie, bevor Sie unterschreiben",
+    "description": "Die Haftung ergibt sich aus der von Ihnen unterzeichneten Erklärung. Erhalten Sie in Sekundenschnelle ein Urteil pro Abschnitt mit der beigefügten Quellverordnung und einem datierten PDF für die Datei."
+   },
+   "h1": "Prüfen, bevor Sie die Anmeldung unterschreiben.",
+   "heroSub": "Die Haftung liegt bei der Erklärung, die Sie unterzeichnen – nicht bei dem Kunden, der Ihnen den Code ausgehändigt hat. CargoScreen verwandelt einen Warencode und eine Route in ein vertretbares Urteil mit der beigefügten Verordnung.",
+   "ctaPrimary": "Kostenlos starten — 7 Tage Pro",
+   "ctaSecondary": "Sehen Sie sich das Live-Urteil an ↓",
+   "problem": {
+    "title": "Ihr Problem",
+    "lead": "Die Gefährdung liegt beim Broker, und die Tools, über die Sie verfügen, sind nicht für Sanktionen ausgelegt.",
+    "bullets": [
+     "Stille Sanktionsanhänge über dem Tarif – ein HS-Code, drei Vorschriften.",
+     "Manuelles Auslesen EUR-Lex für jeden umstrittenen Code unter Zeitdruck.",
+     "Kein Beweis dafür, was in der Regel am Tag der Zollabfertigung stand, wenn der Zoll Monate später danach fragt."
+    ]
+   },
+   "fit": {
+    "title": "Wie CargoScreen zu Ihrem Workflow passt",
+    "steps": [
+     {
+      "t": "Fügen Sie den Code und die Route ein",
+      "d": "HS/CN Code und Herkunft, Transit, Bestimmungsort – so wie es auf Ihrer Erklärung steht."
+     },
+     {
+      "t": "Erhalten Sie ein vertretbares Urteil",
+      "d": "Grün, bedingt oder Stopp – mit der zitierten Regelung und allen aufgetauchten Abwicklungsbedingungen."
+     },
+     {
+      "t": "Hängen Sie PDF an die Datei an",
+      "d": "Ein datierter Schnappschuss des Prüfungen wird im Kundenordner abgelegt. Wenn der Zoll noch einmal vorbeikommt, haben Sie die Akte."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Ein echter Fall – raffiniertes Kupfer aus Russland",
+    "caseId": "cu-ru-de",
+    "note": "CargoScreen zeigt die Abwicklungsklausel und die Artikelnummer an. Sie können entscheiden, verteidigen und dokumentieren – auf einem Prüfung."
+   },
+   "plan": {
+    "title": "Richtige Größe für einen Maklertisch",
+    "recommended": "pro",
+    "note": "Pro deckt einen aktiven Schreibtisch ab. Wechseln Sie zum Team, wenn Sie den Audit-Trail mit Kollegen teilen."
+   },
+   "finalCta": {
+    "title": "Unterzeichnen Sie die Erklärung, die Sie verteidigen können.",
+    "sub": "Kostenlos starten — ohne Karte, sieben Tage voller Pro-Zugang, jedes Ergebnis mit PDF-Nachweis."
+   }
+  },
+  "freightForwarders": {
+   "meta": {
+    "title": "CargoScreen für Spediteure – wissen Sie es, bevor Sie annehmen",
+    "description": "Sie tragen es, Sie zahlen die Strafe. Überprüfen Sie jeden Streckenabschnitt auf Sanktionen und TARIC, bevor Sie die Buchung bestätigen."
+   },
+   "h1": "Wissen Sie, was Sie mit sich führen, bevor Sie es annehmen.",
+   "heroSub": "Die Geldbuße, die Beschlagnahme und das Liegegeld landen beim Spediteur – der Versender geht. CargoScreen prüft jeden Streckenabschnitt, bevor Sie die Buchung unterschreiben.",
+   "ctaPrimary": "Kostenlos starten — 7 Tage Pro",
+   "ctaSecondary": "Sehen Sie sich das Live-Urteil an ↓",
+   "problem": {
+    "title": "Ihr Problem",
+    "lead": "Bei der Fracht werden Sanktionen zu Kosten.",
+    "bullets": [
+     "Strafen, Beschlagnahmen, Liegegelder und sekundäre Sanktionen gehen zu Lasten des Spediteurs.",
+     "Ostkorridore sind Transitfallen: legal an den Endpunkten, eingeschränkt auf der Mittelstrecke.",
+     "Ein HS-Code kann in drei Anhängen gleichzeitig stehen – Sie sehen ihn erst, wenn es zu spät ist."
+    ]
+   },
+   "fit": {
+    "title": "Wie CargoScreen zu Ihrem Workflow passt",
+    "steps": [
+     {
+      "t": "Prüfung bei der Buchung",
+      "d": "Geben Sie vor der Bestätigung den Code und die vollständige Route ein – Herkunftsort, jedes Transitland, Ziel."
+     },
+     {
+      "t": "Sehen Sie, welches Bein bricht",
+      "d": "Urteile pro Bein zeigen genau, wo die Einschränkung greift – keine pauschale Antwort."
+     },
+     {
+      "t": "Speichern Sie den Snapshot",
+      "d": "Jeder Prüfung wird mit dem Datum und der Quellenangabe gespeichert. Ihre Verteidigung, falls es später zur Sprache kommt."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Ein echter Fall – Bearbeitungszentrum CNC nach Kirgisistan",
+    "caseId": "cnc-kg",
+    "note": "Dual-Use-Artikel, Common High Priority List, Anti-Umgehungsüberwachung am Bestimmungsort. CargoScreen gibt die Einschränkung an – und hört dort auf."
+   },
+   "plan": {
+    "title": "Gebaut für einen Operationstisch",
+    "recommended": "team",
+    "note": "Team passt in einen kleinen Betriebsschalter, der einen gemeinsamen Verlauf und Änderungswarnungen benötigt."
+   },
+   "finalCta": {
+    "title": "Überprüfen Sie die Fracht, bevor Sie sie annehmen.",
+    "sub": "Jede Etappe, jede Regelung, ein Urteil – bevor die Buchung bestätigt wird."
+   }
+  },
+  "complianceTeams": {
+   "meta": {
+    "title": "CargoScreen für Compliance-Teams – Überprüfung pro Zweig mit Quellen",
+    "description": "Das manuelle Lesen von EUR-Lex skaliert nicht. Einzelprüfung anhand von Primärquellen mit einem datierten Prüfprotokoll für jede Prüfung."
+   },
+   "h1": "Einzeluntersuchung mit beigefügter Verordnung.",
+   "heroSub": "Das manuelle Lesen von EUR-Lex lässt sich nicht skalieren und eine Tabelle wird beim nächsten Paket veraltet. CargoScreen ist Ihre täglich aktualisierte Screening-Ebene mit einem echten Audit-Trail.",
+   "ctaPrimary": "Kostenlos starten — 7 Tage Pro",
+   "ctaSecondary": "Sehen Sie sich ein Live-Urteil an ↓",
+   "problem": {
+    "title": "Ihr Problem",
+    "lead": "Die Antwort liegt in der unternehmensinternen Compliance – und dafür gibt es kein spezielles Tool.",
+    "bullets": [
+     "Manuelle Überwachung jedes neuen EU-Sanktionspakets über Anhänge und Ebenen hinweg.",
+     "Kein einheitlicher Prüfpfad zwischen Maklern, Spediteuren und internen Prüfern.",
+     "Beschreibungsbasierte Klassifizierung, manuell gehandhabt, ohne Konfidenzsignal."
+    ]
+   },
+   "fit": {
+    "title": "Wie CargoScreen zu Ihrem Workflow passt",
+    "steps": [
+     {
+      "t": "Überprüfen Sie einzelne Sendungen",
+      "d": "Urteile pro Bein mit dem genauen zitierten Artikel – keine Aggregatorschicht."
+     },
+     {
+      "t": "Charge und Beobachtungsliste (in Vorbereitung)",
+      "d": "Laden Sie Zeilen aus Ihren Betriebssystemen hoch und überwachen Sie Codes auf regulatorische Änderungen."
+     },
+     {
+      "t": "Beweisen Sie es später",
+      "d": "Jede Prüfung ist eine datierte Momentaufnahme – der Code, die Route, das Urteil und die Regel, die an diesem Tag galt."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Ein echter Fall – Überprüfung eines Imports unter Sanktionen",
+    "caseId": "fish-de-fr",
+    "note": "CargoScreen benennt den Artikel, die Stufe und die Abwicklungsbeweise, die Sie archivieren müssen."
+   },
+   "plan": {
+    "title": "Für eine Compliance-Funktion",
+    "recommended": "business",
+    "note": "Business fügt einen gemeinsamen Verlauf, Prioritätsunterstützung und schreibgeschütztes API für nachgelagerte Systeme hinzu. Batch-, Beobachtungslisten- und Level-3-Alternativen sind als „Kommend“ gekennzeichnet – wir versenden sie, sobald sie eintreffen."
+   },
+   "finalCta": {
+    "title": "Compliance von den EUR-Lex-Registerkarten verschieben.",
+    "sub": "Primärquellen-Screening, pro Abschnitt, mit einer datierten Momentaufnahme bei jeder Prüfung."
+   }
+  }
+ },
+ "insights": {
+  "meta": {
+   "title": "Insights – EU-Sanktionen und TARIC-Analyse · CargoScreen",
+   "description": "Analyse von EU-Sanktionspaketen, TARIC-Änderungen und Handels-Compliance für Spediteure, Zollagenten und Compliance-Teams."
+  },
+  "h1": "Einblicke",
+  "sub": "Analyse der EU-Sanktionspakete, TARIC-Änderungen und deren Bedeutung für die Frachtkonformität.",
+  "empty": "Analyse wird vorbereitet. Die ersten Stücke landen neben dem nächsten EU-Sanktionspaket.",
+  "readMore": "Lesen",
+  "articleCta": {
+   "title": "Überprüfen Sie dies selbst.",
+   "sub": "Prüfen Sie jeden Warencode und jede Route mit CargoScreen — sieben Tage Pro kostenlos, ohne Karte.",
+   "primary": "Kostenlos starten",
+   "secondary": "Sehen Sie sich ein Live-Urteil an"
+  }
+ },
+ "about": {
+  "meta": {
+   "title": "Über CargoScreen – ein social.tech SIA-Produkt",
+   "description": "CargoScreen ist ein unabhängiges Compliance-Screening-Produkt, das von social.tech SIA in Riga, Lettland, entwickelt und betrieben wird."
+  },
+  "h1": "Über CargoScreen.",
+  "sub": "Ein unabhängiges Produkt, das entwickelt wurde, um EU Tarif- und Sanktionsregeln in ein Urteil umzuwandeln, das Sie verteidigen können.",
+  "what": {
+   "title": "Was CargoScreen ist",
+   "body": "CargoScreen wandelt einen Warencode und eine Route in ein klares Compliance-Urteil um – grün, bedingt oder Stopp – mit angehängter Quellverordnung und einem datierten Prüfprotokoll."
+  },
+  "why": {
+   "title": "Warum wir es gebaut haben",
+   "paragraphs": [
+    "Ein HS-Code kann gleichzeitig in drei Sanktionsanhängen mit jeweils unterschiedlichen Bedingungen stehen. Der Tarifbrowser kennt keine Sanktionen. Der Sanktionstext weiß nichts über Ihre Route. Und die Haftung liegt nicht beim Versender, der Ihnen den Code ausgehändigt hat, sondern beim Makler, der die Erklärung unterzeichnet, und beim Spediteur, der die Kiste transportiert.",
+    "In dieser Grauzone fallen Bußgelder, Beschlagnahmen und Liegegelder an. Wir haben CargoScreen gebaut, weil kein vorhandenes Tool die Frage „Kann ich das heute auf dieser Route versenden?“ mit der beigefügten Verordnung antwortet."
+   ]
+  },
+  "how": {
+   "title": "Wie wir arbeiten",
+   "principles": [
+    {
+     "t": "Nur Primärquellen",
+     "d": "TARIC tägliche Verteilung, EUR-Lex konsolidierte Texte der Verordnungen 833/2014 und 765/2006 und Common High Priority List."
+    },
+    {
+     "t": "Jedes Urteil gibt seine Quelle an",
+     "d": "Kein Urteil ohne die Regelung dahinter. Sie können sich zu dem Artikel durchklicken, auf dem die Antwort basiert."
+    },
+    {
+     "t": "Snapshot jeder Prüfung",
+     "d": "Jede Prüfung wird als datiertes PDF gespeichert – so wie es in der Regel am Tag Ihrer Lieferung stand."
+    },
+    {
+     "t": "Aggregatoren nur zur Gegenprüfung",
+     "d": "Wenn eine Quelle nur ein sekundärer Aggregator ist, verwenden wir sie zur Doppelprüfung – niemals als Grundlage für ein Urteil."
+    }
+   ]
+  },
+  "company": {
+   "title": "Das Unternehmen",
+   "body": "CargoScreen ist ein unabhängiges Produkt, das von {legalEntity} entwickelt und betrieben wird, einem Technologieunternehmen, das unter {city} (Reģ.nr. {regNr}) registriert ist.",
+   "contactLine": "Für alles – Abdeckung, Enterprise-Bedingungen, ein Pilotprojekt – schreiben Sie an {supportEmail}."
+  },
+  "finalCta": {
+   "title": "Sehen Sie, wie ein vertretbares Urteil aussieht.",
+   "primary": "Kostenlos starten",
+   "secondary": "Sprechen Sie mit uns"
+  }
+ },
+ "product": {
+  "seo": {
+   "title": "CargoScreen-Funktionen – Code-, Routen-, Manifest- und Gegenparteiüberprüfung",
+   "description": "Überprüfen Sie Waren, Routen und Parteien anhand der Tarif- und Sanktionsregeln von EU. Smart Screening aus Klartext, Manifest-Upload, KI-Klassifizierung, Kontrahentenprüfungen, datierten Prüfberichten – mit der beigefügten Verordnung."
+  },
+  "hero": {
+   "eyebrow": "Produkt",
+   "h1": "Vom Kodex zum Urteil – und alles drumherum.",
+   "sub": "CargoScreen beantwortet eine Frage in jeder Form, die Sie brauchen: Kann diese Sendung bewegt werden? Geben Sie einen Code ein, fügen Sie eine E-Mail ein, laden Sie ein Manifest hoch, fügen Sie die Parteien hinzu – die Antwort kommt mit der dahinter stehenden Regelung zurück.",
+   "cta": "Kostenlos starten"
+  },
+  "groups": {
+   "input": {
+    "eyebrow": "Fragen Sie es auf irgendeine Weise",
+    "title": "Eine Frage. Irgendeine Eingabe."
+   },
+   "parties": {
+    "eyebrow": "Das ganze Angebot",
+    "title": "Nicht nur die Waren – auch die Parteien."
+   },
+   "proof": {
+    "eyebrow": "Beweis und Timing",
+    "title": "Das Urteil, datiert und vertretbar."
+   },
+   "code": {
+    "eyebrow": "Verstehen Sie den Code",
+    "title": "Sehen Sie sich alles an, was einem Code angehängt ist."
+   },
+   "reasoning": {
+    "eyebrow": "Argumentation, auf die Sie reagieren können",
+    "title": "Jedes Urteil, mit der Verordnung dahinter."
+   }
+  },
+  "screening": {
+   "id": "screening",
+   "t": "Code + Routenüberprüfung",
+   "d": "Geben Sie einen Warencode (TARIC/CN) und eine Route ein – Herkunft, Transit, Ziel. CargoScreen gibt ein Urteil zurück – grün, bedingt oder Stopp – aufgeschlüsselt nach Bein. Der Export aus einem Land kann in Ordnung sein, der Import in ein anderes jedoch nicht. Sie sehen genau, wo.",
+   "example": "8457 10 · Deutschland → Kirgisistan → RED auf der Importstrecke (Anti-Umgehung). Deutschland → Frankreich → GRÜN.",
+   "note": "Das Urteil zeigt die Richtung der Beschränkung – Export vs. Import vs. Transit – und nicht nur „Dieser Code ist sanktioniert“."
+  },
+  "smartCheck": {
+   "id": "smart-check",
+   "t": "Smart Screening – Text einfügen, Urteil erhalten",
+   "d": "Senden Sie eine Kundenanfrage, eine E-Mail oder eine lose Warenliste („Muss, Mikrowellen von Weißrussland nach Polen zu transportieren“). CargoScreen zieht die Produkte und die Route selbstständig heraus, klassifiziert sie und gibt ein Urteil mit einer verständlichen Erklärung zurück.",
+   "example": "Einfügen: „3 Paletten Lager, Minsk nach Danzig.“ → ermittelt die Richtung + BY→PL-Route → durchleuchtet beide Strecken → Urteil.",
+   "note": "Versteht die Absicht von Texten in jeder Sprache – kein strukturiertes Formular, das zuerst ausgefüllt werden muss."
+  },
+  "classify": {
+   "id": "classify",
+   "t": "Sie kennen den Code nicht? Beschreiben Sie die Ware",
+   "d": "Geben Sie eine Beschreibung („Kupferschrott“, „Lager“) ein und CargoScreen schlägt Kandidatencodes mit einem Konfidenzwert vor. Wählen Sie eines aus und überprüfen Sie es sofort.",
+   "example": "„Kupferschrott“ → 7404 00 (hohes Vertrauen) + zwei Alternativen → Prüfung mit einem Klick.",
+   "extra": "Wenn sich neben dem Vorschlag ein kontrollierter Code (mit doppeltem Verwendungszweck oder sanktioniert) befindet, werden Sie von CargoScreen gewarnt – auch wenn er sicher ist. Besser ein zusätzlicher Prüfung als ein verpasstes Verbot.",
+   "withD2": true
+  },
+  "batch": {
+   "id": "batch",
+   "t": "Überprüfen Sie ein ganzes Manifest auf einmal",
+   "d": "Laden Sie einen Excel oder CSV in der Form hoch, in der er angekommen ist. CargoScreen findet die Codes auch dann, wenn sie in einer Beschreibungszelle vergraben sind oder die Daten nicht in Zeile eins beginnen, überprüft jede Zeile und gibt ein Urteil für die gesamte Datei ab.",
+   "exampleWithRoute": "Mit einer Route: „Linie 12 (Kupferschrott) kann auf dieser Route nicht versenden – der Rest wird mit Dokument Y923 abgerechnet.“",
+   "exampleNoRoute": "Ohne Route: pro Code, wo es eingeschränkt ist (Export nach RU / Import aus RU) – „11 von 24 Zeilen unterliegen Einschränkungen.“",
+   "note": "Excel und CSV heute; PDF kommt. Wenn eine Zeile keinen Code hat, klassifiziert CargoScreen sie anhand der Beschreibung – und teilt Ihnen mit, dass dies der Fall ist.",
+   "withD2": true
+  },
+  "counterparty": {
+   "id": "counterparty",
+   "t": "Überprüfen Sie die Parteien, nicht nur die Ladung",
+   "d": "Fügen Sie optional den Versender, Empfänger oder Endbenutzer hinzu und CargoScreen prüft sie gegen 13 offizielle Denied-Party-Listen — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred und Nonproliferation, EU, UK OFSI, UN, Swiss SECO und Canadian SEMA. Die Ware kann sauber sein, während der Empfänger es nicht ist – dann ist der Deal trotzdem gesperrt.",
+   "example": "Der Namensabgleich übernimmt die Transliteration und Rechtschreibung: „OOO Romashka“ oder „Ivan Petrov“ wird auch dann abgeglichen, wenn die Liste es anders schreibt, in einer anderen Wortreihenfolge oder mit einer anderen Firmenform.",
+   "note": "CargoScreen sagt nie, dass eine Partei „klar“ ist – nur „keine Übereinstimmung in den 13 offiziellen Prüflisten mit Stand {date}“. Mögliche Übereinstimmungen werden mit einer Punktzahl angezeigt, die Sie überprüfen können, und nicht blind blockiert."
+  },
+  "snapshot": {
+   "id": "snapshot",
+   "t": "Ein veralteter Bericht, den Sie verteidigen können",
+   "d": "Jede Vorführung wird als Momentaufnahme am Tag ihrer Durchführung gespeichert – das Urteil, die Gründe und die Regeln genau so, wie sie waren. Exportieren Sie mit Ihren Daten auf einen PDF Ihrer Marke.",
+   "example": "Sechs Monate später: „Auf welcher Grundlage haben Sie entschieden, dass dies versendet werden könnte?“ → Öffnen Sie die Historie und zeigen Sie den datierten Bericht mit den Regeln zum Versandtag an.",
+   "note": "Der Snapshot speichert die Grundlage des Urteils, nicht nur das Ergebnis – bei der Prüfung können Sie sehen, warum die Antwort damals grün war."
+  },
+  "windDown": {
+   "id": "wind-down",
+   "t": "Erfahren Sie, wie lange ein Fenster geöffnet bleibt",
+   "d": "Wenn ein Code eine zeitlich begrenzte Regel enthält – eine Abwicklungsausnahme für alte Verträge oder eine Einschränkung aufgrund einer Aufhebung – zeigt CargoScreen den Countdown an: wie viele Tage die Ausnahme noch läuft, bevor das Verbot gilt.",
+   "example": "Raffiniertes Kupfer, Import in den EU: Abwicklungsausnahme bis zum 25. Januar 2027 – planen Sie, dass die Lieferung vor Ablauf endet."
+  },
+  "profile": {
+   "id": "profile",
+   "t": "Sehen Sie, was an einen Code angehängt ist",
+   "d": "Geben Sie einen Code ohne Route ein und CargoScreen zeigt alles an: Sanktionen nach Richtung, Zölle, Antidumping, CBAM, Dual-Use-Flag, Wertschwellen.",
+   "example": "7403 → Zoll, Antidumpingstatus, Sanktionsanweisungen, CBAM-Flagge – eine Karte, bevor Sie eine Route planen.",
+   "note": "Dies ist eine Karte der Einschränkungen, kein Urteil – ohne Route sagt CargoScreen nicht „Sie können versenden“."
+  },
+  "reasoning": {
+   "id": "reasoning",
+   "t": "Jedes Urteil mit beigefügter Verordnung",
+   "d": "Unter jedem Urteil: welche Maßnahme oder Sanktion verhängt wurde, ein Link zur Primärquelle (EUR-Lex, der genaue Anhang und Artikel) und eine Erklärung in einfacher Sprache, was sie bedeutet und was zu tun ist.",
+   "example": "„Erfordert Dokument Y923 – Nachweis, dass die Waren nicht aus Russland stammen. Ohne dieses Dokument wird die Sendung zurückgehalten.“",
+   "note": "Zwei Ebenen: die technische Zeile (das rechtliche Zitat) und die einfache Erklärung. Der Anwalt sieht den Brief; Der Makler erkennt die Bedeutung."
+  },
+  "crosscut": {
+   "eyebrow": "Über alles hinweg",
+   "title": "Die Dinge, die alles zusammenhalten.",
+   "data": {
+    "t": "Primärquellen, täglich aktualisiert",
+    "d": "Die Daten stammen direkt aus offiziellen Quellen – EU TARIC täglich, den konsolidierten EUR-Lex-Sanktionstexten, den Benennungslisten – und niemals von gebrauchten Aggregatoren. Ein Aktualitätsindikator zeigt an, wann die letzte Aktualisierung erfolgt ist, und die Sanktionsebene wird manuell anhand der Primärquelle validiert."
+   },
+   "languages": {
+    "t": "Erläuterungen in Ihrer Sprache",
+    "d": "Erläuterungen zu den Gründen sind in acht Sprachen verfügbar: Englisch, Russisch, Ukrainisch, Lettisch, Polnisch, Deutsch, Litauisch, Estnisch.",
+    "note": "Die Schnittstelle und einige Übersetzungen sind noch in der Fertigstellung; Urteile und Codes sind in allen Sprachen korrekt."
+   },
+   "team": {
+    "t": "Arbeiten Sie als Team",
+    "d": "Kollegen per E-Mail einladen, Prüfverlauf und Quote teilen, Rollen zuweisen (Eigentümer / Administrator / Mitglied). Im Team-Plan enthalten."
+   }
+  },
+  "cta": {
+   "slogan": "Überprüfen Sie das Angebot, nicht nur den Code.",
+   "primary": "Kostenlos starten",
+   "secondary": "Siehe Preise"
+  }
+ }
+}

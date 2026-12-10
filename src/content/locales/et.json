@@ -1,0 +1,1287 @@
+{
+ "common": {
+  "nav": {
+   "product": "Toode",
+   "pricing": "Hinnad",
+   "data": "Andmed",
+   "insights": "Ülevaated",
+   "login": "Logi sisse",
+   "signup": "Alusta tasuta",
+   "whoFor": "Kellele see on mõeldud",
+   "whoForSub": "Valige oma roll – vaadake, kuidas CargoScreen sobib.",
+   "segments": {
+    "brokers": {
+     "title": "Tollimaaklerid",
+     "desc": "Osade kaupa TARIC ja sanktsioonide kontrollid külmutatud kontrolljäljega."
+    },
+    "forwarders": {
+     "title": "Ekspedeerijad",
+     "desc": "Enne hinnapakkumise tegemist kontrollige iga etappi – vältige piiratud marsruute."
+    },
+    "compliance": {
+     "title": "Vastavusmeeskonnad",
+     "desc": "Tõendusvalmis otsused, viidatud allikad, logitud otsused."
+    }
+   }
+  },
+  "footer": {
+   "tagline": "Etapipõhised sanktsioonid ja TARIC läbivaatus tollimaaklerite, ekspediitorite ja vastavusmeeskondade jaoks kogu EU-s.",
+   "columns": {
+    "product": "Toode",
+    "legal": "Juriidiline",
+    "contact": "Kontakt"
+   },
+   "links": {
+    "terms": "Kasutustingimused",
+    "privacy": "Privaatsuspoliitika",
+    "cookies": "Küpsisepoliitika",
+    "disclaimer": "Täielik vastutusest loobumine",
+    "refund": "Tagasimaksepoliitika",
+    "cookieSettings": "Küpsiste seaded",
+    "contactForm": "Kontaktivorm",
+    "features": "Omadused",
+    "about": "Umbes",
+    "hsDirectory": "HS-koodide kataloog",
+    "pricing": "Hinnaplaanid",
+    "data": "Andmeallikad"
+   },
+   "rights": "© 2026",
+   "productOf": "{brand} on ettevõtte {legalEntity} toode · Reģ.nr. {regNr} · {city} · © {year}"
+  },
+  "comingSoon": "Varsti tulemas",
+  "cta": {
+   "startFree": "Alusta tasuta",
+   "talkToUs": "Rääkige meiega",
+   "bookDemo": "Broneerige demo",
+   "contactSales": "Võtke ühendust müügiga",
+   "sendMessage": "Saada sõnum"
+  },
+  "offerPopup": {
+   "eyebrow": "Hulgikontroll",
+   "offerTitle": "Kontrolli 200 koodi sekunditega",
+   "bullets": [
+    "Laadi üles 50–200 HS-koodi — otsus iga rea kohta umbes 2 sekundiga.",
+    "Kahesuguse kasutuse ja sanktsioonide märked: otsus iga marsruudilõigu kohta koos viitega konkreetsele EL-i määrusele.",
+    "Põhineb 34 000+ kaubakoodil ja 785 000+ EL-i kaubandusmeetmel, uuendatakse iga päev TARIC-ist.",
+    "Kuupäevastatud PDF-aruanne tollikontrolli jaoks."
+   ],
+   "formTitle": "Alusta tasuta 7-päevast prooviperioodi — kaarti pole vaja",
+   "formSub": "Sisesta töömeil — järgmisel sammul lood parooli ning lisad ettevõtte ja riigi.",
+   "emailLabel": "Töömeil",
+   "emailPlaceholder": "you@company.com",
+   "submit": "Alusta tasuta prooviperioodi",
+   "invalidEmail": "Sisesta kehtiv e-posti aadress.",
+   "note": "Kaarti pole vaja. Saad igal ajal tühistada.",
+   "close": "Sulge"
+  },
+  "misc": {
+   "learnMore": "Lisateave",
+   "explore": "Ava",
+   "seeHowItFits": "CargoScreen sinu rollile",
+   "compareAllPlans": "Võrdle kõiki plaane →",
+   "seePricing": "Vaata hinda",
+   "liveExamples": "Reaalajas näited",
+   "step": "Samm {n}",
+   "pain": "Valu",
+   "win": "Võit",
+   "related": "Seotud",
+   "example": "Näide",
+   "forYourRole": "CargoScreen teie rolli eest",
+   "snapshotPdf": "Pilt · PDF",
+   "preview": "eelvaade",
+   "seeLiveVerdict": "Vaadake otseülekannet",
+   "detailsTitle": "Ettevõtte andmed"
+  },
+  "language": {
+   "title": "keel",
+   "change": "Keele muutmine"
+  },
+  "notFound": {
+   "code": "404",
+   "title": "Lehekülge ei leitud",
+   "subtitle": "Otsitavat lehte ei eksisteeri või see on teisaldatud.",
+   "home": "Mine koju"
+  },
+  "errorBoundary": {
+   "title": "Seda lehte ei laaditud",
+   "body": "Meil läks midagi valesti. Võite proovida värskendada või minna tagasi koju.",
+   "retry": "Proovige uuesti",
+   "home": "Mine koju"
+  },
+  "verdicts": {
+   "green": "Võib saata",
+   "amber": "Vajab ülevaatust",
+   "red": "Ärge saatke"
+  },
+  "legRoles": {
+   "Export": "eksport",
+   "Transit": "Transiit",
+   "Import": "Import"
+  },
+  "verdictCard": {
+   "hs": "HS",
+   "reason": "Põhjus",
+   "windDown": "Taastumine",
+   "source": "Allikas",
+   "sourceFallback": "regulatsioon",
+   "pdfReport": "PDF-aruanne"
+  },
+  "cookies": {
+   "title": "Kasutame küpsiseid",
+   "body": "Rangelt vajalikud küpsised hoiavad CargoScreen töös. Teie nõusolekul kasutame ka funktsionaalseid, analüütilisi ja turundusküpsiseid. Saate kõik aktsepteerida, kõik tagasi lükata või valida kategooriate kaupa. Vaadake üksikasju meie {policy}-st.",
+   "policyLink": "küpsisepoliitika",
+   "acceptAll": "Nõustu kõigega",
+   "rejectAll": "Keeldu kõik",
+   "settings": "Küpsiste seaded",
+   "dialogTitle": "Küpsiste seaded",
+   "dialogDescription": "Valige, milliseid küpsisekategooriaid CargoScreen võib kasutada. Saate seda igal ajal jaluses muuta. Vaadake meie {policy}.",
+   "alwaysOn": "Alati sees",
+   "savePreferences": "Salvestage eelistused",
+   "ariaConsent": "Küpsiste nõusolek",
+   "categories": {
+    "necessary": {
+     "title": "Rangelt vajalik",
+     "description": "Nõutav teenuse käitamiseks – autentimine, turvalisus ja valitud küpsisefailide salvestamine. Alati sees."
+    },
+    "functional": {
+     "title": "Funktsionaalne",
+     "description": "Pidage meeles eelistusi, nagu keel ja liidese valikud."
+    },
+    "analytics": {
+     "title": "Analüütika",
+     "description": "Aidake meil kasutust tervikuna mõista, et saaksime CargoScreen-i täiustada."
+    },
+    "marketing": {
+     "title": "turundus",
+     "description": "Toetage kampaaniaid ja omistamist. Väljas, kui te ei luba."
+    }
+   }
+  },
+  "plans": {
+   "names": {
+    "free": "Tasuta",
+    "pro": "Pro",
+    "team": "meeskond",
+    "business": "Äri",
+    "enterprise": "Enterprise"
+   },
+   "taglines": {
+    "free": "Juhuslikuks kontrolliks ja esmakasutajatele.",
+    "pro": "Aktiivsele maakleri või ekspediitori lauale.",
+    "team": "Väikesele vastavusmeeskonnale.",
+    "business": "Suuremahuliste toimingute jaoks.",
+    "enterprise": "Suurtele gruppidele kohandatud vajadustega."
+   },
+   "ctas": {
+    "startFree": "Alusta tasuta",
+    "contactSales": "Võtke ühendust müügiga"
+   },
+   "support": {
+    "community": "kogukond\nStandardne",
+    "standard": "Standardne",
+    "priority": "Prioriteet",
+    "dedicated_sla": "Spetsiaalne SLA"
+   },
+   "api": {
+    "full": "Täis",
+    "readOnly": "Kirjutuskaitstud ({calls}/kuu)",
+    "calls": "{calls}/kuus",
+    "none": "—"
+   },
+   "history": {
+    "one": "1 kuu",
+    "n": "{n} kuud",
+    "unlimited": "∞"
+   },
+   "infinity": "∞",
+   "custom": "Kohandatud",
+   "mostPopular": "Kõige populaarsem",
+   "annualDiscountNote": "Säästke ~17% – kaks kuud tasuta",
+   "billedAnnually": "≈ {price}/kuu arveldatakse igal aastal",
+   "perMonth": "/kuus",
+   "perYear": "/aastas",
+   "comingBadge": "Tulekul",
+   "annualBadge": "-17%",
+   "ariaBilling": "Arveldusperiood",
+   "rows": {
+    "screensPerMonth": "Linastused kuus",
+    "seats": "istmed",
+    "history": "ajalugu",
+    "batch": "Partii (Excel/CSV) rida kuus",
+    "watchlist": "Jälgimisnimekirja koodid",
+    "api": "API juurdepääs",
+    "support": "tugi",
+    "perLegVerdict": "Kohtuotsus marsruudi kohta",
+    "pdfReport": "PDF-i hetktõmmise aruanne",
+    "classification": "Kirjelduse klassifikatsiooni ridu/kuus",
+    "alerts": "Muudatusteated",
+    "level3": "Alternatiivsed marsruudid (3. tase)\nFunktsioon",
+    "sso": "SSO",
+    "feature": "Funktsioon"
+   }
+  }
+ },
+ "disclaimers": {
+  "D1": "CargoScreen on teabetööriist. Selle väljund ei ole juriidiline nõustamine ega asenda konsulteerimist kvalifitseeritud tolli- või sanktsioonide spetsialistiga. Kohtuotsused kajastavad kontrolli kuupäeval dokumendis CargoScreen saadaolevaid andmeid.",
+  "D2": "See kaubakood soovitati automaatselt tekstikirjelduse põhjal (näidatud usaldus). Õiguslikult siduva klassifikatsiooni väljastavad ainult tolliasutused siduva tariifiinformatsioonina (BTI).",
+  "D3": "Nende kaupade vedu sellel marsruudil on piiratud."
+ },
+ "home": {
+  "meta": {
+   "title": "Tollikood ja sanktsioonide kontroll | CargoScreen",
+   "description": "Tollikoodi ja ELi sanktsioonide kontroll marsruudi iga lõigu kaupa. Kahesuguse kasutusega kaubad, keelud ja viide määrusele — tollimaakleritele ja ekspedeerijatele."
+  },
+  "numbers": {
+   "daily": "Iga päev",
+   "labels": {
+    "codes": "Kaubakoodid (3 süsteemi)",
+    "measures": "Jälgitavad tollimeetmed",
+    "lists": "Sanktsiooninimekirjad (USA · EL · UK · ÜRO · CH · CA)",
+    "languages": "Liidese keeled",
+    "updates": "TARIC uuendused ametlikest allikatest"
+   },
+   "asOf": "Andmed seisuga august 2026 · allikad: EUR-Lex, EU TARIC (Tullverket), OFAC, ÜRO, UK OFSI"
+  },
+  "radar": {
+   "label": "Regulatiivne radar",
+   "tail": "— CargoScreen jälgib neid iga päev teie eest."
+  },
+  "codeSystems": {
+   "title": "Teie kood. Teie süsteem.",
+   "chips": [
+    "EU TARIC/CN",
+    "UKTZED (Україна)",
+    "ТН ВЕД (ЕАЭС)"
+   ],
+   "body": "Maaklerid Riias, Kiievis ja Almatõs sisestavad koodid oma klassifikatsioonis. CargoScreen leiab koodi selle riiklikus nomenklatuuris — emakeelsete kirjeldustega — ja kontrollib seda ELi sanktsioonide suhtes ühise HS6 juure kaudu.",
+   "note": "UKTZED/EAEU riiklikud tollimaksumäärad on teekaardil; ELi sanktsioonide kontroll töötab juba täna."
+  },
+  "sources": {
+   "title": "Põhineb esmaallikatel, mitte kokkuvõtetel.",
+   "note": "Ametlikud väljaanded ja masinloetavad andmevood, mida uuendatakse oma ajakava järgi."
+  },
+  "hero": {
+   "kicker": "Tea, mida vead.",
+   "h1": "Tollikoodi ja sanktsioonide kontroll ekspedeerijatele",
+   "sub": "Kauba sanktsioonide kontroll ELi esmastest allikatest, lõik lõigu haaval. Üks kaubakood võib korraga olla kolmes sanktsioonide lisas, igas oma tingimustega — ning trahv, kinnipidamine ja seisuaeg langevad ekspedeerijale, mitte saatjale. CargoScreen muudab kauba koodi ja marsruudi selgeks otsuseks, millele on lisatud määrus.",
+   "ctaPrimary": "Alusta tasuta — 7 päeva Pro",
+   "ctaSecondary": "Vaadake otseülekannet ↓",
+   "ctaNote": "Täielik Pro-ligipääs 7 päeva. Kaarti pole vaja.",
+   "trustLine": "Ehitatud EU TARIC ja EUR-Lex esmastele allikatele · värskendatakse iga päev.",
+   "heroCase": {
+    "hsCode": "0302",
+    "goods": "Külmutatud kala, magevesi",
+    "overall": "green",
+    "legs": [
+     {
+      "id": "hl1",
+      "role": "Import",
+      "from": "DE",
+      "to": "FR",
+      "verdict": "green"
+     }
+    ],
+    "reason": "Intra-EU külmutatud kala liikumine. Ükski sanktsioon ei vasta. Ekspordilitsentsi pole vaja.",
+    "sourceHref": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028"
+   }
+  },
+  "oneCode": {
+   "eyebrow": "Üks kood — kolm marsruuti",
+   "title": "Sama kaup. Erinevad marsruudid. Erinevad otsused.",
+   "sub": "Vali sihtkoht — otsus muutub.",
+   "code": "8471 30 00",
+   "goods": "Sülearvutid",
+   "origin": "Päritolu: Läti",
+   "destinations": {
+    "de": "Saksamaa",
+    "rs": "Serbia",
+    "by": "Valgevene"
+   },
+   "panels": {
+    "de": {
+     "status": "Lubatud",
+     "reason": "Liikumine ELi sees — sellele koodile ekspordipiiranguid ei ole.",
+     "note": "Kohaldatakse tavapäraseid tolliformaalsusi."
+    },
+    "rs": {
+     "status": "Tingimuslik",
+     "reason": "Võib olla vajalik ekspordiluba — sellele koodile on soovitatav kahesuguse kasutusega kontroll.",
+     "note": "Kontrolli litsentsinõudeid enne broneerimist."
+    },
+    "by": {
+     "status": "Keelatud",
+     "reason": "Keelatud ELi määruse 765/2006 alusel — sülearvutid kuuluvad Valgevene jaoks keelatud kaupade hulka.",
+     "note": "Allikas: EUR-Lex, määrus (EL) 765/2006"
+    }
+   },
+   "disclaimer": "Illustratiivne näide — otsused koostatakse iga saadetise kohta kontrollimise kuupäeva seisuga.",
+   "cta": "Alusta tasuta"
+  },
+  "proof": {
+   "eyebrow": "Kuupäevaga tõend",
+   "title": "Tõend, mis peab ka hiljem vastu.",
+   "body": "Tollikontroll võib tulla kuid pärast saadetist. Sinu CargoScreeni aruanne on kuupäevastatud hetktõmmis: mida reeglid ütlesid, millised allikad, milline otsus — täpselt kontrollimise päeva seisuga.",
+   "caption": "Iga kontroll on külmutatud oma kuupäeva seisuga — põhjused, allikad, otsused.",
+   "footnote": "Aruanded säilivad sinu ajaloos ja neid saab igal ajal uuesti alla laadida.",
+   "stamp": "SNAPSHOT · 12. märts 2026 · 14:32 CET",
+   "doc": {
+    "kicker": "Kontrolliaruanne",
+    "reportNo": "Kontrolliaruanne nr CS-2026-0312-114",
+    "routeLabel": "Marsruut",
+    "route": "Riia (LV) → Taškent (UZ)",
+    "thCode": "Kood",
+    "thVerdict": "Otsus",
+    "thReason": "Põhjus",
+    "rows": [
+     {
+      "code": "8471 30 00",
+      "verdict": "green",
+      "status": "Lubatud",
+      "reason": "Sellele koodile ja marsruudile ekspordipiiranguid ei ole."
+     },
+     {
+      "code": "8537 10 91",
+      "verdict": "green",
+      "status": "Lubatud",
+      "reason": "Ei ole loetletud määruse (EL) 833/2014 VII lisas."
+     },
+     {
+      "code": "8457 10 10",
+      "verdict": "amber",
+      "status": "Tingimuslik",
+      "reason": "Enne eksporti on vajalik kahesuguse kasutusega kontroll."
+     }
+    ],
+    "sourcesLabel": "Allikad",
+    "sources": "EU TARIC (seisuga 12.03.2026) · määrus (EL) 833/2014, konsolideeritud 17.07.2026 · OFAC SDN (12.03.2026)",
+    "disclaimer": "Informatiivne kontrollitulemus. Ei ole õigusnõu. Otsus kajastab allikaid ülaltoodud kuupäeva seisuga."
+   },
+   "timeline": [
+    "12. märts — saadetis kontrollitud, PDF salvestatud",
+    "20. juuni — tollikontroll esitab küsimusi",
+    "Näitad 12. märtsi hetktõmmist — reeglid sellisena, nagu need tol päeval olid"
+   ]
+  },
+  "routeMap": {
+   "title": "Igal marsruudil on oma lugu",
+   "sub": "Sama kaup võib ühte sihtkohta olla lubatud ja teise piiratud. CargoScreen kontrollib koodi ja marsruuti koos.",
+   "coverage": "ELi sanktsioonide ja TARICi kate",
+   "hub": "Riia",
+   "mapAlt": "Illustratiivsed kontrollimarsruudid Riiast ELi ja naaberturgudele.",
+   "tooltipNote": "Marsruut kontrollitud ELi sanktsioonide suhtes",
+   "tooltipNoteDualUse": "Võib olla vajalik kahesuguse kasutusega kauba litsents",
+   "statuses": {
+    "permitted": "Lubatud",
+    "conditional": "Tingimuslik",
+    "restricted": "Piiratud"
+   },
+   "note": "Illustratiivsed marsruudid — iga saadetist kontrollitakse eraldi"
+  },
+  "demo": {
+   "eyebrow": "Reaalajas näited",
+   "title": "Milline näeb välja CargoScreeni otsus?",
+   "leadIn": "Iga CargoScreeni tulemus on üks otsus — „Ära saada“, „Nõuab ülevaatust“ või „Saatmiseks vaba“ — seotud täpselt selle määrusega, mis selle andis. Kolm juhtumit allpool on tegelikud sõelumised EU TARICi ja EUR-Lexi elavatelt andmetelt 17. juulil 2026: ekspordikeeld, üleminekuperioodiga import ja roheline liikumine EL-i sees.",
+   "subtitle": "Päris linastused firmalt CargoScreen. Valige juhtum.",
+   "asOf": "Reaalajas andmed 17. juuli 2026 seisuga.",
+   "cases": [
+    {
+     "id": "cnc-kg",
+     "title": "CNC töötluskeskus → Kõrgõzstan",
+     "goods": "CNC töötluskeskus",
+     "code": "8457 10",
+     "codeLabel": "HS 8457.10",
+     "legs": [
+      {
+       "label": "Export",
+       "from": "EL",
+       "to": "KG",
+       "verdict": "red"
+      }
+     ],
+     "verdict": "red",
+     "reason": "Tööpingid on loetletud kahesuguse kasutusega / tavalise kõrge prioriteediga kaubana. Eksport Kõrgõzstani on märgistatud meetmetest kõrvalehoidmise vastase järelevalve all, kuna kahtlustatakse reeksporti Venemaale.",
+     "source_regulation": "määrus (EU) 2021/821, I lisa (kahesuguse kasutusega) · Ühine kõrge prioriteediga kaupade loend",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+     "wind_down": null
+    },
+    {
+     "id": "cu-ru-de",
+     "title": "Rafineeritud vask → Saksamaa",
+     "goods": "Rafineeritud vaskkatoodid",
+     "code": "7403",
+     "codeLabel": "HS 7403",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "RU",
+       "to": "DE",
+       "verdict": "amber"
+      }
+     ],
+     "verdict": "amber",
+     "reason": "Piirang kehtib enne lõppkuupäeva sõlmitud lepingute lõpetamise perioodiga. Import lubatud üleminekusätete alusel; nõutav lepingukuupäeva tõendav dokument.",
+     "source_regulation": "määrus (EU) 833/2014, artikkel 3g",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0833",
+     "wind_down": "Olemasolevate lepingute üleminekuperiood."
+    },
+    {
+     "id": "fish-de-fr",
+     "title": "Külmutatud kala → Prantsusmaa",
+     "goods": "Külmutatud kala, magevesi",
+     "code": "0302",
+     "codeLabel": "HS 0302",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "DE",
+       "to": "FR",
+       "verdict": "green"
+      }
+     ],
+     "verdict": "green",
+     "reason": "Intra-EU liikumine. Tollimakse, sanktsioone pole vaja ega ekspordilitsentsi.",
+     "source_regulation": "TFEU Art. 28 (kaupade vaba liikumine tolliliidu piires)",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028",
+     "wind_down": null
+    }
+   ]
+  },
+  "how": {
+   "title": "Kuidas CargoScreen kaupa kontrollib?",
+   "leadIn": "Annad CargoScreenile TARIC-koodi või kauba kirjelduse ja marsruudi; süsteem tagastab iga etapi otsuse — eksport, transiit, import —, tsiteerib iga otsuse taga olevat määrust ja külmutab vastuse kuupäevastatud PDF-hetkevõttena. Kolm sammu, viis sekundit ja kaitstav kirje saatmise päeval.",
+   "steps": [
+    {
+     "t": "Sisestage kood ja marsruut",
+     "d": "TARIC, UKTZED või TN VED kood – või tootekirjeldus – pluss päritolu, transiit ja sihtkoht."
+    },
+    {
+     "t": "Hankige kohtuotsus",
+     "d": "Eksport päritolust, iga transiidietapp, import sihtkohta – igaüht kontrollitakse vastavalt oma reeglitele. Näete täpselt, kus probleem on."
+    },
+    {
+     "t": "Hoidke tõend alles",
+     "d": "Iga kohtuotsusega on kaasas lähtemäärus ja dateeritud PDF hetktõmmis – see, mida reegel saatmise päeval ütles."
+    }
+   ],
+   "snapshotHint": "See hetktõmmis on teie kaitseks, kui toll kuud hiljem seda küsib."
+  },
+  "capabilities": {
+   "eyebrow": "Mida saate teha",
+   "title": "Üks tööriist kogu küsimuse jaoks – kaubad, marsruut ja peod.",
+   "sub": "Ei ole koodiotsing. Vastus küsimusele \"kas see tehing läbi saab?\", millele on lisatud määrus.",
+   "items": [
+    {
+     "id": "screening",
+     "t": "Kood + marsruudi läbivaatus",
+     "d": "Sisestage kood ja marsruut – saate iga etapi kohta otsuse: eksport, transiit, import, igaüks kontrollitakse eraldi."
+    },
+    {
+     "id": "smart-check",
+     "t": "Smart Check lihttekstist",
+     "d": "Kleepige kliendi e-kiri või lahtine tooteloend – süsteem tõmbab kauba ja marsruudi välja ning tagastab otsuse."
+    },
+    {
+     "id": "batch",
+     "t": "Kuvage kogu manifest",
+     "d": "Laadige üles Excel või CSV, nagu see on – CargoScreen leiab koodid, kontrollib iga rida ja märgib probleemsed elemendid."
+    },
+    {
+     "id": "counterparty",
+     "t": "Kontrollige osapooli, mitte ainult kaupu",
+     "d": "Soovi korral kontrollige saatjat, kaubasaajat ja lõppkasutajat 13 ametliku keelatud osapoolte nimekirja alusel, sh US BIS Entity List."
+    },
+    {
+     "id": "snapshot",
+     "t": "Dateeritud PDF, mida saate kaitsta",
+     "d": "Iga tšekk salvestatakse hetkeülesvõttena päevast – hoolsuskohustuse tõend, kui toll palub kuid hiljem."
+    },
+    {
+     "id": "data",
+     "t": "Peamised allikad, mida uuendatakse iga päev",
+     "d": "Ehitatud EU TARIC ja konsolideeritud EUR-Lex sanktsioonide tekstidele – mitte kasutatud koondajatele."
+    },
+    {
+     "id": "watchlist",
+     "t": "Jälgi koode ja saa teade, kui reeglid muutuvad",
+     "d": "Lisa koodid jälgimisnimekirja ja saa e-kiri, kui neid puudutav meede või sanktsioon muutub — uuest paketist kuuled enne klienti."
+    },
+    {
+     "id": "dual-use",
+     "t": "Kahesuguse kasutusega — parameetrite alusel",
+     "d": "Vasta lühikesele küsimustikule kauba kohta — või lase CargoScreenil see andmelehelt eeltäita — et näha, kas see langeb kontrollikirje alla."
+    },
+    {
+     "id": "uk-goods",
+     "t": "Ühendkuningriigi sanktsioonid GB lõikudel",
+     "d": "Suurbritanniat läbivaid marsruute kontrollitakse UK Venemaa ja Valgevene sanktsioonirežiimide alusel, koos viidetega legislation.gov.uk-le — mitte üksnes ELi pilt."
+    }
+   ],
+   "cta": "Vaadake kõike, mida CargoScreen teeb →"
+  },
+  "why": {
+   "title": "Miks ei piisa TARICi portaalist või konsultandist?",
+   "leadIn": "Tariifiportaalid, konsultandid ja arvutustabelid lahendavad vaid osa küsimusest ja jätavad ülejäänu sulle. CargoScreen muudab TARIC-andmed, sanktsioonide lisad ja topeltkasutuse loendid üheks otsuseks — kiiremini kui tolliadvokaat, ajakohaselt viimase sanktsioonipaketiga ja odavamalt kui aegunud sisemine tabel.",
+   "columns": [
+    {
+     "t": "Tariifibrauser",
+     "d": "Riiklikud TARIC portaalid näitavad teile meetmeid, kuid mitte ühtegi otsust ja nad ei tea sanktsioonide lisasid. Ise loed ikka kolm määrust läbi."
+    },
+    {
+     "t": "Konsultant",
+     "d": "Tolliadvokaadi tund maksab 150–300 € ja võtab aega päevi. Linastus kestab viis sekundit ja tsiteerib samu esmaseid allikaid."
+    },
+    {
+     "t": "Arvutustabel",
+     "d": "Teie vastavusnimekiri aegub järgmisel sanktsioonide paketi saabumisel. Meie uudiseid uuendatakse iga päev ja iga pakett uuesti väljastatakse."
+    }
+   ]
+  },
+  "trust": {
+   "title": "Kust pärinevad CargoScreeni andmed?",
+   "leadIn": "CargoScreen loeb otse EU TARICi jaotusest ja EUR-Lexi konsolideeritud sanktsioonitekstidest — samadest esmastest allikatest, mida kasutab ka tolliasutus. 785 867 meedet 34 075 koodil uuendatakse iga päev, ja iga otsus saidil viitab täpsele määrusele, mitte teisejärgulisele koondajale.",
+   "stats": [
+    {
+     "k": "EL-27 · TARIC",
+     "v": "Iga EU tollimeede, kõik 27 liikmesriiki."
+    },
+    {
+     "k": "785 867 mõõdet · 34 075 koodi",
+     "v": "Täielik EU tariifne ja mittetariifne pilt – tollimaksud, dumpinguvastane võitlus, kvoodid, CBAM, litsentsid ja keelud."
+    },
+    {
+     "k": "Värskendatakse iga päev",
+     "v": "Tõmbatakse iga päev ametlikust EU distributsioonist – tarnepäeval pole kunagi aegunud otsus."
+    },
+    {
+     "k": "EUR-Lex 833/2014 ja 765/2006",
+     "v": "Sanktsioonide lisad, mis on sõelutud konsolideeritud juriidilistest tekstidest, pluss Common High Priority List."
+    },
+    {
+     "k": "Igas kohtuotsuses viidatakse selle allikale",
+     "v": "Otsust pole ilma selle taga oleva määruseta."
+    },
+    {
+     "k": "Kontrolljälg igal kontrollil",
+     "v": "Iga seanss salvestatakse dateeritud hetktõmmisena."
+    }
+   ],
+   "packages": "Kaasas kehtivad EU sanktsioonipaketid. Kui uus pakk saabub, antakse meie lisad uuesti välja – neid ei lapita käsitsi.",
+   "cta": "Vaadake meie andmeallikaid →"
+  },
+  "snapshot": {
+   "title": "Kohtuotsus, külmutatud saatmise päeval.",
+   "body": "Toll võib saadetise kahtluse alla seada kuid pärast selle teisaldamist. CargoScreen salvestab iga seansi kuupäevaga hetktõmmisena: kood, marsruut, kohtuotsus ja sellel päeval kehtinud täpne reegel. Kui küsimus tuleb, näitate plaati, mitte oma mälu.",
+   "caption": "Kaitstav kontrolljälg, mida ei anna käsitsi protsess.",
+   "badgeDate": "seisuga 17. juuli 2026",
+   "pdfLabel": "Pilt · PDF",
+   "rows": [
+    {
+     "k": "HS code",
+     "v": "8457 10"
+    },
+    {
+     "k": "marsruut",
+     "v": "EL → KG"
+    },
+    {
+     "k": "otsus",
+     "v": "Mitte tarnida – piiratud"
+    },
+    {
+     "k": "Allikas",
+     "v": "Reg. (EU) 2021/821 · I lisa"
+    },
+    {
+     "k": "Sisse lülitatud",
+     "v": "17. juuli 2026, 09:14 UTC"
+    }
+   ]
+  },
+  "who": {
+   "title": "Kes kasutab CargoScreeni iga päev?",
+   "leadIn": "CargoScreen on ehitatud inimestele, kes kirjutavad alla tollideklaratsioonidele, broneerivad veokid ja vastavad audiitorile. Tollimaaklerid, ekspediitorid ja majasisesed vastavusmeeskonnad kasutavad seda kauba, marsruutide ja osapoolte kontrollimiseks enne saatmist — koos kuupäevastatud PDF-iga toimikusse.",
+   "segments": [
+    {
+     "role": "Tollimaaklerid",
+     "pain": "Vastutus on teie allkirjastatud deklaratsioonil.",
+     "win": "Kaitstav otsus ja faili jaoks PDF sekunditega.",
+     "href": "/for/customs-brokers"
+    },
+    {
+     "role": "Ekspedeerijad",
+     "pain": "Kannate seda, maksate trahvi.",
+     "win": "Kontrollige lasti enne selle vastuvõtmist.",
+     "href": "/for/freight-forwarders"
+    },
+    {
+     "role": "Vastavusmeeskonnad",
+     "pain": "EUR-Lex käsitsi lugemine ei skaleeri.",
+     "win": "Jalade läbivaatus koos allikate ja kontrolljäljega.",
+     "href": "/for/compliance-teams"
+    }
+   ]
+  },
+  "pricing": {
+   "title": "Lihtne hinnakujundus. Tõsine miinus, kui te kontrolli vahele jätate.",
+   "monthly": "Kuu",
+   "annual": "Iga-aastane",
+   "anchor": "Tolliadvokaadi tund on 150–300 €. Üks arestitud saadetis on kümneid tuhandeid. Seitse päeva Pro — tasuta ja ilma kaardita.",
+   "compareAll": "Võrdle kõiki funktsioone →"
+  },
+  "faq": {
+   "title": "Otsesed vastused.",
+   "items": [
+    {
+     "id": "legal",
+     "q": "Kas see on juriidiline nõuanne?",
+     "a": "nr CargoScreen on teabevahend ega asenda kvalifitseeritud tolli- või sanktsioonide professionaali.",
+     "withD1": true
+    },
+    {
+     "id": "data",
+     "q": "Kust andmed pärinevad?",
+     "a": "EU TARIC ametliku igapäevase levitamise ja sanktsioonide lisade kaudu määruste 833/2014 ja 765/2006 konsolideeritud tekstidest EUR-Lex ning Common High Priority List. Uuendatakse iga päev."
+    },
+    {
+     "id": "codes",
+     "q": "Kas hõlmate Ukraina ja EAEU koode?",
+     "a": "CargoScreen hõlmab EU TARIC/CN, Ukraina UKTZED ja EAEU TN VED (RU·BY·KZ·KG·AM) kaubakoode — sisestage kood oma süsteemis — ning Ühendkuningriigi kaubasanktsioone Suurbritannia lõikudel (UK Russia & Belarus Sanctions Regulations)."
+    },
+    {
+     "id": "alt-route",
+     "q": "Kas oskate soovitada alternatiivset marsruuti?",
+     "a": "Ainult siis, kui piirang on spetsiifiline transiidietapil ja kaup on seaduslik. Keelatud kaupade puhul mitte kunagi."
+    },
+    {
+     "id": "ru-companies",
+     "q": "Kas teenindate Venemaal registreeritud ettevõtteid?",
+     "a": "nr."
+    },
+    {
+     "id": "confidential",
+     "q": "Kas minu sõelumisandmed on konfidentsiaalsed?",
+     "a": "Teie tšekid on teie. Me ei müü ega jaga neid."
+    }
+   ]
+  },
+  "finalCta": {
+   "slogan": "Vastutus on teie. Vastus on siin.",
+   "primary": "Alusta tasuta — 7 päeva Pro",
+   "secondary": "Rääkige meiega"
+  }
+ },
+ "pricing": {
+  "meta": {
+   "title": "CargoScreen hinnakujundus – sanktsioonid ja tariifide läbivaatamise plaanid",
+   "description": "Läbipaistev EU hinnakujundus. Tasuta pakett, kaarti pole vaja. Kõrgemad tasemed lisavad helitugevust, automatiseerimist ja API. Iga plaan töötab samadel esmase allika andmetel."
+  },
+  "h1": "Hinnakujundus, mis maksab vähem kui üks konfiskeeritud saadetis.",
+  "sub": "Iga plaan põhineb samadel esmase allika andmetel. Kõrgemad tasemed lisavad helitugevust, automatiseerimist ja API.",
+  "anchor": "Tolliadvokaadi tund on 150–300 €. Üks arestitud saadetis on kümneid tuhandeid. Seitse päeva Pro — tasuta ja ilma kaardita.",
+  "monthly": "Iga kuu",
+  "annual": "Iga-aastane",
+  "compareTitle": "Võrdle kõiki funktsioone",
+  "compareSub": "Täispilt – kõik, mis igas plaanis sisaldub, kõrvuti.\nFunktsioon",
+  "columns": {
+   "feature": "Funktsioon",
+   "coming": "Tulekul"
+  },
+  "billingFaq": {
+   "title": "Arveldusküsimused",
+   "items": [
+    {
+     "id": "vat",
+     "q": "Kas hinnad on VAT-ga või ilma?",
+     "a": "Hinnad ei sisalda VAT. EU-s registreeritud ettevõtetelt võetakse vajaduse korral tasu pöördmaksustamismehhanismi alusel."
+    },
+    {
+     "id": "pay",
+     "q": "Kuidas maksta?",
+     "a": "kaart ja SEPA otsekorraldus. Arveldamine toimub igakuiselt või aastaselt – aastas säästate kaks kuud."
+    },
+    {
+     "id": "cancel",
+     "q": "Kas ma saan igal ajal tühistada?",
+     "a": "Jah. Juurdepääs säilib kuni tasulise perioodi lõpuni."
+    },
+    {
+     "id": "limit",
+     "q": "Mis juhtub, kui saavutan limiidi?",
+     "a": "Teil palutakse uuendada. Me ei lisa üllatuslikke ülemääraseid tasusid."
+    }
+   ]
+  }
+ },
+ "data": {
+  "meta": {
+   "title": "CargoScreen andmeallikad — EU TARIC ja EUR-Lex sanktsioonid",
+   "description": "Iga CargoScreen otsus pärineb esmasest allikast: EU TARIC igapäevane levitamine, EUR-Lex konsolideeritud sanktsioonide tekstid ja Common High Priority List."
+  },
+  "h1": "Iga kohtuotsus pärineb esmasest allikast.",
+  "sub": "Ei mingeid koondajaid ega kolmandate osapoolte informatiivseid loendeid otsuse taga. CargoScreen on üles ehitatud otse ametlikele EU andmetele ja juriidilistele tekstidele – ja seda öeldakse igal ekraanil.",
+  "coverageTitle": "Mida me täna käsitleme",
+  "layers": [
+   {
+    "id": "taric",
+    "title": "Tariif ja meetmed (EU-27)",
+    "body": "Täielik TARIC pilt ametlikust EU igapäevasest jaotusest: tollimaksud, dumpinguvastane võitlus, kvoodid, CBAM, litsentsid, keelud. {measures} mõõdab {codes} kaubakoodide lõikes.",
+    "measures": "785,867",
+    "codes": "34,075",
+    "coming": false
+   },
+   {
+    "id": "sanctions",
+    "title": "Sanktsioonide lisad",
+    "body": "Sõelutud määruse (EU) 833/2014 ja 765/2006 konsolideeritud EUR-Lex tekstidest koos Common High Priority List – impordi-, ekspordi- ja transiidipiirangutega, koos lõpetamisperioodide ja tasemetega.",
+    "coming": false
+   },
+   {
+    "id": "parties",
+    "title": "Karistatud osapooled",
+    "body": "Sõelumine 13 ametliku keelatud osapoolte nimekirja alusel — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred ja Nonproliferation, EU, UK OFSI, UN, Swiss SECO ja Canadian SEMA.",
+    "coming": true
+   }
+  ],
+  "cadenceTitle": "Värskenda sagedust",
+  "cadence": "Tariifi- ja mõõteandmeid värskendatakse iga päev ametlikust EU distributsioonist. Sanktsioonide lisad väljastatakse uuesti iga EU sanktsioonipaketi kohta – neid ei lapita käsitsi. Igale sõeluuringule on märgitud kuupäev, mil selle andmed olid kehtivad.",
+  "roadmapTitle": "Teekaardil",
+  "roadmap": "Ukraina UKTZED ja EAEU TN VED nomenklatuurid, riiklikud maksukihid ja täiendavad sanktsioonide loendid on kavas. Lisame allikaid ainult siis, kui saame need ankurdada esmase määrusega.",
+  "methodTitle": "metoodika",
+  "method": "Kui allikas on ainult sekundaarne koondaja, kasutame seda ristkontrolliks – mitte kunagi kohtuotsuse aluseks. Igas kohtuotsuses tsiteeritakse määrust ennast.",
+  "ctaPrimary": "Vaadake seda töös",
+  "ctaSecondary": "Alusta tasuta"
+ },
+ "contact": {
+  "meta": {
+   "title": "Võtke ühendust tootega CargoScreen",
+   "description": "Rääkige CargoScreen meeskonnaga katvuse, ettevõtte tingimuste või pilootprojekti kohta."
+  },
+  "h1": "Rääkige meiega.",
+  "sub": "Küsimused katvuse, ettevõtte tingimuste või katseprojekti kohta – me võtame teiega ühendust.",
+  "enterprise": "Kas otsite ettevõtet? Märkige oma mahud ja me koostame tingimused.",
+  "form": {
+   "name": "Nimi\nEttevõte",
+   "company": "Ettevõte",
+   "email": "Töömeil",
+   "role": "Roll",
+   "roles": [
+    "Tollimaakler",
+    "Ekspediitor",
+    "vastavus",
+    "kandja",
+    "Muu"
+   ],
+   "message": "sõnum",
+   "submit": "Saada sõnum",
+   "submitting": "Saadan…",
+   "success": "Täname – võtame teie antud aadressil ühendust.",
+   "successTitle": "Sõnum saadetud",
+   "sendAnother": "Saada teine sõnum",
+   "error": "Midagi läks valesti. Proovige uuesti või saatke meile otse e-kiri.",
+   "errorTitle": "Sõnumit ei saanud saata",
+   "rateLimitedTitle": "Liiga palju päringuid",
+   "rateLimited": "Saatsite liiga palju sõnumeid. Palun proovige mõne minuti pärast uuesti.",
+   "required": "Nõutav",
+   "invalidEmail": "Palun sisestage kehtiv e-posti aadress.",
+   "tooShort": "Palun lisage veidi rohkem üksikasju (vähemalt 10 tähemärki).",
+   "tooLong": "Hoidke see {max} tähemärkide all.",
+   "fixErrors": "Parandage esiletõstetud väljad.",
+   "charCount": "{count}/{max}"
+  },
+  "detailsTitle": "Ettevõtte andmed"
+ },
+ "legal": {
+  "common": {
+   "lastUpdatedLabel": "Viimati värskendatud",
+   "draftNotice": "Mustand – omaniku ja õigusnõustaja ülevaatuse ootel. Ei asenda professionaalset nõu.",
+   "tocLabel": "Sisu"
+  },
+  "disclaimer": {
+   "meta": {
+    "title": "lahtiütlemine – CargoScreen",
+    "description": "Täielik vastutusest loobumine CargoScreen kohta: teabetööriist, mitte juriidiline nõustamine, siduv klassifikatsioon."
+   },
+   "h1": "Täielik vastutusest loobumine",
+   "sections": [
+    {
+     "id": "informational",
+     "h": "Teabetööriist",
+     "p": "CargoScreen pakub avalikel regulatiivsetel andmetel põhinevat teabekontrolli. Ta ei väljasta siduvaid tariifseid klassifikatsioone, tolliotsuseid ega õiguslikke arvamusi. Siduva klassifikatsiooni väljastavad ainult toll siduva tariifiinformatsioonina (BTI)."
+    },
+    {
+     "id": "as-of",
+     "h": "Andmed kontrolli kuupäeva seisuga",
+     "p": "Kohtuotsused kajastavad kontrolli kuupäeval dokumendis CargoScreen saadaolevaid andmeid ja võivad eeskirjade muutudes muutuda. Kasutajad vastutavad oma vastavusotsuste eest ise."
+    },
+    {
+     "id": "no-circumvention",
+     "h": "Puuduvad nõuanded kõrvalehoidmise kohta",
+     "p": "Kui kaupade vedu marsruudil on piiratud, märgib CargoScreen piirangu ega soovita sellest mööda minna."
+    }
+   ]
+  },
+  "privacy": {
+   "meta": {
+    "title": "privaatsuspoliitika – CargoScreen",
+    "description": "Kuidas CargoScreen töötleb isikuandmeid dokumendis GDPR. Vastutav töötleja, eesmärgid, töötlejad, õigused."
+   },
+   "h1": "privaatsuspoliitika",
+   "intro": "See poliitika selgitab, kuidas CargoScreen isikuandmeid kogub ja töötleb. Oleme vastutav andmetöötleja teabe osas, mida teenust kasutades esitate.",
+   "sections": [
+    {
+     "id": "controller",
+     "h": "kontroller",
+     "p": "Kontroller on {legalEntity}, Reģ.nr. {regNr}, {address}. Mis tahes privaatsustaotluse korral võtke ühendust {privacyEmail}-ga."
+    },
+    {
+     "id": "collect",
+     "h": "Mida me kogume",
+     "p": "Konto andmed (e-post, nimi, ettevõte), sõelumise sisendid ja väljundid (säilitatakse ajaloo ja auditi jaoks), Stripe poolt töödeldud arveldusandmed (me ei salvesta kaardinumbreid), tehnilised logid ja küpsised, nagu on kirjeldatud küpsisepoliitikas."
+    },
+    {
+     "id": "why",
+     "h": "Miks me seda töötleme (seaduslik alus)",
+     "p": "Teenuse (leping), turvalisuse ja auditi (õigustatud huvi), arvete ja maksuregistrite (juriidiline kohustus) pakkumine ning turustamine ainult nõusolekul."
+    },
+    {
+     "id": "processors",
+     "h": "protsessorid",
+     "p": "Stripe (maksed), Hetzner (majutus, EL), tehingukirjade teenusepakkuja ning — üksnes teie nõusolekul — Google (Google Analytics) ja Meta (Meta Pixel). Nimekiri on ülevaatamisel ja omanik viimistleb selle."
+    },
+    {
+     "id": "location",
+     "h": "Andmete asukoht ja säilitamine",
+     "p": "Andmed salvestatakse seadmesse EU. Sõelumiskirjeid ja kontoandmeid säilitatakse, kuni teie konto on aktiivne, ja pärast seda auditeerimisperioodide jooksul ning seejärel kustutatakse."
+    },
+    {
+     "id": "rights",
+     "h": "Teie õigused",
+     "p": "Teil on õigus oma andmetele juurde pääseda, neid parandada, kustutada ja teisaldada, esitada vastuväiteid töötlemisele ja esitada kaebus Läti andmekaitseasutusele (Datu valsts inspekcija)."
+    },
+    {
+     "id": "transfers",
+     "h": "Rahvusvahelised ülekanded",
+     "p": "Kui mõni protsessor asub väljaspool EU/EMP-d, kehtivad ülekanded lepingu tüüptingimustega."
+    },
+    {
+     "id": "changes",
+     "h": "Selle poliitika muudatused",
+     "p": "Võime seda eeskirja värskendada. Olulistest muudatustest teavitatakse kontoomanikke."
+    }
+   ]
+  },
+  "terms": {
+   "meta": {
+    "title": "Kasutustingimused – CargoScreen",
+    "description": "CargoScreen teenusetingimused. Teabevahend, mitte juriidiline nõustamine."
+   },
+   "h1": "Kasutustingimused",
+   "intro": "Need tingimused reguleerivad CargoScreen kasutamist. Kontot luues või teenust kasutades nõustute nendega.",
+   "sections": [
+    {
+     "id": "definitions",
+     "h": "määratlused",
+     "p": "'CargoScreen', 'meie', 'meie' tähendab {legalEntity}, Reģ.nr. {regNr}. „Teie” tähendab konto omanikku või tema organisatsiooni. „Teenus” tähendab veebirakendust CargoScreen ja sellega seotud API-e."
+    },
+    {
+     "id": "service",
+     "h": "Teenuse kirjeldus",
+     "p": "CargoScreen on informatiivne vastavustööriist, mis esitab kaubakoodide ja saadetiste marsruutide kohta otsuseid EU tariifi- ja sanktsioonide reeglite vastu. See ei ole juriidiline nõustamine ega asenda konsulteerimist kvalifitseeritud tolli- või sanktsioonide spetsialistiga."
+    },
+    {
+     "id": "accounts",
+     "h": "kontod",
+     "p": "Vastutate konto mandaatide turvalisuse ja oma kontoga seotud tegevuste eest."
+    },
+    {
+     "id": "billing",
+     "h": "Plaanid, arveldamine ja tühistamine",
+     "p": "Hinnad on näidatud lehel Hinnakujundus ja need ei sisalda VAT. Makseid töötleb Stripe. Võite tasulise paketi igal ajal tühistada ja säilitada juurdepääsu tasulise perioodi lõpuni. Tagasimakseid käsitletakse iga juhtumi puhul eraldi vastavalt EU tarbijaõigusele, kus see kehtib."
+    },
+    {
+     "id": "acceptable-use",
+     "h": "Vastuvõetav kasutamine",
+     "p": "Te ei tohi teenust kasutada sanktsioonide või ekspordikontrollide kavandamiseks, hõlbustamiseks ega nendest kõrvalehoidmiseks. Automaatne kraapimine ja pöördprojekteerimine on keelatud."
+    },
+    {
+     "id": "ru",
+     "h": "Venemaa Föderatsioonis registreeritud ettevõtted",
+     "p": "CargoScreen ei pakuta Venemaa Föderatsioonis registreeritud ettevõtetele."
+    },
+    {
+     "id": "liability",
+     "h": "Vastutuse piirang",
+     "p": "Kohtuotsused on informatiivsed. Lõplikud klassifitseerimis- ja vastavusotsused on teie teha. Seadusega lubatud maksimaalses ulatuses ei vastuta me teenusele tuginemisest tuleneva kaudse või kaudse kahju eest."
+    },
+    {
+     "id": "ip",
+     "h": "Intellektuaalomand",
+     "p": "CargoScreen tarkvara, kaubamärk ja sisu kuuluvad meile või meie litsentsiandjatele. Teile jäävad õigused sisestatud andmetele."
+    },
+    {
+     "id": "termination",
+     "h": "Lõpetamine",
+     "p": "Võime peatada või lõpetada kontod, mis rikuvad käesolevaid tingimusi või kohaldatavat seadust."
+    },
+    {
+     "id": "law",
+     "h": "Kohaldatav seadus",
+     "p": "Neid tingimusi reguleerivad Läti seadused ja kohaldatavad EU seadused."
+    },
+    {
+     "id": "changes",
+     "h": "Muudatused",
+     "p": "Võime neid tingimusi värskendada. Olulistest muudatustest teavitatakse kontoomanikke eelnevalt."
+    }
+   ]
+  },
+  "cookies": {
+   "meta": {
+    "title": "küpsisepoliitika – CargoScreen",
+    "description": "CargoScreen kasutab ainult olulisi küpsiseid. Praegu pole reklaami- ega analüüsiküpsiseid."
+   },
+   "h1": "küpsisepoliitika",
+   "intro": "CargoScreen kasutab saidi tööks rangelt vajalikke küpsiseid. Teie nõusolekul kasutame ka funktsionaalseid, analüütika- ja turundusküpsiseid. Võite nõustuda kõigiga, keelduda kõigist või valida kategooriate kaupa küpsiseribal ning muuta oma valikut igal ajal jaluses „Küpsiste seaded“ kaudu.",
+   "whatWeUse": "Analüütika: Google Analytics — laaditakse alles pärast nõusolekut analüütika kategooriale. Turundus: Meta Pixel — alles pärast nõusolekut turunduse kategooriale. Kui keeldute või võtate nõusoleku hiljem tagasi, neid ei laadita ja nende seatud küpsised kustutatakse."
+  }
+ },
+ "segments": {
+  "customsBrokers": {
+   "meta": {
+    "title": "CargoScreen tollimaaklerite jaoks – kontrollige enne allkirjastamist",
+    "description": "Vastutus on teie allkirjastatud deklaratsioonil. Hankige mõne sekundiga kohtuotsus, millele on lisatud lähtemäärus ja faili jaoks kuupäevaga PDF."
+   },
+   "h1": "Kontrollige enne deklaratsiooni allkirjastamist.",
+   "heroSub": "Vastutus lasub teie allkirjastatud deklaratsioonil, mitte kliendil, kes teile koodi andis. CargoScreen muudab kauba koodi ja marsruudi kaitstavaks otsuseks koos lisatud määrusega.",
+   "ctaPrimary": "Alusta tasuta — 7 päeva Pro",
+   "ctaSecondary": "Vaadake otseülekannet ↓",
+   "problem": {
+    "title": "Teie probleem",
+    "lead": "Kokkupuude on maakleri peal ja teie käsutuses olevad tööriistad ei ole loodud sanktsioonide jaoks.",
+    "bullets": [
+     "Vaiksed sanktsioonide lisad, mis on virnastatud tariifile – üks HS kood, kolm määrust.",
+     "manuaalne EUR-Lex lugemine iga vaidlustatud koodi jaoks ajasurve all.",
+     "Puuduvad tõendid selle kohta, mida reegel tollivormistuspäeval ütles, kui toll küsib kuud hiljem."
+    ]
+   },
+   "fit": {
+    "title": "Kuidas CargoScreen teie töövoogu sobib",
+    "steps": [
+     {
+      "t": "Kleepige kood ja marsruut",
+      "d": "HS/CN kood ja päritolu, transiit, sihtkoht – kuidas see on teie deklaratsioonil."
+     },
+     {
+      "t": "Hankige kaitstud kohtuotsus",
+      "d": "Roheline, tingimuslik või stopp – koos viidatud määrusega ja mis tahes puhketingimustega."
+     },
+     {
+      "t": "Kinnitage PDF faili külge",
+      "d": "Tšeki dateeritud hetktõmmis läheb kliendi kausta. Kui toll uuesti külastab, on dokument olemas."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Tõeline juhtum — rafineeritud vask Venemaalt",
+    "caseId": "cu-ru-de",
+    "note": "CargoScreen toob esile lõpetamisklausli ja artiklinumbri. Saate otsustada, kaitsta ja dokumenteerida – ühel ekraanil."
+   },
+   "plan": {
+    "title": "Õige suurusega maaklerilauale",
+    "recommended": "pro",
+    "note": "Pro katab aktiivse töölaua. Kui jagate kontrolljälgi kolleegide vahel, liikuge jaotisesse Team."
+   },
+   "finalCta": {
+    "title": "Allkirjastage deklaratsioon, mida saate kaitsta.",
+    "sub": "Alusta tasuta — ilma kaardita, seitse päeva täielikku Pro-d, iga otsus koos PDF-hetktõmmisega."
+   }
+  },
+  "freightForwarders": {
+   "meta": {
+    "title": "CargoScreen ekspedeerijatele – teadke enne nõustumist",
+    "description": "Kannate seda, maksate trahvi. Enne broneeringu kinnitamist kontrollige marsruudi kõiki etappe sanktsioonide ja TARIC suhtes."
+   },
+   "h1": "Teadke, mida te kannate, enne kui selle vastu võtate.",
+   "heroSub": "Trahv, arestimine ja seisak langevad vedajale — saatja kõnnib. CargoScreen kontrollib enne broneeringu allkirjastamist marsruudi kõiki etappe.",
+   "ctaPrimary": "Alusta tasuta — 7 päeva Pro",
+   "ctaSecondary": "Vaadake otseülekannet ↓",
+   "problem": {
+    "title": "Teie probleem",
+    "lead": "Kaubavedu on koht, kus sanktsioonid muutuvad kuludeks.",
+    "bullets": [
+     "Trahvid, arestid, seisak ja teisesed sanktsioonid jäävad vedaja kanda.",
+     "Idakoridorid on transiidilõksud: lõpp-punktides seaduslikud, marsruudi keskel piiratud.",
+     "Üks HS kood võib olla korraga kolmes lisas – te näete seda alles siis, kui on liiga hilja."
+    ]
+   },
+   "fit": {
+    "title": "Kuidas CargoScreen teie töövoogu sobib",
+    "steps": [
+     {
+      "t": "Ekraan broneerimisel",
+      "d": "Enne kinnitamist käivitage kood ja kogu marsruut – lähtekoht, iga transiidiriik, sihtkoht."
+     },
+     {
+      "t": "Vaadake, milline jalg murdub",
+      "d": "Jalgade kohta tehtud otsused näitavad täpselt, kus piirang hammustab – mitte ühtki üldist vastust."
+     },
+     {
+      "t": "Salvestage hetktõmmis",
+      "d": "Iga tšekk salvestatakse koos kuupäeva ja lähtemäärusega. Teie kaitse, kui see hiljem kõne alla tuleb."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Tõeline juhtum — CNC töötluskeskus Kõrgõzstani",
+    "caseId": "cnc-kg",
+    "note": "Kahe kasutusega kaup, Common High Priority List, möödahiilimise vastane jälgimine sihtkohas. CargoScreen teatab piirangu ja peatub sellega."
+   },
+   "plan": {
+    "title": "Loodud operatsioonilaua jaoks",
+    "recommended": "team",
+    "note": "Team sobib väikesele operatsioonilauale, mis vajab jagatud ajalugu ja muudatuste hoiatusi."
+   },
+   "finalCta": {
+    "title": "Kontrollige lasti enne selle vastuvõtmist.",
+    "sub": "Iga etapp, iga määrus, üks otsus – enne broneeringu kinnitamist."
+   }
+  },
+  "complianceTeams": {
+   "meta": {
+    "title": "CargoScreen vastavusmeeskondadele – läbivaatus jala kohta koos allikatega",
+    "description": "EUR-Lex käsitsi lugemine ei skaleeri. Jalgade kaupa sõelumine esmastest allikatest koos dateeritud kontrolljäljega igal kontrollil."
+   },
+   "h1": "Jalade sõelumine koos lisatud määrusega.",
+   "heroSub": "EUR-Lex käsitsi lugemist ei skaleerita ja arvutustabel läheb järgmisel pakendil vanaks. CargoScreen on teie igapäevaselt uuendatav tõelise kontrolljäljega sõelumiskiht.",
+   "ctaPrimary": "Alusta tasuta — 7 päeva Pro",
+   "ctaSecondary": "Vaadake otseülekannet ↓",
+   "problem": {
+    "title": "Teie probleem",
+    "lead": "Vastus on ettevõttesisese vastavuse käes – ilma selle jaoks loodud tööriistata.",
+    "bullets": [
+     "Iga uue EU sanktsioonipaketi käsitsi jälgimine lisade ja tasandite lõikes.",
+     "Puudub ühtne kontrolljälg maaklerite, ekspediitorite ja sisemiste ülevaatajate vahel.",
+     "Kirjelduspõhine klassifikatsioon, mida käsitletakse käsitsi, usaldussignaali puudumisel."
+    ]
+   },
+   "fit": {
+    "title": "Kuidas CargoScreen teie töövoogu sobib",
+    "steps": [
+     {
+      "t": "Kuvage üksikud saadetised",
+      "d": "Jalgade kohta tehtud otsused koos viidatud täpse artikliga – koondkiht puudub."
+     },
+     {
+      "t": "Partii ja jälgimisloend (tulemas)",
+      "d": "Laadige üles read oma operatsioonisüsteemidest ja jälgige koode regulatiivsete muudatuste jaoks."
+     },
+     {
+      "t": "Tõestage seda hiljem",
+      "d": "Iga tšekk on kuupäevaga hetktõmmis – kood, marsruut, otsus ja sellel päeval kehtinud reegel."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Tõeline juhtum – impordi läbivaatamine sanktsioonide alusel",
+    "caseId": "fish-de-fr",
+    "note": "CargoScreen nimetab artikli, taseme ja lõplikud tõendid, mida peate toimikus säilitama."
+   },
+   "plan": {
+    "title": "Vastavusfunktsiooni jaoks",
+    "recommended": "business",
+    "note": "Business lisab allavoolusüsteemidele jagatud ajaloo, prioriteetse toe ja kirjutuskaitstud API. Partii-, jälgimisloendi- ja 3. taseme alternatiivid on tähistatud tulekul – saadame need kohale, kui need maanduvad."
+   },
+   "finalCta": {
+    "title": "Eemaldage vastavus EUR-Lex vahekaartidelt.",
+    "sub": "Esmase allika sõeluuring, iga osa kohta koos dateeritud hetktõmmisega igal kontrollil."
+   }
+  }
+ },
+ "insights": {
+  "meta": {
+   "title": "Insights — EU sanktsioonid ja TARIC analüüs · CargoScreen",
+   "description": "EU sanktsioonipakettide, TARIC muudatuste ja ekspediitorite, tollimaaklerite ja vastavusmeeskondade kaubandusnõuete analüüs."
+  },
+  "h1": "Ülevaated",
+  "sub": "Analüüs EU sanktsioonipakettide, TARIC muudatuste ja nende tähenduse kohta kaubaveo nõuetele vastavuse kohta.",
+  "empty": "Analüüs on ettevalmistamisel. Esimesed tükid maanduvad koos järgmise EU sanktsioonipaketiga.",
+  "readMore": "Loetud",
+  "articleCta": {
+   "title": "Kontrollige seda ise.",
+   "sub": "Kontrolli mis tahes koodi ja marsruuti CargoScreeniga — seitse päeva Pro tasuta, ilma kaardita.",
+   "primary": "Alusta tasuta",
+   "secondary": "Vaadake otseülekannet"
+  }
+ },
+ "about": {
+  "meta": {
+   "title": "Teave CargoScreen kohta – social.tech SIA toode",
+   "description": "CargoScreen on sõltumatu vastavuskontrolli toode, mille on välja töötanud ja haldab social.tech SIA Riias, Lätis."
+  },
+  "h1": "Teave CargoScreen kohta.",
+  "sub": "Sõltumatu toode, mis on loodud selleks, et muuta EU tariifi- ja sanktsioonireeglid kohtuotsuks, mida saate kaitsta.",
+  "what": {
+   "title": "Mis on CargoScreen",
+   "body": "CargoScreen muudab kauba koodi ja marsruudi selgeks vastavusotsuseks – roheliseks, tingimuslikuks või peatamiseks – koos lisatud lähtemääruse ja dateeritud kontrolljäljega."
+  },
+  "why": {
+   "title": "Miks me selle ehitasime",
+   "paragraphs": [
+    "Üks HS kood võib asuda korraga kolmes sanktsioonide lisas, millest igaühel on erinevad tingimused. Tariifibrauser ei tea sanktsioonidest. Sanktsioonide tekst ei tea teie marsruuti. Ja vastutus ei lasu saatjal, kes teile koodi andis – see lasub maakleril, kes allkirjastab deklaratsiooni, ja ekspedeerijal, kes kasti liigutab.",
+    "See hall tsoon on koht, kus toimuvad trahvid, krambid ja seisak. Ehitasime CargoScreen, kuna ükski olemasolev tööriist ei vasta sellele küsimusele, kas ma saan selle sellel marsruudil täna saata?"
+   ]
+  },
+  "how": {
+   "title": "Kuidas me töötame",
+   "principles": [
+    {
+     "t": "Ainult esmased allikad",
+     "d": "TARIC igapäevane levitamine, EUR-Lex määruste 833/2014 ja 765/2006 konsolideeritud tekstid ning Common High Priority List."
+    },
+    {
+     "t": "Igas kohtuotsuses viidatakse selle allikale",
+     "d": "Otsust pole ilma selle taga oleva määruseta. Võite klõpsata artiklile, millel vastus põhines."
+    },
+    {
+     "t": "Iga kontrolli hetktõmmis",
+     "d": "Iga seanss salvestatakse kuupäevaga PDF – nagu teie saadetise päeval kehtis reegel."
+    },
+    {
+     "t": "Agregaatorid ainult ristkontrolliks",
+     "d": "Kui allikas on vaid sekundaarne koondaja, kasutame seda topeltkontrolliks – mitte kunagi kohtuotsuse aluseks."
+    }
+   ]
+  },
+  "company": {
+   "title": "Ettevõte",
+   "body": "CargoScreen on sõltumatu toode, mille on välja töötanud ja haldab {legalEntity}, {city} (registrinumber {regNr}) registreeritud tehnoloogiaettevõte.",
+   "contactLine": "Kõige jaoks – katvus, ettevõtte tingimused, piloot – kirjutage aadressile {supportEmail}."
+  },
+  "finalCta": {
+   "title": "Vaadake, milline näeb välja kaitstav kohtuotsus.",
+   "primary": "Alusta tasuta",
+   "secondary": "Rääkige meiega"
+  }
+ },
+ "product": {
+  "seo": {
+   "title": "CargoScreen funktsioonid — kood, marsruut, manifest ja vastaspoole sõelumine",
+   "description": "Kontrollige kaupu, marsruute ja osapooli EU tariifi- ja sanktsioonireeglite vastu. Nutikas kontroll lihtteksti, manifesti üleslaadimise, tehisintellekti klassifikatsiooni, vastaspoole kontrollide, dateeritud auditiaruannete kaudu – koos lisatud määrusega.\nToode"
+  },
+  "hero": {
+   "eyebrow": "Toode",
+   "h1": "Koodist kohtuotsuseni – ja kõike selle ümber.",
+   "sub": "CargoScreen vastab ühele küsimusele igas vajalikus vormis: kas see saadetis võib liikuda? Sisestage kood, kleepige e-kiri, laadige üles manifest, lisage osapooled – vastus tuleb tagasi koos selle taga oleva määrusega.",
+   "cta": "Alusta tasuta"
+  },
+  "groups": {
+   "input": {
+    "eyebrow": "Küsige igal viisil",
+    "title": "Üks küsimus. Igasugune sisend."
+   },
+   "parties": {
+    "eyebrow": "Kogu tehing",
+    "title": "Mitte ainult kaubad – ka osapooled."
+   },
+   "proof": {
+    "eyebrow": "Tõestus ja ajastus",
+    "title": "Kohtuotsus, dateeritud ja kaitstav."
+   },
+   "code": {
+    "eyebrow": "Saate koodist aru",
+    "title": "Vaadake kõike, mis koodile on lisatud."
+   },
+   "reasoning": {
+    "eyebrow": "Arutluskäik, mille alusel saate tegutseda",
+    "title": "Iga otsus, mille taga on määrus."
+   }
+  },
+  "screening": {
+   "id": "screening",
+   "t": "Kood + marsruudi läbivaatus",
+   "d": "Sisestage kauba kood (TARIC/CN) ja marsruut – lähtekoht, transiit, sihtkoht. CargoScreen tagastab otsuse – roheline, tingimuslik või stopp – jaotatud jala kohta. Eksport ühest riigist võib olla hea, samas kui import teise riiki mitte; sa näed täpselt, kus.",
+   "example": "8457 10 · Saksamaa → Kõrgõzstan → PUNANE impordijalal (möödahoidmise vastane). Saksamaa → Prantsusmaa → ROHELINE.",
+   "note": "Kohtuotsus näitab piirangu suunda - eksport vs import vs transiit - mitte ainult \"see kood on sanktsioneeritud\"."
+  },
+  "smartCheck": {
+   "id": "smart-check",
+   "t": "Smart Check – kleepige tekst ja tehke otsus",
+   "d": "Saatke kliendi soov, e-kiri või lahtine kaupade nimekiri (\"vajadus viia mikrolaineahjud Valgevenest Poola\"). CargoScreen tõmbab tooted ja marsruudi ise välja, klassifitseerib need ja tagastab otsuse koos lihtsas keeles selgitusega.",
+   "example": "Kleebi: \"3 kaubaalust laagrit, Minsk kuni Gdańsk.\" → ekstraheerib laagrid + BY→PL marsruut → ekraanib mõlemad jalad → kohtuotsus.",
+   "note": "Mõistab mis tahes keeles oleva teksti eesmärki – pole vaja struktureeritud vormi, mida esmalt täita."
+  },
+  "classify": {
+   "id": "classify",
+   "t": "Kas te ei tea koodi? Kirjeldage kaupa",
+   "d": "Sisestage kirjeldus (\"vasemurd\", \"laagrid\") ja CargoScreen soovitab kandidaatkoode usaldusskooriga. Valige üks ja kuvage see kohe.",
+   "example": "“vasejääk” → 7404 00 (kõrge usaldusväärsus) + kaks alternatiivi → ekraan ühe klõpsuga.",
+   "extra": "Kui soovituse kõrval on kontrollitud kood (kahesuguse kasutusega või sanktsioneeritud), hoiatab CargoScreen teid isegi siis, kui see on enesekindel. Parem üks lisakontroll kui vahelejäänud keeld.",
+   "withD2": true
+  },
+  "batch": {
+   "id": "batch",
+   "t": "Kuvage korraga terve manifest",
+   "d": "Laadige üles Excel või CSV mis tahes kujul, mis see saabus – CargoScreen leiab koodid isegi siis, kui need on maetud kirjeldavasse lahtrisse või andmed ei alga esimeselt realt, kontrollib iga rida ja teeb otsuse kogu faili kohta.",
+   "exampleWithRoute": "Marsruudiga: \"Liin 12 (vasemurd) ei saa sellel marsruudil tarnida – ülejäänu kustutatakse dokumendiga Y923.\"",
+   "exampleNoRoute": "Ilma marsruudita: koodi järgi, kui see on piiratud (eksport RE-sse / import RE-st) — „11 rida 24-st piirangute all”.",
+   "note": "Excel ja CSV täna; Tulemas on PDF. Kui real puudub kood, klassifitseerib CargoScreen selle kirjelduse järgi ja teatab, et nii oli.",
+   "withD2": true
+  },
+  "counterparty": {
+   "id": "counterparty",
+   "t": "Kontrollige osapooli, mitte ainult lasti",
+   "d": "Soovi korral lisage saatja, kaubasaaja või lõppkasutaja ja CargoScreen kontrollib neid 13 ametliku keelatud osapoolte nimekirja alusel — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred ja Nonproliferation, EU, UK OFSI, UN, Swiss SECO ja Canadian SEMA. Kaup võib olla puhas, kuid saaja mitte – siis blokeeritakse tehing sellest hoolimata.",
+   "example": "Nime sobitamine tegeleb transliteratsiooni ja õigekirjaga: „OOO Romashka” või „Ivan Petrov” vastendatakse isegi siis, kui loendis on need kirjutatud erinevalt, erinevas sõnajärjekorras või erineva ettevõtte vormiga.",
+   "note": "CargoScreen ei ütle kunagi, et osapool on „puhas“ – ainult „13 ametlikus sõelumisnimekirjas ei ole vastet seisuga {date}“. Võimalikud vasted kuvatakse koos skooriga, mida saate üle vaadata, mitte pimesi blokeeritud."
+  },
+  "snapshot": {
+   "id": "snapshot",
+   "t": "Dateeritud aruanne, mida saate kaitsta",
+   "d": "Iga seanss salvestatakse hetkepildina selle toimumise päeval – otsus, põhjused ja reeglid täpselt nii, nagu need kehtisid. Eksportige oma andmetega kaubamärgiga PDF-le.",
+   "example": "Kuue kuu pärast: „mille alusel te otsustasite, et seda saab saata?” → ava ajalugu, näita kuupäevaga aruannet koos reeglitega tarnepäeva seisuga.",
+   "note": "Hetktõmmis säilitab otsuse aluse, mitte ainult tulemuse – auditis näete, miks vastus oli siis roheline."
+  },
+  "windDown": {
+   "id": "wind-down",
+   "t": "Tea, kui kaua aken lahti on",
+   "d": "Kui kood sisaldab ajakastiga reeglit – vanade lepingute lõpetamise erand või tõusust tingitud piirang –, näitab CargoScreen pöördloendust: mitu päeva erand veel kestab, enne kui keeld rakendub.",
+   "example": "Rafineeritud vask, import seadmesse EU: lõpetamise erand kuni 25. jaanuarini 2027 – planeerige tarne maandumiseks enne selle sulgemist."
+  },
+  "profile": {
+   "id": "profile",
+   "t": "Vaadake, mis koodile on lisatud",
+   "d": "Sisestage kood ilma marsruudita ja CargoScreen näitab kõike sellel olevat: sanktsioonid suuna järgi, tollimaksud, dumpinguvastane võitlus, CBAM, kahesuguse kasutusega lipp, väärtusläved.",
+   "example": "7403 → tollimaks, dumpinguvastane staatus, sanktsioonijuhised, lipp CBAM — kaart enne marsruudi planeerimist.",
+   "note": "See on piirangute kaart, mitte otsus – ilma marsruudita ei ütle CargoScreen „saate saata”."
+  },
+  "reasoning": {
+   "id": "reasoning",
+   "t": "Iga kohtuotsus koos lisatud määrusega",
+   "d": "Iga kohtuotsuse all: milline meede või sanktsioon vallandati, link esmasele allikale (EUR-Lex, täpne lisa ja artikkel) ning lihtkeelne selgitus, mida see tähendab ja mida teha.",
+   "example": "\"Vaja on dokumenti Y923 — tõend, et kaup ei pärine Venemaalt. Ilma selleta hoitakse saadetist kinni.\"",
+   "note": "Kaks taset: tehniline joon (juriidiline tsitaat) ja lihtne selgitus. Advokaat näeb kirja; maakler näeb mõtet."
+  },
+  "crosscut": {
+   "eyebrow": "Kõiges",
+   "title": "Asjad, mis seda kõike koos hoiavad.",
+   "data": {
+    "t": "Peamised allikad, uuendatakse iga päev",
+    "d": "Andmed pärinevad otse ametlikest allikatest – EU TARIC iga päev, EUR-Lex sanktsioonide koondtekstid, nimetuste loendid – mitte kunagi kasutatud koondajatelt. Värskuse indikaator näitab, millal seda viimati värskendati, ja sanktsioonide kihti kontrollitakse käsitsi esmase allika suhtes."
+   },
+   "languages": {
+    "t": "Selgitused teie keeles",
+    "d": "Põhjuse selgitused on saadaval kaheksas keeles – inglise, vene, ukraina, läti, poola, saksa, leedu ja eesti keeles.",
+    "note": "Liides ja mõned tõlked on veel lõpetamisel; otsused ja koodid on kõigis keeltes täpsed."
+   },
+   "team": {
+    "t": "Töötage meeskonnana",
+    "d": "Kutsuge kolleege meili teel, jagage kontrollide ajalugu ja kvooti, määrake rollid (omanik / administraator / liige). Kaasas meeskonnaplaani."
+   }
+  },
+  "cta": {
+   "slogan": "Kontrollige tehingut, mitte ainult koodi.",
+   "primary": "Alusta tasuta",
+   "secondary": "Vaata hinda"
+  }
+ }
+}

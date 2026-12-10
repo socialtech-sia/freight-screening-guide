@@ -1,0 +1,1287 @@
+{
+ "common": {
+  "nav": {
+   "product": "Produkt",
+   "pricing": "Cennik",
+   "data": "Dane",
+   "insights": "Analizy",
+   "login": "Zaloguj się",
+   "signup": "Zacznij bezpłatnie",
+   "whoFor": "Dla kogo jest przeznaczony",
+   "whoForSub": "Wybierz swoją rolę — zobacz, jak pasuje CargoScreen.",
+   "segments": {
+    "brokers": {
+     "title": "Brokerzy celni",
+     "desc": "Kontrola każdej nogi TARIC i sankcje z zamrożoną ścieżką audytu."
+    },
+    "forwarders": {
+     "title": "Spedytorzy",
+     "desc": "Sprawdzaj każdy odcinek przed wyceną – unikaj tras o ograniczonym dostępie."
+    },
+    "compliance": {
+     "title": "Zespoły ds. zgodności",
+     "desc": "Gotowe dowodowe werdykty, cytowane źródła, zarejestrowane decyzje."
+    }
+   }
+  },
+  "footer": {
+   "tagline": "Sankcje dotyczące każdej nogi i kontrola TARIC dla agentów celnych, spedytorów i zespołów ds. zgodności w całym EU.",
+   "columns": {
+    "product": "Produkt",
+    "legal": "Informacje prawne",
+    "contact": "Kontakt"
+   },
+   "links": {
+    "terms": "Warunki świadczenia usług",
+    "privacy": "Polityka prywatności",
+    "cookies": "Polityka dotycząca plików cookie",
+    "disclaimer": "Pełne zastrzeżenie",
+    "refund": "Polityka zwrotów",
+    "cookieSettings": "Ustawienia plików cookie",
+    "contactForm": "Formularz kontaktowy",
+    "features": "Funkcje",
+    "about": "Informacje",
+    "hsDirectory": "Katalog kodów HS",
+    "pricing": "Plany cenowe",
+    "data": "Źródła danych"
+   },
+   "rights": "© 2026",
+   "productOf": "{brand} jest produktem {legalEntity} · Reģ.nr. {regNr} · {city} · © {year}"
+  },
+  "comingSoon": "Już wkrótce",
+  "cta": {
+   "startFree": "Zacznij bezpłatnie",
+   "talkToUs": "Porozmawiaj z nami",
+   "bookDemo": "Zarezerwuj wersję demonstracyjną",
+   "contactSales": "Skontaktuj się ze sprzedażą",
+   "sendMessage": "Wyślij wiadomość"
+  },
+  "offerPopup": {
+   "eyebrow": "Sprawdzanie wsadowe",
+   "offerTitle": "Sprawdź 200 kodów w kilka sekund",
+   "bullets": [
+    "Wgraj 50–200 kodów HS — werdykt dla każdego wiersza w około 2 sekundy.",
+    "Flagi podwójnego zastosowania i sankcji: werdykt dla każdego odcinka trasy z podaniem konkretnego rozporządzenia UE.",
+    "Oparte na 34 000+ kodach towarowych i 785 000+ środkach handlowych UE, aktualizowane codziennie z TARIC.",
+    "Datowany raport PDF do dokumentacji audytu celnego."
+   ],
+   "formTitle": "Rozpocznij bezpłatny 7-dniowy okres próbny — bez karty",
+   "formSub": "Podaj służbowy e-mail — w kolejnym kroku ustawiasz hasło oraz podajesz firmę i kraj.",
+   "emailLabel": "Służbowy e-mail",
+   "emailPlaceholder": "you@company.com",
+   "submit": "Rozpocznij bezpłatny okres próbny",
+   "invalidEmail": "Podaj prawidłowy adres e-mail.",
+   "note": "Karta nie jest wymagana. Możesz anulować w każdej chwili.",
+   "close": "Zamknij"
+  },
+  "misc": {
+   "learnMore": "Dowiedz się więcej",
+   "explore": "Otwórz",
+   "seeHowItFits": "CargoScreen dla Twojej roli",
+   "compareAllPlans": "Porównaj wszystkie plany →",
+   "seePricing": "Zobacz ceny",
+   "liveExamples": "Przykłady na żywo",
+   "step": "Krok {n}",
+   "pain": "Ból",
+   "win": "Wygrana",
+   "related": "Powiązane",
+   "example": "Przykład",
+   "forYourRole": "CargoScreen dla Twojej roli",
+   "snapshotPdf": "Migawka · PDF\nPodgląd",
+   "preview": "Podgląd",
+   "seeLiveVerdict": "Zobacz werdykt na żywo",
+   "detailsTitle": "Dane firmy"
+  },
+  "language": {
+   "title": "Język",
+   "change": "Zmień język"
+  },
+  "notFound": {
+   "code": "404",
+   "title": "Nie znaleziono strony",
+   "subtitle": "Strona, której szukasz nie istnieje lub została przeniesiona.",
+   "home": "Idź do domu"
+  },
+  "errorBoundary": {
+   "title": "Ta strona nie została załadowana",
+   "body": "Coś poszło nie tak po naszej stronie. Możesz spróbować odświeżenia lub wrócić do domu.",
+   "retry": "Spróbuj ponownie",
+   "home": "Idź do domu"
+  },
+  "verdicts": {
+   "green": "Można wysłać",
+   "amber": "Wymagana weryfikacja",
+   "red": "Nie wysyłać"
+  },
+  "legRoles": {
+   "Export": "Eksport",
+   "Transit": "Przejście\nImport",
+   "Import": "Import"
+  },
+  "verdictCard": {
+   "hs": "HS",
+   "reason": "Powód",
+   "windDown": "Odpoczynek\nŹródło",
+   "source": "Źródło",
+   "sourceFallback": "rozporządzenie",
+   "pdfReport": "Raport PDF"
+  },
+  "cookies": {
+   "title": "Używamy plików cookie",
+   "body": "Ściśle niezbędne pliki cookie zapewniają działanie CargoScreen. Za Twoją zgodą używamy również funkcjonalnych, analitycznych i marketingowych plików cookie. Możesz zaakceptować wszystko, odrzucić wszystko lub wybrać według kategorii. Szczegóły znajdziesz w naszym {policy}.",
+   "policyLink": "Polityka dotycząca plików cookie",
+   "acceptAll": "Zaakceptuj wszystko",
+   "rejectAll": "Odrzuć wszystko",
+   "settings": "Ustawienia plików cookie",
+   "dialogTitle": "Ustawienia plików cookie",
+   "dialogDescription": "Wybierz, jakie kategorie plików cookie może używać CargoScreen. Możesz to zmienić w dowolnym momencie w stopce. Zobacz nasz {policy}.",
+   "alwaysOn": "Zawsze włączone",
+   "savePreferences": "Zapisz preferencje",
+   "ariaConsent": "Zgoda na pliki cookie",
+   "categories": {
+    "necessary": {
+     "title": "Bezwzględnie konieczne",
+     "description": "Wymagane do uruchomienia usługi — uwierzytelnianie, bezpieczeństwo i przechowywanie wybranych plików cookie. Zawsze włączone."
+    },
+    "functional": {
+     "title": "Funkcjonalny",
+     "description": "Zapamiętuje preferencje, takie jak opcje języka i interfejsu."
+    },
+    "analytics": {
+     "title": "Analityka",
+     "description": "Pomóż nam zrozumieć zbiorcze wykorzystanie, abyśmy mogli ulepszyć CargoScreen."
+    },
+    "marketing": {
+     "title": "Marketing",
+     "description": "Wsparcie kampanii i atrybucji. Wyłączone, chyba że się zgodzisz."
+    }
+   }
+  },
+  "plans": {
+   "names": {
+    "free": "Bezpłatny",
+    "pro": "Pro\nZespół",
+    "team": "Zespół",
+    "business": "Biznes",
+    "enterprise": "Przedsiębiorstwo"
+   },
+   "taglines": {
+    "free": "Do sporadycznych kontroli i dla początkujących użytkowników.",
+    "pro": "Dla aktywnego brokera lub biura spedytora.",
+    "team": "Dla małego zespołu ds. zgodności.",
+    "business": "Do operacji o dużej objętości.",
+    "enterprise": "Dla dużych grup o niestandardowych potrzebach."
+   },
+   "ctas": {
+    "startFree": "Zacznij bezpłatnie",
+    "contactSales": "Skontaktuj się ze sprzedażą\nSpołeczność"
+   },
+   "support": {
+    "community": "Standard",
+    "standard": "Priorytet",
+    "priority": "Priorytetowe",
+    "dedicated_sla": "Dedykowana umowa SLA"
+   },
+   "api": {
+    "full": "Pełny",
+    "readOnly": "Tylko do odczytu ({calls}/mies.)",
+    "calls": "{calls}/mies.",
+    "none": "—"
+   },
+   "history": {
+    "one": "1 mies.",
+    "n": "{n} mies.",
+    "unlimited": "∞"
+   },
+   "infinity": "∞",
+   "custom": "Niestandardowe",
+   "mostPopular": "Najpopularniejszy",
+   "annualDiscountNote": "Oszczędź ~17% — dwa miesiące za darmo",
+   "billedAnnually": "≈ {price}/mies. rozliczane rocznie",
+   "perMonth": "/mies.",
+   "perYear": "/rok",
+   "comingBadge": "Nadchodzi",
+   "annualBadge": "-17%",
+   "ariaBilling": "Okres rozliczeniowy",
+   "rows": {
+    "screensPerMonth": "Pokazy / miesiąc",
+    "seats": "Siedzenia\nHistoria",
+    "history": "Historia",
+    "batch": "Partia (Excel/CSV) wierszy/mies.",
+    "watchlist": "Kody listy obserwacyjnej\nWsparcie dla",
+    "api": "Dostęp do API",
+    "support": "Wsparcie",
+    "perLegVerdict": "Werdykt dotyczący trasy dla każdego odcinka",
+    "pdfReport": "Raport PDF z podsumowaniem",
+    "classification": "Opis wierszy klasyfikacji/mies",
+    "alerts": "Zmień alerty",
+    "level3": "Trasy alternatywne (poziom 3)\nFunkcja",
+    "sso": "SSO",
+    "feature": "Funkcja"
+   }
+  }
+ },
+ "disclaimers": {
+  "D1": "CargoScreen jest narzędziem informacyjnym. Jej wynik nie stanowi porady prawnej i nie zastępuje konsultacji z wykwalifikowanym specjalistą ds. ceł lub sankcji. Werdykty odzwierciedlają dane dostępne w CargoScreen na dzień kontroli.",
+  "D2": "Ten kod towaru został zasugerowany automatycznie na podstawie opisu tekstowego (pokazano pewność). Prawnie wiążąca klasyfikacja wydawana jest wyłącznie przez organy celne jako Wiążąca Informacja Taryfowa (BTI).",
+  "D3": "Przewóz tych towarów na tej trasie jest ograniczony."
+ },
+ "home": {
+  "meta": {
+   "title": "Kod CN i TARIC — sprawdzenie sankcji ładunku | CargoScreen",
+   "description": "Sprawdzenie kodu CN i TARIC oraz sankcji UE na każdym odcinku trasy. Towary podwójnego zastosowania, zakazy i podstawa prawna — dla agencji celnych i spedytorów."
+  },
+  "numbers": {
+   "daily": "Codziennie",
+   "labels": {
+    "codes": "Kody towarowe (3 systemy)",
+    "measures": "Śledzone środki celne",
+    "lists": "Listy podmiotów objętych sankcjami (USA · UE · Wielka Brytania · ONZ · CH · CA)",
+    "languages": "Języki interfejsu",
+    "updates": "Aktualizacje TARIC z oficjalnych źródeł"
+   },
+   "asOf": "Dane na sierpień 2026 · źródła: EUR-Lex, EU TARIC (Tullverket), OFAC, ONZ, UK OFSI"
+  },
+  "radar": {
+   "label": "Radar regulacyjny",
+   "tail": "— CargoScreen śledzi to codziennie za Ciebie."
+  },
+  "codeSystems": {
+   "title": "Twój kod. Twój system.",
+   "chips": [
+    "EU TARIC/CN",
+    "UKTZED (Україна)",
+    "ТН ВЕД (ЕАЭС)"
+   ],
+   "body": "Brokerzy w Rydze, Kijowie i Ałmaty wpisują kody we własnej klasyfikacji. CargoScreen odnajduje kod w jego krajowej nomenklaturze — z opisami w języku narodowym — i sprawdza go pod kątem sankcji UE poprzez wspólny rdzeń HS6.",
+   "note": "Krajowe stawki celne dla UKTZED/EAEU są w planach; kontrola sankcji UE działa już dziś."
+  },
+  "sources": {
+   "title": "Oparte na źródłach pierwotnych — nie na streszczeniach.",
+   "note": "Dzienniki urzędowe i strumienie danych maszynowych, aktualizowane we własnym rytmie."
+  },
+  "hero": {
+   "kicker": "Wiedz, co wieziesz.",
+   "h1": "Sprawdzanie kodu CN i TARIC oraz sankcji dla spedytorów",
+   "sub": "Kontrola sankcji dla ładunku na podstawie źródeł pierwotnych UE, odcinek po odcinku. Jeden kod towarowy potrafi znaleźć się w trzech załącznikach sankcyjnych naraz, w każdym na innych warunkach — a kara, zatrzymanie i demurrage obciążają spedytora, nie nadawcę. CargoScreen zamienia kod towaru i trasę w jasny werdykt wraz z załączonymi przepisami.",
+   "ctaPrimary": "Zacznij za darmo — 7 dni Pro",
+   "ctaSecondary": "Zobacz werdykt na żywo ↓",
+   "ctaNote": "Pełny dostęp do Pro przez 7 dni. Bez karty.",
+   "trustLine": "Oparty na źródłach podstawowych EU TARIC i EUR-Lex · aktualizowany codziennie.",
+   "heroCase": {
+    "hsCode": "0302",
+    "goods": "Ryby mrożone, słodkowodne\nImport",
+    "overall": "green",
+    "legs": [
+     {
+      "id": "hl1",
+      "role": "Import",
+      "from": "DE",
+      "to": "FR",
+      "verdict": "green"
+     }
+    ],
+    "reason": "Przemieszczanie mrożonych ryb wewnątrz EU. Żadne sankcje nie pasują. Nie jest wymagane pozwolenie na eksport.",
+    "sourceHref": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028"
+   }
+  },
+  "oneCode": {
+   "eyebrow": "Jeden kod — trzy trasy",
+   "title": "Ten sam towar. Różne trasy. Różne werdykty.",
+   "sub": "Wybierz kierunek — werdykt się zmieni.",
+   "code": "8471 30 00",
+   "goods": "Komputery przenośne (laptopy)",
+   "origin": "Pochodzenie: Łotwa",
+   "destinations": {
+    "de": "Niemcy",
+    "rs": "Serbia",
+    "by": "Białoruś"
+   },
+   "panels": {
+    "de": {
+     "status": "Dozwolone",
+     "reason": "Przemieszczenie wewnątrz UE — brak ograniczeń eksportowych dla tego kodu.",
+     "note": "Obowiązują standardowe formalności celne."
+    },
+    "rs": {
+     "status": "Warunkowo",
+     "reason": "Może być wymagane zezwolenie eksportowe — dla tego kodu zalecana kontrola podwójnego zastosowania.",
+     "note": "Sprawdź wymogi licencyjne przed rezerwacją."
+    },
+    "by": {
+     "status": "Zakazane",
+     "reason": "Zakazane na mocy rozporządzenia UE 765/2006 — laptopy należą do towarów zakazanych dla Białorusi.",
+     "note": "Źródło: EUR-Lex, rozp. (UE) 765/2006"
+    }
+   },
+   "disclaimer": "Przykład ilustracyjny — werdykty są generowane dla każdej przesyłki na dzień kontroli.",
+   "cta": "Zacznij za darmo"
+  },
+  "proof": {
+   "eyebrow": "Datowany dowód",
+   "title": "Dowód, który obroni się później.",
+   "body": "Kontrola celna może przyjść wiele miesięcy po wysyłce. Raport CargoScreen to datowany zapis: co mówiły przepisy, jakie źródła, jaki werdykt — dokładnie na dzień sprawdzenia.",
+   "caption": "Każde sprawdzenie jest zamrożone na swoją datę — powody, źródła, werdykty.",
+   "footnote": "Raporty pozostają w Twojej historii i można je pobrać ponownie w dowolnym momencie.",
+   "stamp": "SNAPSHOT · 12 marca 2026 · 14:32 CET",
+   "doc": {
+    "kicker": "Raport ze sprawdzenia",
+    "reportNo": "Raport ze sprawdzenia nr CS-2026-0312-114",
+    "routeLabel": "Trasa",
+    "route": "Ryga (LV) → Taszkent (UZ)",
+    "thCode": "Kod",
+    "thVerdict": "Werdykt",
+    "thReason": "Powód",
+    "rows": [
+     {
+      "code": "8471 30 00",
+      "verdict": "green",
+      "status": "Dozwolone",
+      "reason": "Brak ograniczeń eksportowych dla tego kodu i trasy."
+     },
+     {
+      "code": "8537 10 91",
+      "verdict": "green",
+      "status": "Dozwolone",
+      "reason": "Nieujęte w załączniku VII do rozp. (UE) 833/2014."
+     },
+     {
+      "code": "8457 10 10",
+      "verdict": "amber",
+      "status": "Warunkowe",
+      "reason": "Wymagana weryfikacja podwójnego zastosowania przed eksportem."
+     }
+    ],
+    "sourcesLabel": "Źródła",
+    "sources": "EU TARIC (stan na 12.03.2026) · rozp. (UE) 833/2014 skonsolidowane 17.07.2026 · OFAC SDN (12.03.2026)",
+    "disclaimer": "Wynik informacyjny. To nie jest porada prawna. Werdykt odzwierciedla źródła na powyższą datę."
+   },
+   "timeline": [
+    "12 marca — przesyłka sprawdzona, PDF zapisany",
+    "20 czerwca — kontrola celna zadaje pytania",
+    "Pokazujesz zapis z 12 marca — przepisy w brzmieniu z tamtego dnia"
+   ]
+  },
+  "routeMap": {
+   "title": "Każda trasa opowiada inną historię",
+   "sub": "Ten sam towar może być dozwolony do jednego kraju i objęty ograniczeniami w innym. CargoScreen sprawdza kod i trasę razem.",
+   "coverage": "Zakres sankcji UE i TARIC",
+   "hub": "Ryga",
+   "mapAlt": "Poglądowe trasy weryfikacji z Rygi po UE i rynkach sąsiednich.",
+   "tooltipNote": "Trasa sprawdzona pod kątem sankcji UE",
+   "tooltipNoteDualUse": "Może być wymagane zezwolenie na towary podwójnego zastosowania",
+   "statuses": {
+    "permitted": "Dozwolone",
+    "conditional": "Warunkowe",
+    "restricted": "Ograniczone"
+   },
+   "note": "Trasy poglądowe — każda przesyłka jest sprawdzana indywidualnie"
+  },
+  "demo": {
+   "eyebrow": "Przykłady na żywo",
+   "title": "Jak wygląda werdykt CargoScreen?",
+   "leadIn": "Każdy wynik CargoScreen to jeden werdykt — „Nie wysyłać”, „Wymaga sprawdzenia” lub „Można wysyłać” — powiązany z dokładnym przepisem, który go wytworzył. Trzy przypadki poniżej to prawdziwe kontrole na żywych danych EU TARIC i EUR-Lex z 17 lipca 2026 r.: blokada eksportu, import w okresie przejściowym i zielony ruch wewnątrz UE.",
+   "subtitle": "Prawdziwe pokazy z CargoScreen. Wybierz sprawę.",
+   "asOf": "Dane bieżące na dzień 17 lipca 2026 r.\nCentrum obróbcze",
+   "cases": [
+    {
+     "id": "cnc-kg",
+     "title": "CNC → Kirgistan\nEksport",
+     "goods": "Centrum obróbcze CNC",
+     "code": "8457 10",
+     "codeLabel": "HS 8457.10",
+     "legs": [
+      {
+       "label": "Export",
+       "from": "EU",
+       "to": "KG",
+       "verdict": "red"
+      }
+     ],
+     "verdict": "red",
+     "reason": "Obrabiarka wymieniona jako przedmiot podwójnego zastosowania / wspólny przedmiot o wysokim priorytecie. Wywóz do Kirgistanu objęty monitorowaniem przeciwdziałającym obejściu środków w związku z podejrzeniem powrotnego wywozu do Rosji.",
+     "source_regulation": "Rozporządzenie (EU) 2021/821, załącznik I (podwójnego zastosowania) · Wspólny wykaz produktów o wysokim priorytecie",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+     "wind_down": null
+    },
+    {
+     "id": "cu-ru-de",
+     "title": "Miedź rafinowana → Niemcy",
+     "goods": "Katody z rafinowanej miedzi\nImport",
+     "code": "7403",
+     "codeLabel": "HS 7403",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "RU",
+       "to": "DE",
+       "verdict": "amber"
+      }
+     ],
+     "verdict": "amber",
+     "reason": "Ograniczenie dotyczy okresu likwidacyjnego dla kontraktów zawartych przed datą graniczną. Import dozwolony na mocy przepisów przejściowych; wymagany dokument potwierdzający datę zawarcia umowy.",
+     "source_regulation": "Rozporządzenie (EU) 833/2014, art. 3g",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0833",
+     "wind_down": "Okres przejściowy dla istniejących umów."
+    },
+    {
+     "id": "fish-de-fr",
+     "title": "Ryby mrożone → Francja",
+     "goods": "Ryby mrożone, słodkowodne\nImport",
+     "code": "0302",
+     "codeLabel": "HS 0302",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "DE",
+       "to": "FR",
+       "verdict": "green"
+      }
+     ],
+     "verdict": "green",
+     "reason": "Ruch wewnątrz EU. Żadnych ceł, żadnych sankcji, żadnych licencji eksportowych.",
+     "source_regulation": "TFEU Nr art. 28 (swobodny przepływ towarów w unii celnej)",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028",
+     "wind_down": null
+    }
+   ]
+  },
+  "how": {
+   "title": "Jak CargoScreen sprawdza ładunek?",
+   "leadIn": "Podajesz CargoScreen kod TARIC lub opis towaru i trasę; system zwraca werdykt dla każdego odcinka — eksport, tranzyt, import — cytuje przepis stojący za każdą decyzją i zamraża odpowiedź w datowanym PDF-ie. Trzy kroki, pięć sekund i możliwy do obrony zapis w dniu wysyłki.",
+   "steps": [
+    {
+     "t": "Wprowadź kod i trasę",
+     "d": "Kod TARIC, UKTZED lub TN VED — lub opis produktu — plus miejsce pochodzenia, tranzyt i miejsce docelowe."
+    },
+    {
+     "t": "Uzyskaj werdykt dotyczący każdej nogi",
+     "d": "Eksport z miejsca pochodzenia, każdy etap tranzytu, import do miejsca docelowego — każdy sprawdzany jest według własnego poziomu reguł. Widzisz dokładnie, gdzie leży problem."
+    },
+    {
+     "t": "Zachowaj dowód",
+     "d": "Do każdego werdyktu dołączona jest regulacja źródłowa i datowana migawka PDF — co mówiła zasada w dniu wysyłki."
+    }
+   ],
+   "snapshotHint": "Ta migawka jest Twoją obroną, jeśli urząd celny zapyta kilka miesięcy później."
+  },
+  "capabilities": {
+   "eyebrow": "Co możesz zrobić",
+   "title": "Jedno narzędzie do wszystkich kwestii — towary, trasy i strony.",
+   "sub": "To nie jest wyszukiwanie kodu. Odpowiedź na pytanie „Czy ta transakcja może dojść do skutku?” wraz z regulaminem w załączeniu.",
+   "items": [
+    {
+     "id": "screening",
+     "t": "Kod + sprawdzanie trasy",
+     "d": "Wprowadź kod i trasę — uzyskaj ocenę dla każdego odcinka: eksport, tranzyt, import, każdy sprawdzany osobno."
+    },
+    {
+     "id": "smart-check",
+     "t": "Inteligentne sprawdzenie za pomocą zwykłego tekstu",
+     "d": "Wklej adres e-mail klienta lub luźną listę produktów — system pobiera towar i trasę i zwraca werdykt."
+    },
+    {
+     "id": "batch",
+     "t": "Wyświetl cały manifest",
+     "d": "Prześlij Excel lub CSV w takiej postaci, w jakiej jest — CargoScreen znajduje kody, sprawdza każdą linię, oznacza problematyczne elementy."
+    },
+    {
+     "id": "counterparty",
+     "t": "Sprawdź strony, a nie tylko towary",
+     "d": "Opcjonalnie sprawdzaj nadawcę, odbiorcę i użytkownika końcowego wobec 13 oficjalnych list podmiotów objętych zakazami, w tym US BIS Entity List."
+    },
+    {
+     "id": "snapshot",
+     "t": "Przestarzały PDF, którego możesz bronić",
+     "d": "Każdy czek jest zapisywany jako migawka danego dnia — dowód dołożenia należytej staranności, jeśli urząd celny poprosi o to kilka miesięcy później."
+    },
+    {
+     "id": "data",
+     "t": "Źródła pierwotne, aktualizowane codziennie",
+     "d": "Oparty na EU TARIC i skonsolidowanych tekstach sankcji EUR-Lex — a nie na używanych agregatorach."
+    },
+    {
+     "id": "watchlist",
+     "t": "Obserwuj kody i otrzymuj alerty o zmianie przepisów",
+     "d": "Dodaj kody do listy obserwowanych i otrzymuj e-mail, gdy środek lub sankcja ich dotycząca się zmieni — o nowym pakiecie dowiesz się przed klientem."
+    },
+    {
+     "id": "dual-use",
+     "t": "Podwójne zastosowanie — na podstawie parametrów",
+     "d": "Odpowiedz na krótki kwestionariusz o towarze — albo pozwól CargoScreen wypełnić go z karty katalogowej — aby zobaczyć, czy podpada pod pozycję kontrolną."
+    },
+    {
+     "id": "uk-goods",
+     "t": "Sankcje brytyjskie na odcinkach GB",
+     "d": "Trasy przez Wielką Brytanię są sprawdzane w ramach brytyjskich reżimów sankcyjnych wobec Rosji i Białorusi, z odnośnikami do legislation.gov.uk — nie tylko obraz UE."
+    }
+   ],
+   "cta": "Zobacz wszystko, co potrafi CargoScreen →"
+  },
+  "why": {
+   "title": "Dlaczego portal TARIC lub konsultant nie wystarczą?",
+   "leadIn": "Portale taryfowe, konsultanci i arkusze rozwiązują tylko część pytania i pozostawiają resztę tobie. CargoScreen zamienia dane TARIC, załączniki sankcyjne i listy podwójnego zastosowania w jeden werdykt — szybciej niż prawnik celny, aktualnie zgodnie z ostatnim pakietem sankcyjnym i taniej niż nieaktualny arkusz wewnętrzny.",
+   "columns": [
+    {
+     "t": "Przeglądarka taryf",
+     "d": "Krajowe portale TARIC pokazują środki — ale bez werdyktu i nie znają załączników dotyczących sankcji. Nadal sam czytasz trzy regulaminy."
+    },
+    {
+     "t": "Konsultant",
+     "d": "Godzina pracy prawnika celnego kosztuje 150–300 euro i zajmuje kilka dni. Pokaz trwa pięć sekund i przytacza te same źródła pierwotne."
+    },
+    {
+     "t": "Arkusz kalkulacyjny",
+     "d": "Twoja lista zgodności traci ważność w dniu, w którym wyląduje kolejny pakiet sankcji. Nasze aktualizują się codziennie i są ponownie wydawane przy każdym opakowaniu."
+    }
+   ]
+  },
+  "trust": {
+   "title": "Skąd pochodzą dane CargoScreen?",
+   "leadIn": "CargoScreen czyta bezpośrednio z dystrybucji EU TARIC i skonsolidowanych tekstów sankcji EUR-Lex — tych samych źródeł pierwotnych, których używa organ celny. 785 867 środków na 34 075 kodach jest odświeżanych codziennie, a każdy werdykt na stronie ma przypis do konkretnego przepisu, a nie do wtórnego agregatora.",
+   "stats": [
+    {
+     "k": "EU-27 · TARIC",
+     "v": "Każdy środek celny EU, wszystkie 27 państw członkowskich."
+    },
+    {
+     "k": "785 867 pomiarów · 34 075 kodów",
+     "v": "Pełny obraz taryfowy i pozataryfowy EU — cła, antydumping, kontyngenty, CBAM, licencje i zakazy."
+    },
+    {
+     "k": "Aktualizowane codziennie",
+     "v": "Pobierany codziennie z oficjalnej dystrybucji EU — nigdy nieaktualny werdykt w dniu wysyłki."
+    },
+    {
+     "k": "EUR-Lex 833/2014 i 765/2006",
+     "v": "Załączniki dotyczące sankcji przeanalizowane na podstawie skonsolidowanych tekstów prawnych oraz Common High Priority List."
+    },
+    {
+     "k": "Każdy werdykt podaje swoje źródło",
+     "v": "Nie ma wyroku bez odpowiednich przepisów."
+    },
+    {
+     "k": "Ścieżka audytu przy każdej kontroli",
+     "v": "Każdy pokaz jest przechowywany jako datowana migawka."
+    }
+   ],
+   "packages": "Uwzględniono aktualne pakiety sankcji EU. Kiedy wyląduje nowy pakiet, nasze załączniki są ponownie wydawane – a nie poprawiane ręcznie.",
+   "cta": "Zobacz nasze źródła danych →"
+  },
+  "snapshot": {
+   "title": "Werdykt zamrożony w dniu wysyłki.",
+   "body": "Służba celna może zakwestionować przesyłkę kilka miesięcy po jej przemieszczeniu. CargoScreen rejestruje każdy seans w formie datowanej migawki: kod, trasa, werdykt i dokładna zasada obowiązująca danego dnia. Kiedy pojawia się pytanie, pokazujesz zapis, a nie swoją pamięć.",
+   "caption": "Możliwość obrony ścieżki audytu, której nie zapewnia żaden proces ręczny.",
+   "badgeDate": "na dzień 17 lipca 2026 r",
+   "pdfLabel": "Migawka · PDF\nTrasa",
+   "rows": [
+    {
+     "k": "HS code",
+     "v": "8457 10"
+    },
+    {
+     "k": "Werdykt",
+     "v": "UE → KG"
+    },
+    {
+     "k": "Werdykt",
+     "v": "Nie wysyłaj — ograniczenia\nŹródło"
+    },
+    {
+     "k": "Źródło",
+     "v": "Nr rej. (EU) 2021/821 · Załącznik I"
+    },
+    {
+     "k": "Sprawdzone",
+     "v": "17 lipca 2026, 09:14 UTC"
+    }
+   ]
+  },
+  "who": {
+   "title": "Kto korzysta z CargoScreen na co dzień?",
+   "leadIn": "CargoScreen jest zbudowany dla osób, które podpisują deklaracje celne, rezerwują ciężarówki i odpowiadają audytorowi. Agenci celni, spedytorzy i wewnętrzne zespoły compliance używają go do sprawdzania towarów, tras i kontrahentów przed wysyłką — z datowanym PDF-em do akt.",
+   "segments": [
+    {
+     "role": "Agenci celni",
+     "pain": "Obowiązek jest określony w podpisanej przez Ciebie deklaracji.",
+     "win": "Możliwy do obrony werdykt i PDF dla pliku w ciągu kilku sekund.",
+     "href": "/dla/brokerow-celnych"
+    },
+    {
+     "role": "Spedytorzy",
+     "pain": "Nosisz to, płacisz karę.",
+     "win": "Sprawdź ładunek przed jego przyjęciem.",
+     "href": "/dla/spedytorow"
+    },
+    {
+     "role": "Zespoły ds. zgodności",
+     "pain": "Odczyt EUR-Lex ręcznie nie powoduje skalowania.",
+     "win": "Przegląd poszczególnych nóg ze źródłami i ścieżką audytu.",
+     "href": "/dla/zespolow-compliance"
+    }
+   ]
+  },
+  "pricing": {
+   "title": "Prosta wycena. Poważny minus, jeśli pominiesz czek.",
+   "monthly": "Co miesiąc",
+   "annual": "Roczne",
+   "anchor": "Godzina pracy prawnika celnego kosztuje 150–300 euro. Jedna skonfiskowana przesyłka to dziesiątki tysięcy. Siedem dni Pro — za darmo i bez karty.",
+   "compareAll": "Porównaj wszystkie funkcje →"
+  },
+  "faq": {
+   "title": "Proste odpowiedzi.",
+   "items": [
+    {
+     "id": "legal",
+     "q": "Czy to jest porada prawna?",
+     "a": "Nr CargoScreen jest narzędziem informacyjnym i nie zastępuje wykwalifikowanego specjalisty ds. ceł lub sankcji.",
+     "withD1": true
+    },
+    {
+     "id": "data",
+     "q": "Skąd pochodzą dane?",
+     "a": "EU TARIC poprzez oficjalną codzienną dystrybucję i załączniki dotyczące sankcji ze skonsolidowanych tekstów EUR-Lex rozporządzeń 833/2014 i 765/2006 plus Common High Priority List. Aktualizowane codziennie."
+    },
+    {
+     "id": "codes",
+     "q": "Czy obsługujesz kody ukraińskie i EAEU?",
+     "a": "CargoScreen obejmuje kody towarowe EU TARIC/CN, ukraiński UKTZED oraz TN VED EAEU (RU·BY·KZ·KG·AM) — wpisz kod w swoim systemie — oraz brytyjskie sankcje towarowe na odcinkach do Wielkiej Brytanii (UK Russia & Belarus Sanctions Regulations)."
+    },
+    {
+     "id": "alt-route",
+     "q": "Czy możesz zaproponować alternatywną trasę?",
+     "a": "Tylko wtedy, gdy ograniczenie dotyczy odcinka tranzytowego, a towary są od początku do końca legalne. W przypadku towarów zabronionych nigdy."
+    },
+    {
+     "id": "ru-companies",
+     "q": "Czy obsługujecie firmy zarejestrowane w Rosji?",
+     "a": "nr"
+    },
+    {
+     "id": "confidential",
+     "q": "Czy moje dane kontrolne są poufne?",
+     "a": "Twoje sprawdzenia są Twoje. Nie sprzedajemy ich ani nie udostępniamy."
+    }
+   ]
+  },
+  "finalCta": {
+   "slogan": "Odpowiedzialność leży po Twojej stronie. Odpowiedź jest tutaj.",
+   "primary": "Zacznij za darmo — 7 dni Pro",
+   "secondary": "Porozmawiaj z nami"
+  }
+ },
+ "pricing": {
+  "meta": {
+   "title": "CargoScreen — sankcje i plany kontroli taryf",
+   "description": "Przejrzyste ceny EU. Darmowy plan, nie wymaga karty. Wyższe poziomy zwiększają głośność, automatyzację i API. Każdy plan działa na tych samych danych ze źródła podstawowego."
+  },
+  "h1": "Ceny, które kosztują mniej niż jedna skonfiskowana przesyłka.",
+  "sub": "Każdy plan opiera się na tych samych danych z pierwotnego źródła. Wyższe poziomy zwiększają głośność, automatyzację i API.",
+  "anchor": "Godzina pracy prawnika celnego kosztuje 150–300 euro. Jedna skonfiskowana przesyłka to dziesiątki tysięcy. Siedem dni Pro — za darmo i bez karty.",
+  "monthly": "Co miesiąc",
+  "annual": "Roczne",
+  "compareTitle": "Porównaj wszystkie funkcje",
+  "compareSub": "Pełny obraz — wszystko zawarte w każdym planie, obok siebie.\nFunkcja",
+  "columns": {
+   "feature": "Funkcja",
+   "coming": "Nadchodzi"
+  },
+  "billingFaq": {
+   "title": "Pytania dotyczące rozliczeń",
+   "items": [
+    {
+     "id": "vat",
+     "q": "Czy ceny zawierają VAT czy bez?",
+     "a": "Ceny nie obejmują VAT. W stosownych przypadkach firmy zarejestrowane w EU pobierają opłaty w ramach mechanizmu odwrotnego obciążenia."
+    },
+    {
+     "id": "pay",
+     "q": "Jak mogę zapłacić?\nKarta",
+     "a": "i polecenie zapłaty SEPA. Rozliczenia są miesięczne lub roczne — roczne pozwalają zaoszczędzić dwa miesiące."
+    },
+    {
+     "id": "cancel",
+     "q": "Czy mogę anulować w dowolnym momencie?",
+     "a": "Tak. Dostęp zachowujesz do końca opłaconego okresu."
+    },
+    {
+     "id": "limit",
+     "q": "Co się stanie, gdy osiągnę limit?",
+     "a": "Zostanie wyświetlony monit o aktualizację. Nie doliczamy niespodziewanych opłat za nadwyżki."
+    }
+   ]
+  }
+ },
+ "data": {
+  "meta": {
+   "title": "CargoScreen źródła danych — EU TARIC i EUR-Lex sankcje",
+   "description": "Każdy werdykt dotyczący CargoScreen wywodzi się z głównego źródła: codziennej dystrybucji EU TARIC, skonsolidowanych tekstów dotyczących sankcji EUR-Lex oraz Common High Priority List."
+  },
+  "h1": "Każdy werdykt wywodzi się z głównego źródła.",
+  "sub": "Żadnych agregatorów, żadnych „informacyjnych” list stron trzecich stojących za werdyktem. CargoScreen jest zbudowany bezpośrednio na oficjalnych danych i tekstach prawnych EU — i jest to zaznaczone na każdym pokazie.",
+  "coverageTitle": "O czym dzisiaj mówimy",
+  "layers": [
+   {
+    "id": "taric",
+    "title": "Taryfa i środki (EU-27)",
+    "body": "Pełny obraz TARIC z oficjalnej dziennej dystrybucji EU: cła, antydumping, kontyngenty, CBAM, licencje, zakazy. {measures} mierzy kody towarów {codes}.",
+    "measures": "785,867",
+    "codes": "34,075",
+    "coming": false
+   },
+   {
+    "id": "sanctions",
+    "title": "Załączniki dotyczące sankcji",
+    "body": "Analiza ze skonsolidowanego tekstu EUR-Lex rozporządzeń (EU) nr 833/2014 i 765/2006, z Common High Priority List — ograniczenia importu, eksportu i tranzytu, z okresami i poziomami likwidacji.",
+    "coming": false
+   },
+   {
+    "id": "parties",
+    "title": "Strony objęte sankcjami",
+    "body": "Sprawdzanie wobec 13 oficjalnych list podmiotów objętych zakazami — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred i Nonproliferation, EU, UK OFSI, UN, Swiss SECO oraz Canadian SEMA.",
+    "coming": true
+   }
+  ],
+  "cadenceTitle": "Częstotliwość aktualizacji",
+  "cadence": "Dane taryfowe i pomiarowe są odświeżane codziennie z oficjalnej dystrybucji EU. Załączniki dotyczące sankcji są ponownie wydawane na każdym pakiecie sankcji EU — nie są poprawiane ręcznie. Każdy seans jest opatrzony datą, kiedy jego dane były aktualne.",
+  "roadmapTitle": "W planie działania",
+  "roadmap": "Ukraińska nomenklatura UKTZED i EAEU TN VED, krajowe poziomy podatków i dodatkowe listy sankcji znajdują się w planie działania. Źródła dodajemy tylko wtedy, gdy możemy je zakotwiczyć w przepisie pierwotnym.\nMetodologia",
+  "methodTitle": "Metodologia",
+  "method": "Jeżeli źródłem jest jedynie agregator wtórny, używamy go do kontroli krzyżowych – nigdy jako podstawy werdyktu. W każdym wyroku powołano się na samo rozporządzenie.",
+  "ctaPrimary": "Zobacz to w akcji",
+  "ctaSecondary": "Zacznij bezpłatnie"
+ },
+ "contact": {
+  "meta": {
+   "title": "Skontaktuj się z CargoScreen",
+   "description": "Porozmawiaj z zespołem CargoScreen na temat zasięgu, warunków Enterprise lub pilotażu."
+  },
+  "h1": "Porozmawiaj z nami.",
+  "sub": "Pytania dotyczące zasięgu, warunków Enterprise lub pilotażu — skontaktujemy się z Tobą.",
+  "enterprise": "Szukasz przedsiębiorstwa? Podaj swoje wolumeny, a my przygotujemy warunki.",
+  "form": {
+   "name": "Nazwa\nFirma",
+   "company": "Firma",
+   "email": "E-mail służbowy",
+   "role": "Rola",
+   "roles": [
+    "Broker celny",
+    "Spedytor\nZgodność z",
+    "Zgodność",
+    "Nośnik",
+    "Inne\nKomunikat"
+   ],
+   "message": "Wiadomość",
+   "submit": "Wyślij wiadomość",
+   "submitting": "Wysyłanie…",
+   "success": "Dziękujemy — skontaktujemy się pod podanym przez Ciebie adresem.",
+   "successTitle": "Wiadomość wysłana",
+   "sendAnother": "Wyślij kolejną wiadomość",
+   "error": "Coś poszło nie tak. Spróbuj ponownie lub napisz do nas bezpośrednio.",
+   "errorTitle": "Nie można wysłać wiadomości",
+   "rateLimitedTitle": "Zbyt wiele wiadomości",
+   "rateLimited": "Wysłano zbyt wiele wiadomości. Spróbuj ponownie za kilka minut.",
+   "required": "Wymagane",
+   "invalidEmail": "Proszę wprowadzić prawidłowy adres e-mail.",
+   "tooShort": "Dodaj trochę więcej szczegółów (min. 10 znaków).",
+   "tooLong": "Proszę zachować go pod znakami {max}.",
+   "fixErrors": "Popraw podświetlone pola.",
+   "charCount": "{count}/{max}"
+  },
+  "detailsTitle": "Dane firmy"
+ },
+ "legal": {
+  "common": {
+   "lastUpdatedLabel": "Ostatnia aktualizacja",
+   "draftNotice": "Wersja robocza — oczekuje na sprawdzenie przez właściciela i radcę prawnego. Nie zastąpi profesjonalnej porady.",
+   "tocLabel": "Spis treści"
+  },
+  "disclaimer": {
+   "meta": {
+    "title": "Zastrzeżenie — CargoScreen",
+    "description": "Pełne zastrzeżenie dotyczące CargoScreen: narzędzie informacyjne, a nie porada prawna, brak wiążącej klasyfikacji."
+   },
+   "h1": "Pełne zastrzeżenie",
+   "sections": [
+    {
+     "id": "informational",
+     "h": "Narzędzie informacyjne",
+     "p": "CargoScreen zapewnia kontrolę informacyjną w oparciu o publiczne dane regulacyjne. Nie wydaje wiążących klasyfikacji taryfowych, orzeczeń celnych ani opinii prawnych. Wiążąca klasyfikacja nadawana jest wyłącznie przez organy celne jako Wiążąca Informacja Taryfowa (BTI)."
+    },
+    {
+     "id": "as-of",
+     "h": "Dane na dzień sprawdzenia",
+     "p": "Werdykty odzwierciedlają dane dostępne w CargoScreen w dniu kontroli i mogą ulec zmianie w miarę zmiany przepisów. Użytkownicy pozostają odpowiedzialni za własne decyzje dotyczące zgodności."
+    },
+    {
+     "id": "no-circumvention",
+     "h": "Brak zaleceń dotyczących obejścia",
+     "p": "Jeżeli przewóz towarów na danej trasie jest ograniczony, CargoScreen określa ograniczenie i nie sugeruje sposobów jego obejścia."
+    }
+   ]
+  },
+  "privacy": {
+   "meta": {
+    "title": "Polityka prywatności — CargoScreen",
+    "description": "Jak CargoScreen obsługuje dane osobowe w ramach GDPR. Administrator, cele, podmioty przetwarzające, prawa."
+   },
+   "h1": "Polityka prywatności",
+   "intro": "Niniejsza polityka wyjaśnia, w jaki sposób CargoScreen gromadzi i przetwarza dane osobowe. Jesteśmy administratorem danych, które podajesz podczas korzystania z usługi.\nKontroler",
+   "sections": [
+    {
+     "id": "controller",
+     "h": "Administrator",
+     "p": "Kontroler to {legalEntity}, nr rej. {regNr}, {address}. W przypadku jakichkolwiek wniosków dotyczących prywatności należy skontaktować się z {privacyEmail}."
+    },
+    {
+     "id": "collect",
+     "h": "Co zbieramy",
+     "p": "Dane konta (e-mail, imię i nazwisko, firma), dane wejściowe i wyjściowe kontroli (przechowywane do celów historii i audytu), dane rozliczeniowe przetwarzane przez Stripe (nie przechowujemy numerów kart), dzienniki techniczne i pliki cookie zgodnie z opisem w Polityce plików cookie."
+    },
+    {
+     "id": "why",
+     "h": "Dlaczego je przetwarzamy (podstawa prawna)",
+     "p": "Świadczenie usługi (umowa), zabezpieczeń i audytu (uzasadniony interes), wystawiania faktur i ewidencji podatkowej (obowiązek prawny) oraz marketingu wyłącznie za zgodą.\nProcesory"
+    },
+    {
+     "id": "processors",
+     "h": "Podmioty przetwarzające",
+     "p": "Stripe (płatności), Hetzner (hosting, UE), dostawca poczty transakcyjnej oraz — wyłącznie za Twoją zgodą — Google (Google Analytics) i Meta (Meta Pixel). Lista jest weryfikowana i zostanie sfinalizowana przez właściciela."
+    },
+    {
+     "id": "location",
+     "h": "Lokalizacja i przechowywanie danych",
+     "p": "Dane są przechowywane w EU. Zapisy dotyczące kontroli i dane konta są przechowywane przez cały okres aktywności konta oraz przez kolejne okresy audytu, a następnie usuwane."
+    },
+    {
+     "id": "rights",
+     "h": "Twoje prawa",
+     "p": "Masz prawo dostępu do swoich danych, ich poprawiania, usuwania i przenoszenia, sprzeciwu wobec przetwarzania oraz wniesienia skargi do łotewskiego organu ochrony danych (Datu valsts inspekcija)."
+    },
+    {
+     "id": "transfers",
+     "h": "Przelewy międzynarodowe",
+     "p": "Jeśli jakikolwiek procesor znajduje się poza EU/EOG, transfery objęte są Standardowymi Klauzulami Umownymi."
+    },
+    {
+     "id": "changes",
+     "h": "Zmiany w tej polityce",
+     "p": "Możemy zaktualizować tę politykę. Istotne zmiany zostaną przekazane posiadaczom rachunków."
+    }
+   ]
+  },
+  "terms": {
+   "meta": {
+    "title": "Warunki świadczenia usług — CargoScreen",
+    "description": "Warunki świadczenia usług dla CargoScreen. Narzędzie informacyjne, a nie porada prawna."
+   },
+   "h1": "Warunki świadczenia usług",
+   "intro": "Niniejsze Warunki regulują korzystanie z CargoScreen. Zakładając konto lub korzystając z usługi akceptujesz je.\nDefinicje",
+   "sections": [
+    {
+     "id": "definitions",
+     "h": "Definicje",
+     "p": "„CargoScreen”, „my”, „nas” oznaczają {legalEntity}, Reģ.nr. {regNr}. „Ty” oznacza posiadacza konta lub jego organizację. „Usługa” oznacza aplikację internetową CargoScreen i powiązane API."
+    },
+    {
+     "id": "service",
+     "h": "Opis usługi",
+     "p": "CargoScreen to informacyjne narzędzie do sprawdzania zgodności, które generuje werdykty dotyczące kodów towarów i tras przesyłek w odniesieniu do zasad taryf i sankcji EU. Nie jest to porada prawna i nie zastępuje konsultacji z wykwalifikowanym specjalistą ds. ceł lub sankcji.\nKonta"
+    },
+    {
+     "id": "accounts",
+     "h": "Konta",
+     "p": "Jesteś odpowiedzialny za bezpieczeństwo danych uwierzytelniających konta i za aktywność na swoim koncie."
+    },
+    {
+     "id": "billing",
+     "h": "Plany, rozliczenia i anulowanie",
+     "p": "Ceny są pokazane na stronie Cennik i nie obejmują VAT. Płatności są przetwarzane przez Stripe. W każdej chwili możesz zrezygnować z płatnego planu i zachować dostęp do końca płatnego okresu. Zwroty środków rozpatrywane są indywidualnie, zgodnie z prawem konsumenckim EU tam, gdzie ma ono zastosowanie."
+    },
+    {
+     "id": "acceptable-use",
+     "h": "Dopuszczalne użycie",
+     "p": "Nie wolno korzystać z usługi w celu planowania, ułatwiania lub podejmowania prób obchodzenia sankcji lub kontroli eksportu. Zabrania się automatycznego skrobania i inżynierii odwrotnej."
+    },
+    {
+     "id": "ru",
+     "h": "Firmy zarejestrowane w Federacji Rosyjskiej",
+     "p": "CargoScreen nie jest oferowany firmom zarejestrowanym w Federacji Rosyjskiej."
+    },
+    {
+     "id": "liability",
+     "h": "Ograniczenie odpowiedzialności",
+     "p": "Werdykty mają charakter informacyjny. Ostateczna klasyfikacja i decyzje dotyczące zgodności należą do Ciebie. W maksymalnym zakresie dozwolonym przez prawo nie ponosimy odpowiedzialności za straty pośrednie lub wtórne wynikające z polegania na usłudze."
+    },
+    {
+     "id": "ip",
+     "h": "Własność intelektualna",
+     "p": "Oprogramowanie, marka i zawartość CargoScreen są własnością nas lub naszych licencjodawców. Zachowujesz prawa do wprowadzonych danych.\nZakończenie"
+    },
+    {
+     "id": "termination",
+     "h": "Rozwiązanie umowy",
+     "p": "Możemy zawiesić lub zamknąć konta, które naruszają niniejsze Warunki lub obowiązujące prawo."
+    },
+    {
+     "id": "law",
+     "h": "Obowiązujące prawo",
+     "p": "Niniejsze Warunki podlegają prawu Łotwy i obowiązującemu prawu EU."
+    },
+    {
+     "id": "changes",
+     "h": "Zmiany",
+     "p": "Możemy aktualizować niniejsze Warunki. Istotne zmiany będą komunikowane posiadaczom rachunków z wyprzedzeniem."
+    }
+   ]
+  },
+  "cookies": {
+   "meta": {
+    "title": "Polityka dotycząca plików cookie — CargoScreen",
+    "description": "CargoScreen wykorzystuje tylko niezbędne pliki cookie. Obecnie nie ma żadnych reklamowych ani analitycznych plików cookie."
+   },
+   "h1": "Polityka dotycząca plików cookie",
+   "intro": "CargoScreen używa plików cookie niezbędnych do działania serwisu. Za Twoją zgodą używamy również plików funkcjonalnych, analitycznych i marketingowych. Możesz zaakceptować wszystkie, odrzucić wszystkie lub wybrać według kategorii w banerze, a decyzję zmienić w każdej chwili przez „Ustawienia cookie“ w stopce.",
+   "whatWeUse": "Analityka: Google Analytics — ładowany dopiero po zgodzie na kategorię analityczną. Marketing: Meta Pixel — dopiero po zgodzie na kategorię marketingową. W razie odmowy lub późniejszego wycofania zgody nie są ładowane, a ustawione przez nie pliki cookie są usuwane."
+  }
+ },
+ "segments": {
+  "customsBrokers": {
+   "meta": {
+    "title": "CargoScreen dla agentów celnych — sprawdzenie przed podpisaniem",
+    "description": "Obowiązek jest określony w podpisanej przez Ciebie deklaracji. Uzyskaj werdykt dla każdej nogi z załączonymi przepisami źródłowymi i datą PDF dla pliku w ciągu kilku sekund."
+   },
+   "h1": "Sprawdź, zanim podpiszesz zgłoszenie.",
+   "heroSub": "Odpowiedzialność spoczywa na podpisanej przez Ciebie deklaracji, a nie na kliencie, który przekazał Ci kod. CargoScreen zamienia kod towaru i trasę w możliwy do obrony werdykt wraz z załączonymi przepisami.",
+   "ctaPrimary": "Zacznij za darmo — 7 dni Pro",
+   "ctaSecondary": "Zobacz werdykt na żywo ↓",
+   "problem": {
+    "title": "Twój problem",
+    "lead": "Ryzyko leży po stronie brokera, a narzędzia, które posiadasz, nie zostały stworzone z myślą o sankcjach.",
+    "bullets": [
+     "Załączniki dotyczące cichych sankcji ułożone na górze taryfy — jeden kod HS, trzy rozporządzenia.",
+     "Ręczny odczyt EUR-Lex dla każdego spornego kodu, pod presją czasu.",
+     "Brak dowodu na to, co określono w przepisie w dniu odprawy, jeśli urząd celny zapyta kilka miesięcy później."
+    ]
+   },
+   "fit": {
+    "title": "Jak CargoScreen pasuje do Twojego przepływu pracy",
+    "steps": [
+     {
+      "t": "Wklej kod i trasę",
+      "d": "HS/CN kod i miejsce pochodzenia, tranzyt, miejsce przeznaczenia – tak jak widnieje w Twojej deklaracji."
+     },
+     {
+      "t": "Uzyskaj werdykt możliwy do obrony",
+      "d": "Zielony, warunkowy lub stop — z przytoczonym rozporządzeniem i ujawnionymi wszelkimi warunkami likwidacji."
+     },
+     {
+      "t": "Dołącz PDF do pliku",
+      "d": "Opatrzona datą migawka czeku trafia do folderu klienta. Jeśli urząd celny ponownie dokona kontroli, masz dokumentację."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Prawdziwy przypadek — miedź rafinowana z Rosji",
+    "caseId": "cu-ru-de",
+    "note": "CargoScreen wyświetla klauzulę likwidacji i numer artykułu. Możesz decydować, bronić się i dokumentować – na jednym ekranie."
+   },
+   "plan": {
+    "title": "Rozmiar odpowiedni dla biura maklerskiego",
+    "recommended": "pro",
+    "note": "Pro obejmuje aktywne biurko. Przejdź do zespołu, gdy udostępnisz ścieżkę audytu współpracownikom."
+   },
+   "finalCta": {
+    "title": "Podpisz deklarację, której możesz bronić.",
+    "sub": "Zacznij za darmo — bez karty, siedem dni pełnego Pro, każdy werdykt ze zrzutem PDF."
+   }
+  },
+  "freightForwarders": {
+   "meta": {
+    "title": "CargoScreen dla spedytorów — poznaj, zanim zaakceptujesz",
+    "description": "Nosisz to, płacisz karę. Przed potwierdzeniem rezerwacji sprawdź każdy odcinek trasy pod kątem sankcji i TARIC."
+   },
+   "h1": "Dowiedz się, co niesiesz, zanim to zaakceptujesz.",
+   "heroSub": "Kara, zajęcie i przestój lądują na przewoźniku – spedytor idzie. CargoScreen sprawdza każdy odcinek trasy przed podpisaniem rezerwacji.",
+   "ctaPrimary": "Zacznij za darmo — 7 dni Pro",
+   "ctaSecondary": "Zobacz werdykt na żywo ↓",
+   "problem": {
+    "title": "Twój problem",
+    "lead": "Fracht to miejsce, w którym sankcje zamieniają się w koszty.",
+    "bullets": [
+     "Kary, konfiskaty, przestoje i sankcje wtórne obciążają przewoźnika.",
+     "Wschodnie korytarze to pułapki tranzytowe: legalne w punktach końcowych, ograniczone w połowie trasy.",
+     "Jeden kod HS może znajdować się w trzech załącznikach jednocześnie — zobaczysz go dopiero, gdy będzie za późno."
+    ]
+   },
+   "fit": {
+    "title": "Jak CargoScreen pasuje do Twojego przepływu pracy",
+    "steps": [
+     {
+      "t": "sprawdzenie podczas rezerwacji",
+      "d": "Zanim potwierdzisz, uruchom kod i pełną trasę — początek, każdy kraj tranzytowy, miejsce docelowe."
+     },
+     {
+      "t": "Zobacz, która noga się złamie",
+      "d": "Werdykty dotyczące poszczególnych nóg pokazują dokładnie, gdzie dotkliwe jest ograniczenie — nie jest to jedna ogólna odpowiedź."
+     },
+     {
+      "t": "Zapisz migawkę",
+      "d": "Każdy czek jest zapisywany z datą i przepisem źródłowym. Twoja obrona, jeśli pojawi się to później."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Prawdziwy przypadek — centrum obróbcze CNC do Kirgistanu",
+    "caseId": "cnc-kg",
+    "note": "Artykuł podwójnego zastosowania, Common High Priority List, monitorowanie obejścia środków w miejscu docelowym. CargoScreen określa ograniczenie — i na tym się kończy."
+   },
+   "plan": {
+    "title": "Zbudowany z myślą o biurku operacyjnym",
+    "recommended": "team",
+    "note": "Team pasuje do małego biura operacyjnego, które wymaga wspólnej historii i alertów o zmianach."
+   },
+   "finalCta": {
+    "title": "Sprawdź ładunek przed jego przyjęciem.",
+    "sub": "Każdy etap, każdy regulamin, jeden werdykt — zanim rezerwacja zostanie potwierdzona."
+   }
+  },
+  "complianceTeams": {
+   "meta": {
+    "title": "CargoScreen dla zespołów ds. zgodności — sprawdzanie poszczególnych nóg wraz ze źródłami",
+    "description": "Odczyt EUR-Lex ręcznie nie powoduje skalowania. Kontrola poszczególnych nóg ze źródeł pierwotnych z opatrzoną datą ścieżką audytu przy każdej kontroli."
+   },
+   "h1": "Osłona na każdą nogę z dołączoną regulacją.",
+   "heroSub": "Ręczny odczyt EUR-Lex nie skaluje się, a arkusz kalkulacyjny staje się nieaktualny przy następnym pakiecie. CargoScreen to codziennie aktualizowana warstwa przesiewowa z prawdziwą ścieżką audytu.",
+   "ctaPrimary": "Zacznij za darmo — 7 dni Pro",
+   "ctaSecondary": "Zobacz werdykt na żywo ↓",
+   "problem": {
+    "title": "Twój problem",
+    "lead": "Rozwiązaniem jest wewnętrzna zgodność z przepisami — bez żadnego narzędzia przeznaczonego do tego celu.",
+    "bullets": [
+     "Ręczne monitorowanie każdego nowego pakietu sankcji EU, na wszystkich załącznikach i poziomach.",
+     "Brak ujednoliconej ścieżki audytu dla brokerów, spedytorów i wewnętrznych recenzentów.",
+     "Klasyfikacja oparta na opisie wykonywana ręcznie, bez sygnału zaufania."
+    ]
+   },
+   "fit": {
+    "title": "Jak CargoScreen pasuje do Twojego przepływu pracy",
+    "steps": [
+     {
+      "t": "Monitoruj przesyłki indywidualne",
+      "d": "Werdykty dotyczące każdej nogi z dokładnym cytowanym artykułem – bez warstwy agregatora."
+     },
+     {
+      "t": "Lista partii i obserwowanych (w przygotowaniu)",
+      "d": "Przesyłaj wiersze z systemów operacyjnych i obserwuj kody pod kątem zmian regulacyjnych."
+     },
+     {
+      "t": "Udowodnij to później",
+      "d": "Każda kontrola to datowana migawka — kod, trasa, werdykt i reguła obowiązująca danego dnia."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Prawdziwy przypadek — kontrola importu objętego sankcjami",
+    "caseId": "fish-de-fr",
+    "note": "CargoScreen określa artykuł, poziom i dowód likwidacji, który należy przechowywać w aktach."
+   },
+   "plan": {
+    "title": "Dla funkcji zgodności",
+    "recommended": "business",
+    "note": "Business dodaje wspólną historię, priorytetową obsługę i API tylko do odczytu dla systemów dalszych. Partie, listy obserwacyjne i alternatywy poziomu 3 są oznaczone jako Nadchodzące — wysyłamy je zaraz po wylądowaniu."
+   },
+   "finalCta": {
+    "title": "Przenieś zgodność z kart EUR-Lex.",
+    "sub": "Przeglądanie pierwotnego źródła, dla każdej nogi, z datowaną migawką przy każdym sprawdzeniu."
+   }
+  }
+ },
+ "insights": {
+  "meta": {
+   "title": "Insights — EU sankcje i analiza TARIC · CargoScreen",
+   "description": "Analiza pakietów sankcji EU, zmian w TARIC i zgodności handlowej dla spedytorów, brokerów celnych i zespołów ds. zgodności."
+  },
+  "h1": "Statystyki",
+  "sub": "Analiza pakietów sankcji EU, zmian w TARIC i ich znaczenia dla zgodności z przepisami dotyczącymi transportu.",
+  "empty": "Trwa przygotowywanie analizy. Pierwsze elementy lądują wraz z kolejnym pakietem sankcji EU.",
+  "readMore": "Odczyt",
+  "articleCta": {
+   "title": "Sprawdź to samodzielnie.",
+   "sub": "Sprawdź dowolny kod i trasę w CargoScreen — siedem dni Pro za darmo, bez karty.",
+   "primary": "Zacznij bezpłatnie",
+   "secondary": "Zobacz werdykt na żywo"
+  }
+ },
+ "about": {
+  "meta": {
+   "title": "Informacje o CargoScreen — produkt social.tech SIA",
+   "description": "CargoScreen to niezależny produkt do sprawdzania zgodności opracowany i obsługiwany przez social.tech SIA w Rydze na Łotwie."
+  },
+  "h1": "Informacje o CargoScreen.",
+  "sub": "Niezależny produkt stworzony, aby przekształcić zasady taryfowe i sankcje EU w werdykt, którego możesz obronić.",
+  "what": {
+   "title": "Czym jest CargoScreen",
+   "body": "CargoScreen zamienia kod towaru i trasę w jasną ocenę zgodności — ekologiczną, warunkową lub stop — z dołączoną regulacją źródłową i datowaną ścieżką audytu."
+  },
+  "why": {
+   "title": "Dlaczego to zbudowaliśmy",
+   "paragraphs": [
+    "Jeden kod HS może znajdować się w trzech załącznikach dotyczących sankcji jednocześnie, każdy z innymi warunkami. Przeglądarka taryf nie wie o sankcjach. Tekst dotyczący sankcji nie zawiera informacji o Twojej trasie. Odpowiedzialność nie spoczywa na nadawcy, który przekazał Ci kod – spoczywa ona na brokerze, który podpisuje deklarację, i na spedytorze, który przenosi pudełko.",
+    "W tej szarej strefie mają miejsce kary, konfiskaty i przestoje. Stworzyliśmy CargoScreen, ponieważ żadne istniejące narzędzie nie odpowiedziało na pytanie: „Czy mogę to dzisiaj wysłać na tej trasie?” wraz z załączonymi przepisami."
+   ]
+  },
+  "how": {
+   "title": "Jak pracujemy",
+   "principles": [
+    {
+     "t": "Tylko źródła podstawowe",
+     "d": "TARIC dzienna dystrybucja, EUR-Lex skonsolidowane teksty Rozporządzeń 833/2014 i 765/2006 oraz Common High Priority List."
+    },
+    {
+     "t": "Każdy werdykt podaje swoje źródło",
+     "d": "Nie ma wyroku bez odpowiednich przepisów. Możesz kliknąć i przejść do artykułu, na którym oparliśmy odpowiedź."
+    },
+    {
+     "t": "Migawka każdej kontroli",
+     "d": "Każdy przegląd jest przechowywany jako datowany PDF — jak mówi reguła w dniu wysyłki."
+    },
+    {
+     "t": "Agregatory tylko do kontroli krzyżowej",
+     "d": "Jeśli źródłem jest jedynie dodatkowy agregator, używamy go do podwójnego sprawdzenia — nigdy jako podstawy do wydania werdyktu."
+    }
+   ]
+  },
+  "company": {
+   "title": "Firma",
+   "body": "CargoScreen to niezależny produkt opracowany i obsługiwany przez {legalEntity}, firmę technologiczną zarejestrowaną w {city} (Reģ.nr. {regNr}).",
+   "contactLine": "W sprawie czegokolwiek — ubezpieczenia, warunków Enterprise, pilotażu — napisz do {supportEmail}."
+  },
+  "finalCta": {
+   "title": "Zobacz, jak wygląda wyrok możliwy do obrony.",
+   "primary": "Zacznij bezpłatnie",
+   "secondary": "Porozmawiaj z nami\nFunkcje"
+  }
+ },
+ "product": {
+  "seo": {
+   "title": "CargoScreen — kontrola kodu, trasy, manifestu i kontrahenta",
+   "description": "Sprawdzaj towary, trasy i strony pod kątem zasad taryf i sankcji EU. Inteligentne sprawdzenie na podstawie zwykłego tekstu, przesłania manifestu, klasyfikacji AI, kontroli kontrahentów, datowanych raportów z audytu – z załączonym rozporządzeniem.\nProdukt"
+  },
+  "hero": {
+   "eyebrow": "Produkt",
+   "h1": "Od kodu do werdyktu — i wszystko wokół.",
+   "sub": "CargoScreen odpowiada na jedno pytanie w dowolnej formie: czy ta przesyłka może się przenieść? Wpisz kod, wklej e-mail, prześlij manifest, dodaj strony – odpowiedź pojawi się wraz z obowiązującymi przepisami.",
+   "cta": "Zacznij bezpłatnie"
+  },
+  "groups": {
+   "input": {
+    "eyebrow": "Zapytaj w jakikolwiek sposób",
+    "title": "Jedno pytanie. Dowolne wejście."
+   },
+   "parties": {
+    "eyebrow": "Cała sprawa",
+    "title": "Nie tylko towary — także strony."
+   },
+   "proof": {
+    "eyebrow": "Dowód i synchronizacja",
+    "title": "Wyrok, przestarzały i możliwy do obrony."
+   },
+   "code": {
+    "eyebrow": "Zrozumienie kodu",
+    "title": "Zobacz wszystko dołączone do kodu."
+   },
+   "reasoning": {
+    "eyebrow": "Rozumowanie, na podstawie którego możesz działać",
+    "title": "Każdy wyrok wraz z przepisami."
+   }
+  },
+  "screening": {
+   "id": "screening",
+   "t": "Kod + sprawdzanie trasy",
+   "d": "Wprowadź kod towaru (TARIC/CN) i trasę — początek, tranzyt, miejsce docelowe. CargoScreen zwraca werdykt — zielony, warunkowy lub stop — z podziałem na etapy. Eksport z jednego kraju może być w porządku, podczas gdy import do innego nie; widzisz dokładnie gdzie.",
+   "example": "8457 10 · Niemcy → Kirgistan → RED na odcinku importowym (zapobieganie obejściu). Niemcy → Francja → ZIELONY.",
+   "note": "Werdykt wskazuje kierunek ograniczenia — eksport, import, tranzyt, a nie tylko „ten kod podlega sankcjom”."
+  },
+  "smartCheck": {
+   "id": "smart-check",
+   "t": "Inteligentna kontrola — wklej tekst i uzyskaj werdykt",
+   "d": "Wrzuć prośbę klienta, e-mail lub luźną listę towarów („trzeba przewieźć kuchenki mikrofalowe z Białorusi do Polski”). CargoScreen samodzielnie pobiera produkty i trasę, klasyfikuje je i zwraca werdykt z objaśnieniem w prostym języku.",
+   "example": "Pasta: „3 palety łożysk, Mińsk do Gdańska.” → wydobywa namiar + trasa BY → PL → ekranuje obie nogi → werdykt.",
+   "note": "Rozumie intencje z tekstu w dowolnym języku — nie ma żadnego ustrukturyzowanego formularza do wypełnienia w pierwszej kolejności."
+  },
+  "classify": {
+   "id": "classify",
+   "t": "Nie znasz kodu? Opisz towar",
+   "d": "Wpisz opis („złom miedzi”, „łożyska”), a CargoScreen zasugeruje kody kandydatów ze stopniem pewności. Wybierz jeden i od razu go wyświetl.",
+   "example": "„złom miedzi” → 7404 00 (wysoka pewność) + dwie alternatywy → sprawdzenie jednym kliknięciem.",
+   "extra": "Jeśli obok sugestii znajduje się kod kontrolowany (podwójnego zastosowania lub zatwierdzony), CargoScreen ostrzeże Cię – nawet jeśli jest pewny. Lepsza jedna dodatkowa kontrola niż przeoczony zakaz.",
+   "withD2": true
+  },
+  "batch": {
+   "id": "batch",
+   "t": "Wyświetlaj cały manifest na raz",
+   "d": "Prześlij Excel lub CSV w dowolnej formie, w jakiej dotarł — CargoScreen znajduje kody nawet wtedy, gdy są ukryte w komórce opisu lub dane nie zaczynają się od pierwszego wiersza, sprawdza każdą linię i wydaje werdykt dla całego pliku.",
+   "exampleWithRoute": "Z trasą: „Linia 12 (złom miedzi) nie może przewozić tą trasą – reszta jest rozliczona z dokumentem Y923.”",
+   "exampleNoRoute": "Bez trasy: według kodu, gdzie jest ograniczona (eksport do RU / import z RU) — „11 z 24 linii podlega ograniczeniom”.",
+   "note": "Excel i CSV dzisiaj; Nadchodzi PDF. Jeśli linia nie ma kodu, CargoScreen klasyfikuje go na podstawie opisu i informuje, że tak.",
+   "withD2": true
+  },
+  "counterparty": {
+   "id": "counterparty",
+   "t": "Sprawdź strony, a nie tylko ładunek",
+   "d": "Opcjonalnie dodaj nadawcę, odbiorcę lub użytkownika końcowego, a CargoScreen porówna ich z 13 oficjalnymi listami podmiotów objętych zakazami — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred i Nonproliferation, EU, UK OFSI, UN, Swiss SECO oraz Canadian SEMA. Towar może być czysty, podczas gdy odbiorca nie jest – wtedy transakcja i tak zostanie zablokowana.",
+   "example": "Dopasowywanie nazw obsługuje transliterację i pisownię: „OOO Romashka” lub „Ivan Petrov” jest dopasowywane nawet wtedy, gdy na liście jest napisane inaczej, w innej kolejności słów lub w innej formie firmy.",
+   "note": "CargoScreen nigdy nie mówi, że strona jest „czysta” — jedynie „brak dopasowania na 13 oficjalnych listach kontroli kontrahentów na dzień {date}”. Możliwe dopasowania są wyświetlane z wynikiem do sprawdzenia, a nie blokowane na ślepo."
+  },
+  "snapshot": {
+   "id": "snapshot",
+   "t": "Przestarzały raport, którego możesz obronić",
+   "d": "Każdy pokaz jest przechowywany jako migawka z dnia, w którym został przeprowadzony — werdykt, uzasadnienie i zasady dokładnie takie, jakie były. Eksportuj do markowego PDF ze swoimi danymi.",
+   "example": "Sześć miesięcy później: „na jakiej podstawie zdecydowałeś, że można to wysłać?” → otwórz historię, pokaż datowany raport z zasadami obowiązującymi w dniu wysyłki.",
+   "note": "Migawka stanowi podstawę werdyktu, a nie tylko wynik — podczas audytu można zobaczyć, dlaczego wówczas odpowiedź była zielona."
+  },
+  "windDown": {
+   "id": "wind-down",
+   "t": "Dowiedz się, jak długo okno pozostaje otwarte",
+   "d": "Gdy kod zawiera regułę ograniczoną czasowo — wyjątek dotyczący likwidacji starych umów lub ograniczenie z powodu zniesienia — CargoScreen pokazuje odliczanie: ile dni wyjątek nadal obowiązuje, zanim zacznie obowiązywać zakaz.",
+   "example": "Miedź rafinowana, import do EU: wyjątek dotyczący likwidacji do 25 stycznia 2027 r. — zaplanuj dostawę na ląd przed zamknięciem."
+  },
+  "profile": {
+   "id": "profile",
+   "t": "Zobacz zawartość załączoną do kodu",
+   "d": "Wprowadź kod bez trasy, a CargoScreen pokaże wszystko na nim: sankcje według kierunku, cła, antydumping, CBAM, flaga podwójnego zastosowania, progi wartości.",
+   "example": "7403 → cło, status antydumpingowy, kierunki sankcji, flaga CBAM — mapa przed zaplanowaniem trasy.",
+   "note": "To jest mapa ograniczeń, a nie werdykt — bez trasy CargoScreen nie powie „możesz wysłać”."
+  },
+  "reasoning": {
+   "id": "reasoning",
+   "t": "Każdy wyrok wraz z załączonym regulaminem",
+   "d": "Pod każdym orzeczeniem: jaki środek lub sankcja została nałożona, link do głównego źródła (EUR-Lex, dokładny załącznik i artykuł) oraz proste wyjaśnienie, co to oznacza i co należy zrobić.",
+   "example": "\"Wymagany dokument Y923 — dowód, że towar nie pochodzi z Rosji. Bez niego przesyłka zostanie wstrzymana.\"",
+   "note": "Dwa poziomy: linia techniczna (cytat prawniczy) i proste wyjaśnienie. Prawnik widzi list; broker widzi sens."
+  },
+  "crosscut": {
+   "eyebrow": "We wszystkim",
+   "title": "Rzeczy, które spajają to wszystko.",
+   "data": {
+    "t": "Źródła pierwotne, aktualizowane codziennie",
+    "d": "Dane pochodzą bezpośrednio z oficjalnych źródeł — dziennika EU TARIC, skonsolidowanych tekstów sankcji EUR-Lex, list oznaczeń — nigdy z używanych agregatorów. Wskaźnik świeżości pokazuje, kiedy była ostatnia aktualizacja, a warstwa sankcji jest ręcznie sprawdzana w stosunku do głównego źródła."
+   },
+   "languages": {
+    "t": "Wyjaśnienia w Twoim języku",
+    "d": "Wyjaśnienia powodów są dostępne w ośmiu językach — angielskim, rosyjskim, ukraińskim, łotewskim, polskim, niemieckim, litewskim i estońskim.",
+    "note": "Interfejs i niektóre tłumaczenia są wciąż ukończone; werdykty i kody są dokładne we wszystkich językach."
+   },
+   "team": {
+    "t": "Pracuj jako zespół",
+    "d": "Zaproś współpracowników e-mailem, udostępnij historię sprawdzeń i limity, przypisz role (właściciel / administrator / członek). Zawarte w planie Team."
+   }
+  },
+  "cta": {
+   "slogan": "Sprawdź ofertę, a nie tylko kod.",
+   "primary": "Zacznij bezpłatnie",
+   "secondary": "Zobacz ceny"
+  }
+ }
+}

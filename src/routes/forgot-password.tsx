@@ -8,6 +8,7 @@ export const Route = createFileRoute("/forgot-password")({
   head: () => ({
     meta: [
       { title: "Reset password — CargoScreen" },
+      { name: "robots", content: "noindex,nofollow" },
       { name: "description", content: "Get a link to reset your CargoScreen password." },
       { property: "og:title", content: "Reset password — CargoScreen" },
       { property: "og:description", content: "Reset your CargoScreen password." },

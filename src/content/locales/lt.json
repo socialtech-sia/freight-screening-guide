@@ -1,0 +1,1287 @@
+{
+ "common": {
+  "nav": {
+   "product": "Produktas",
+   "pricing": "Kainos",
+   "data": "Duomenys",
+   "insights": "Įžvalgos",
+   "login": "Prisijunkite",
+   "signup": "Pradėkite nemokamai",
+   "whoFor": "Kam jis skirtas",
+   "whoForSub": "Pasirinkite savo vaidmenį – pažiūrėkite, kaip CargoScreen tinka.",
+   "segments": {
+    "brokers": {
+     "title": "Muitinės tarpininkai",
+     "desc": "Vienos kojos TARIC ir sankcijų patikrinimai su fiksuota audito seka."
+    },
+    "forwarders": {
+     "title": "Ekspeditoriai",
+     "desc": "Patikrinkite kiekvieną etapą prieš cituodami – venkite apribotų maršrutų."
+    },
+    "compliance": {
+     "title": "atitikties komandos",
+     "desc": "Įrodymais paruošti verdiktai, nurodyti šaltiniai, užregistruoti sprendimai."
+    }
+   }
+  },
+  "footer": {
+   "tagline": "Sankcijos už kiekvieną etapą ir TARIC patikra muitinės tarpininkams, ekspeditoriams ir atitikties komandoms visoje EU.",
+   "columns": {
+    "product": "Gaminys",
+    "legal": "Teisinė",
+    "contact": "Kontaktai"
+   },
+   "links": {
+    "terms": "Paslaugų teikimo sąlygos",
+    "privacy": "Privatumo politika",
+    "cookies": "Slapukų politika",
+    "disclaimer": "Visas atsakomybės atsisakymas",
+    "refund": "Pinigų grąžinimo politika",
+    "cookieSettings": "Slapukų nustatymai",
+    "contactForm": "Kontaktinė forma",
+    "features": "Ypatybės",
+    "about": "Apie",
+    "hsDirectory": "HS kodų katalogas",
+    "pricing": "Kainodaros planai",
+    "data": "Duomenų šaltiniai"
+   },
+   "rights": "© 2026",
+   "productOf": "{brand} yra {legalEntity} produktas · Reģ.nr. {regNr} · {city} · © {year}"
+  },
+  "comingSoon": "Netrukus",
+  "cta": {
+   "startFree": "Pradėkite nemokamai",
+   "talkToUs": "Pasikalbėkite su mumis",
+   "bookDemo": "Užsisakykite demonstracinę versiją",
+   "contactSales": "Susisiekite su pardavimu",
+   "sendMessage": "Siųsti žinutę"
+  },
+  "offerPopup": {
+   "eyebrow": "Paketinis tikrinimas",
+   "offerTitle": "Patikrinkite 200 kodų per kelias sekundes",
+   "bullets": [
+    "Įkelkite 50–200 HS kodų — verdiktas kiekvienai eilutei maždaug per 2 sekundes.",
+    "Dvejopo naudojimo ir sankcijų žymos: verdiktas kiekvienai maršruto daliai su nuoroda į konkretų ES reglamentą.",
+    "Sukurta remiantis 34 000+ prekių kodų ir 785 000+ ES prekybos priemonių, kasdien atnaujinama iš TARIC.",
+    "Datuota PDF ataskaita muitinės auditui."
+   ],
+   "formTitle": "Pradėkite nemokamą 7 dienų bandymą — be kortelės",
+   "formSub": "Įveskite darbo el. paštą — toliau registracijoje sukuriate slaptažodį ir nurodote įmonę bei šalį.",
+   "emailLabel": "Darbo el. paštas",
+   "emailPlaceholder": "you@company.com",
+   "submit": "Pradėti nemokamą bandymą",
+   "invalidEmail": "Įveskite tinkamą el. pašto adresą.",
+   "note": "Kortelės nereikia. Galite atšaukti bet kada.",
+   "close": "Uždaryti"
+  },
+  "misc": {
+   "learnMore": "Sužinokite daugiau",
+   "explore": "Atidaryti",
+   "seeHowItFits": "CargoScreen jūsų vaidmeniui",
+   "compareAllPlans": "Palyginti visus planus →",
+   "seePricing": "Žr. kainas",
+   "liveExamples": "Tiesioginiai pavyzdžiai",
+   "step": "Žingsnis {n}",
+   "pain": "Skausmas",
+   "win": "Laimėti",
+   "related": "Susijęs",
+   "example": "pavyzdys",
+   "forYourRole": "CargoScreen už jūsų vaidmenį",
+   "snapshotPdf": "momentinė nuotrauka · PDF",
+   "preview": "peržiūra",
+   "seeLiveVerdict": "Žiūrėkite tiesioginį nuosprendį",
+   "detailsTitle": "Įmonės informacija"
+  },
+  "language": {
+   "title": "kalba",
+   "change": "Keisti kalbą"
+  },
+  "notFound": {
+   "code": "404",
+   "title": "Puslapis nerastas",
+   "subtitle": "Puslapis, kurio ieškote, neegzistuoja arba buvo perkeltas.",
+   "home": "Grįžkite namo"
+  },
+  "errorBoundary": {
+   "title": "Šis puslapis nebuvo įkeltas",
+   "body": "Kažkas ne taip. Galite pabandyti atsigaivinti arba grįžti namo.",
+   "retry": "Bandykite dar kartą",
+   "home": "Grįžkite namo"
+  },
+  "verdicts": {
+   "green": "Galima siųsti",
+   "amber": "Reikia peržiūros",
+   "red": "Nesiųsti"
+  },
+  "legRoles": {
+   "Export": "Eksportas",
+   "Transit": "Tranzitas",
+   "Import": "Importas"
+  },
+  "verdictCard": {
+   "hs": "HS",
+   "reason": "Priežastis",
+   "windDown": "Išjungimas",
+   "source": "Šaltinis",
+   "sourceFallback": "reglamentas",
+   "pdfReport": "PDF ataskaita"
+  },
+  "cookies": {
+   "title": "Mes naudojame slapukus",
+   "body": "Griežtai būtini slapukai palaiko CargoScreen veikimą. Jūsų sutikimu taip pat naudojame funkcinius, analitinius ir rinkodaros slapukus. Galite priimti viską, atmesti viską arba pasirinkti pagal kategoriją. Daugiau informacijos rasite mūsų {policy}.",
+   "policyLink": "slapukų politika",
+   "acceptAll": "Priimti viską",
+   "rejectAll": "Atmesti viską",
+   "settings": "Slapukų nustatymai",
+   "dialogTitle": "Slapukų nustatymai",
+   "dialogDescription": "Pasirinkite, kurių kategorijų slapukus CargoScreen gali naudoti. Tai galite bet kada pakeisti poraštėje. Peržiūrėkite mūsų {policy}.",
+   "alwaysOn": "Visada įjungta",
+   "savePreferences": "Išsaugokite nuostatas",
+   "ariaConsent": "Sutikimas su slapukais",
+   "categories": {
+    "necessary": {
+     "title": "Griežtai būtina",
+     "description": "Reikalingas paslaugai paleisti – autentifikavimas, sauga ir jūsų pasirinkto slapuko saugojimas. Visada įjungta."
+    },
+    "functional": {
+     "title": "Funkcionalus",
+     "description": "Prisiminkite nuostatas, pvz., kalbos ir sąsajos parinktis."
+    },
+    "analytics": {
+     "title": "Analitika",
+     "description": "Padėkite mums suprasti naudojimą bendrai, kad galėtume patobulinti CargoScreen."
+    },
+    "marketing": {
+     "title": "rinkodara",
+     "description": "Palaikykite kampanijas ir priskyrimą. Išjungti, nebent pasirinksite."
+    }
+   }
+  },
+  "plans": {
+   "names": {
+    "free": "Nemokama",
+    "pro": "Pro",
+    "team": "komanda",
+    "business": "Verslas",
+    "enterprise": "įmonė"
+   },
+   "taglines": {
+    "free": "Skirtas retkarčiais atliekamiems patikrinimams ir naudotojams pirmą kartą.",
+    "pro": "Aktyviam brokerio ar ekspeditorių stalui.",
+    "team": "Mažai atitikties komandai.",
+    "business": "Didelės apimties operacijoms.",
+    "enterprise": "Didelėms grupėms su individualiais poreikiais."
+   },
+   "ctas": {
+    "startFree": "Pradėkite nemokamai",
+    "contactSales": "Susisiekite su pardavimu"
+   },
+   "support": {
+    "community": "bendruomenė\nStandartinis",
+    "standard": "Standartinis",
+    "priority": "prioritetas",
+    "dedicated_sla": "Dedikuotas SLA"
+   },
+   "api": {
+    "full": "Pilnas",
+    "readOnly": "Tik skaitomas ({calls} per mėnesį)",
+    "calls": "{calls}/mėn",
+    "none": "—"
+   },
+   "history": {
+    "one": "1 mėn",
+    "n": "{n} mėn",
+    "unlimited": "∞"
+   },
+   "infinity": "∞",
+   "custom": "Individualus",
+   "mostPopular": "Populiariausias",
+   "annualDiscountNote": "Sutaupykite ~17% – du mėnesiai nemokamai",
+   "billedAnnually": "≈ {price} per mėnesį apmokestinama kasmet\nAteina",
+   "perMonth": "/mėn",
+   "perYear": "/metus",
+   "comingBadge": "Netrukus",
+   "annualBadge": "-17%",
+   "ariaBilling": "Atsiskaitymo laikotarpis",
+   "rows": {
+    "screensPerMonth": "Peržiūros / mėn",
+    "seats": "sėdynės",
+    "history": "istorija",
+    "batch": "Paketas (Excel / CSV) eilučių per mėn.",
+    "watchlist": "Stebėjimo sąrašo kodai",
+    "api": "API prieiga",
+    "support": "palaikymas",
+    "perLegVerdict": "Maršruto nuosprendis",
+    "pdfReport": "PDF momentinė ataskaita",
+    "classification": "Aprašymo klasifikacija eil./mėn",
+    "alerts": "Keitimo įspėjimai",
+    "level3": "Alternatyvūs maršrutai (3 lygis)",
+    "sso": "SSO",
+    "feature": "funkcija"
+   }
+  }
+ },
+ "disclaimers": {
+  "D1": "CargoScreen yra informacinis įrankis. Jos rezultatai nėra teisinės konsultacijos ir nepakeičia konsultacijos su kvalifikuotu muitinės ar sankcijų specialistu. Verdiktai atspindi CargoScreen turimus duomenis patikrinimo dieną.",
+  "D2": "Šis prekės kodas buvo pasiūlytas automatiškai iš teksto aprašymo (rodomas pasitikėjimas). Teisiškai privalomą klasifikaciją išduoda tik muitinė kaip privalomąją tarifinę informaciją (BTI).",
+  "D3": "Šių prekių gabenimas šiuo maršrutu yra ribojamas."
+ },
+ "home": {
+  "meta": {
+   "title": "Muitinės kodo ir TARIC patikra | CargoScreen",
+   "description": "Muitinės kodo ir TARIC patikra bei ES sankcijos kiekvienoje maršruto atkarpoje. Dvejopo naudojimo prekės, draudimai ir teisinis pagrindas — muitinės tarpininkams ir ekspeditoriams."
+  },
+  "numbers": {
+   "daily": "Kasdien",
+   "labels": {
+    "codes": "Prekių kodai (3 sistemos)",
+    "measures": "Stebimos muitinės priemonės",
+    "lists": "Sankcijų sąrašai (JAV · ES · JK · JT · CH · CA)",
+    "languages": "Sąsajos kalbos",
+    "updates": "TARIC atnaujinimai iš oficialių šaltinių"
+   },
+   "asOf": "Duomenys 2026 m. rugpjūčio mėn. · šaltiniai: EUR-Lex, EU TARIC (Tullverket), OFAC, JT, UK OFSI"
+  },
+  "radar": {
+   "label": "Reguliavimo radaras",
+   "tail": "— „CargoScreen“ tai seka kasdien už jus."
+  },
+  "codeSystems": {
+   "title": "Jūsų kodas. Jūsų sistema.",
+   "chips": [
+    "EU TARIC/CN",
+    "UKTZED (Україна)",
+    "ТН ВЕД (ЕАЭС)"
+   ],
+   "body": "Brokeriai Rygoje, Kyjive ir Almatoje įvedinėja kodus pagal savo klasifikaciją. CargoScreen atpažįsta kodą jo nacionalinėje nomenklatūroje — su aprašymais gimtąja kalba — ir patikrina jį pagal ES sankcijas per bendrą HS6 šaknį.",
+   "note": "Nacionaliniai UKTZED/EAES muitų tarifai yra veiksmų plane; ES sankcijų patikra veikia jau šiandien."
+  },
+  "sources": {
+   "title": "Remiamasi pirminiais šaltiniais, o ne perpasakojimais.",
+   "note": "Oficialūs leidiniai ir kompiuterio skaitomi duomenų srautai, atnaujinami savo ritmu."
+  },
+  "hero": {
+   "kicker": "Žinok, ką veži.",
+   "h1": "Muitinės kodo ir sankcijų patikra muitinės tarpininkams",
+   "sub": "Krovinio sankcijų patikra pagal ES pirminius šaltinius, atkarpa po atkarpos. Tas pats prekės kodas gali būti trijuose sankcijų prieduose vienu metu, kiekviename su skirtingomis sąlygomis — o bauda, sulaikymas ir prastova tenka ekspeditoriui, ne siuntėjui. CargoScreen paverčia prekės kodą ir maršrutą aiškiu nuosprendžiu su pridedamu reglamentu.",
+   "ctaPrimary": "Pradėti nemokamai — 7 dienos Pro",
+   "ctaSecondary": "Žiūrėkite tiesioginį nuosprendį ↓",
+   "ctaNote": "Visa Pro prieiga 7 dienas. Kortelės nereikia.",
+   "trustLine": "Sukurta naudojant EU TARIC ir EUR-Lex pirminius šaltinius · atnaujinama kasdien.",
+   "heroCase": {
+    "hsCode": "0302",
+    "goods": "Šaldyta žuvis, gėlavandenė",
+    "overall": "green",
+    "legs": [
+     {
+      "id": "hl1",
+      "role": "Import",
+      "from": "DE",
+      "to": "FR",
+      "verdict": "green"
+     }
+    ],
+    "reason": "Intra-EU šaldytos žuvies judėjimas. Jokių sankcijų nesutampa. Eksporto licencija nereikalinga.",
+    "sourceHref": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028"
+   }
+  },
+  "oneCode": {
+   "eyebrow": "Vienas kodas — trys maršrutai",
+   "title": "Ta pati prekė. Skirtingi maršrutai. Skirtingi verdiktai.",
+   "sub": "Pasirinkite kryptį — verdiktas pasikeis.",
+   "code": "8471 30 00",
+   "goods": "Nešiojamieji kompiuteriai",
+   "origin": "Kilmė: Latvija",
+   "destinations": {
+    "de": "Vokietija",
+    "rs": "Serbija",
+    "by": "Baltarusija"
+   },
+   "panels": {
+    "de": {
+     "status": "Leidžiama",
+     "reason": "Judėjimas ES viduje — šiam kodui eksporto apribojimų nėra.",
+     "note": "Taikomi įprasti muitinės formalumai."
+    },
+    "rs": {
+     "status": "Sąlyginai",
+     "reason": "Gali prireikti eksporto leidimo — šiam kodui rekomenduojama dvejopo naudojimo patikra.",
+     "note": "Prieš rezervuodami patikrinkite licencijos reikalavimus."
+    },
+    "by": {
+     "status": "Draudžiama",
+     "reason": "Draudžiama pagal ES reglamentą 765/2006 — nešiojamieji kompiuteriai patenka į Baltarusijai draudžiamų prekių sąrašą.",
+     "note": "Šaltinis: EUR-Lex, Regl. (ES) 765/2006"
+    }
+   },
+   "disclaimer": "Iliustracinis pavyzdys — verdiktai rengiami kiekvienai siuntai patikros dieną.",
+   "cta": "Pradėti nemokamai"
+  },
+  "proof": {
+   "eyebrow": "Datuotas įrodymas",
+   "title": "Įrodymas, kuris veikia ir vėliau.",
+   "body": "Muitinės patikra gali ateiti praėjus mėnesiams po siuntos. „CargoScreen“ ataskaita yra datuota momentinė kopija: ką sakė taisyklės, kokie šaltiniai, koks sprendimas — tiksliai patikros dieną.",
+   "caption": "Kiekviena patikra užfiksuota savo datai — priežastys, šaltiniai, sprendimai.",
+   "footnote": "Ataskaitos saugomos jūsų istorijoje ir bet kada gali būti atsisiųstos iš naujo.",
+   "stamp": "SNAPSHOT · 2026 m. kovo 12 d. · 14:32 CET",
+   "doc": {
+    "kicker": "Patikros ataskaita",
+    "reportNo": "Patikros ataskaita Nr. CS-2026-0312-114",
+    "routeLabel": "Maršrutas",
+    "route": "Ryga (LV) → Taškentas (UZ)",
+    "thCode": "Kodas",
+    "thVerdict": "Sprendimas",
+    "thReason": "Priežastis",
+    "rows": [
+     {
+      "code": "8471 30 00",
+      "verdict": "green",
+      "status": "Leidžiama",
+      "reason": "Šiam kodui ir maršrutui eksporto apribojimų nėra."
+     },
+     {
+      "code": "8537 10 91",
+      "verdict": "green",
+      "status": "Leidžiama",
+      "reason": "Neįtraukta į Reglamento (ES) 833/2014 VII priedą."
+     },
+     {
+      "code": "8457 10 10",
+      "verdict": "amber",
+      "status": "Sąlyginai",
+      "reason": "Prieš eksportą būtina dvejopo naudojimo patikra."
+     }
+    ],
+    "sourcesLabel": "Šaltiniai",
+    "sources": "EU TARIC (2026-03-12 duomenys) · Reglamentas (ES) 833/2014, konsoliduotas 2026-07-17 · OFAC SDN (2026-03-12)",
+    "disclaimer": "Informacinis patikros rezultatas. Tai nėra teisinė konsultacija. Sprendimas atspindi šaltinius nurodytą dieną."
+   },
+   "timeline": [
+    "Kovo 12 d. — siunta patikrinta, PDF išsaugotas",
+    "Birželio 20 d. — muitinės patikra užduoda klausimus",
+    "Parodote kovo 12 d. momentinę kopiją — taisykles tokias, kokios jos buvo tą dieną"
+   ]
+  },
+  "routeMap": {
+   "title": "Kiekvienas maršrutas turi savo istoriją",
+   "sub": "Tos pačios prekės į vieną šalį gali būti leidžiamos, o į kitą — ribojamos. CargoScreen tikrina kodą ir maršrutą kartu.",
+   "coverage": "ES sankcijų ir TARIC aprėptis",
+   "hub": "Ryga",
+   "mapAlt": "Iliustraciniai patikros maršrutai iš Rygos po ES ir kaimynines rinkas.",
+   "tooltipNote": "Maršrutas patikrintas pagal ES sankcijas",
+   "tooltipNoteDualUse": "Gali prireikti dvejopo naudojimo prekių licencijos",
+   "statuses": {
+    "permitted": "Leidžiama",
+    "conditional": "Su sąlygomis",
+    "restricted": "Ribojama"
+   },
+   "note": "Iliustraciniai maršrutai — kiekviena siunta tikrinama atskirai"
+  },
+  "demo": {
+   "eyebrow": "Tiesioginiai pavyzdžiai",
+   "title": "Kaip atrodo CargoScreen sprendimas?",
+   "leadIn": "Kiekvienas CargoScreen rezultatas — vienas verdiktas: „Nesiųsti“, „Reikalinga peržiūra“ arba „Galima siųsti“ — susietas su konkrečiu reglamentu, kuris jį lėmė. Trys atvejai žemiau — realios patikros pagal gyvus EU TARIC ir EUR-Lex duomenis 2026 m. liepos 17 d.: eksporto blokas, importas su pereinamuoju laikotarpiu ir žalias vidinis ES perkėlimas.",
+   "subtitle": "Tikri seansai iš CargoScreen. Pasirinkite atvejį.",
+   "asOf": "Tiesioginiai duomenys 2026 m. liepos 17 d.",
+   "cases": [
+    {
+     "id": "cnc-kg",
+     "title": "CNC apdirbimo centras → Kirgizija",
+     "goods": "CNC apdirbimo centras",
+     "code": "8457 10",
+     "codeLabel": "HS 8457.10",
+     "legs": [
+      {
+       "label": "Export",
+       "from": "ES",
+       "to": "KG",
+       "verdict": "red"
+      }
+     ],
+     "verdict": "red",
+     "reason": "Staklės įtrauktos į dvejopo naudojimo / bendro didelio prioriteto prekę. Eksportas į Kirgiziją pažymėtas kaip anti-vengimo stebėjimas dėl įtariamo reeksporto į Rusiją.",
+     "source_regulation": "reglamentas (EU) 2021/821, I priedas (dvejopo naudojimo) · Bendras aukšto prioriteto prekių sąrašas",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R0821",
+     "wind_down": null
+    },
+    {
+     "id": "cu-ru-de",
+     "title": "Rafinuotas varis → Vokietija",
+     "goods": "Rafinuoto vario katodai",
+     "code": "7403",
+     "codeLabel": "HS 7403",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "RU",
+       "to": "DE",
+       "verdict": "amber"
+      }
+     ],
+     "verdict": "amber",
+     "reason": "Sutartims, sudarytoms iki termino pabaigos, apribojimas taikomas su nutraukimo laikotarpiu. Leidžiamas importas pagal pereinamojo laikotarpio nuostatas; Reikalingas sutarties datą patvirtinantis dokumentas.",
+     "source_regulation": "Reglamentas (EU) 833/2014, 3g straipsnis",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014R0833",
+     "wind_down": "Pereinamasis laikotarpis jau sudarytoms sutartims."
+    },
+    {
+     "id": "fish-de-fr",
+     "title": "Šaldytos žuvys → Prancūzija",
+     "goods": "Šaldyta žuvis, gėlavandenė",
+     "code": "0302",
+     "codeLabel": "HS 0302",
+     "legs": [
+      {
+       "label": "Import",
+       "from": "DE",
+       "to": "FR",
+       "verdict": "green"
+      }
+     ],
+     "verdict": "green",
+     "reason": "Intra-EU judesys. Jokių muitų, jokių sankcijų, nereikia eksporto licencijos.",
+     "source_regulation": "TFEU Art. 28 (laisvas prekių judėjimas muitų sąjungoje)",
+     "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12016E028",
+     "wind_down": null
+    }
+   ]
+  },
+  "how": {
+   "title": "Kaip CargoScreen tikrina krovinį?",
+   "leadIn": "Jūs pateikiate CargoScreen TARIC kodą arba prekės aprašymą ir maršrutą; sistema grąžina verdiktą kiekvienam etapui — eksportui, tranzitui, importui, — cituoja reglamentą už kiekvieno sprendimo ir užfiksuoja atsakymą datuotoje PDF nuotraukoje. Trys žingsniai, penkios sekundės ir apgintinas įrašas siuntimo dieną.",
+   "steps": [
+    {
+     "t": "Įveskite kodą ir maršrutą",
+     "d": "TARIC, UKTZED arba TN VED kodas arba produkto aprašymas, taip pat kilmė, tranzitas ir paskirties vieta."
+    },
+    {
+     "t": "Gaukite verdiktą už kiekvieną koją",
+     "d": "Eksportas iš kilmės vietos, kiekvienas tranzito etapas, importas į paskirties vietą – kiekvienas patikrinamas pagal savo taisykles. Jūs tiksliai matote, kur yra problema."
+    },
+    {
+     "t": "Išsaugokite įrodymą",
+     "d": "Kiekvienas nuosprendis pateikiamas su šaltinio reglamentu ir PDF momentine nuotrauka su data – tai, kas nurodyta taisyklėje išsiuntimo dieną."
+    }
+   ],
+   "snapshotHint": "Ši momentinė nuotrauka yra jūsų gynyba, jei muitinė paprašys po kelių mėnesių."
+  },
+  "capabilities": {
+   "eyebrow": "Ką galite padaryti",
+   "title": "Vienas įrankis visam klausimui – prekėms, maršrutui ir vakarėliams.",
+   "sub": "Ne kodo paieška. Atsakymas į klausimą „ar šis sandoris gali vykti?“ su pridedamu reglamentu.",
+   "items": [
+    {
+     "id": "screening",
+     "t": "Kodas + maršruto patikrinimas",
+     "d": "Įveskite kodą ir maršrutą – gaukite kiekvieno etapo verdiktą: eksportas, tranzitas, importas, kiekvienas tikrinamas atskirai."
+    },
+    {
+     "id": "smart-check",
+     "t": "Išmanusis patikrinimas iš paprasto teksto",
+     "d": "Įklijuokite kliento el. laišką arba laisvą produktų sąrašą – sistema ištraukia prekes, maršrutą ir grąžina nuosprendį."
+    },
+    {
+     "id": "batch",
+     "t": "Rodyti visą manifestą",
+     "d": "Įkelkite Excel arba CSV tokį, koks jis yra – CargoScreen suranda kodus, patikrina kiekvieną eilutę, pažymi probleminius elementus."
+    },
+    {
+     "id": "counterparty",
+     "t": "Patikrinkite šalis, o ne tik prekes",
+     "d": "Pasirinktinai patikrinkite siuntėją, gavėją ir galutinį vartotoją pagal 13 oficialių ribojamų asmenų sąrašų, įskaitant US BIS Entity List."
+    },
+    {
+     "id": "snapshot",
+     "t": "Su data PDF galite apginti",
+     "d": "Kiekvienas čekis išsaugomas kaip momentinė tos dienos nuotrauka – deramo patikrinimo įrodymas, jei muitinė paprašo po kelių mėnesių."
+    },
+    {
+     "id": "data",
+     "t": "Pirminiai šaltiniai, atnaujinami kasdien",
+     "d": "Sukurta remiantis EU TARIC ir konsoliduotais EUR-Lex sankcijų tekstais, o ne naudotais agregatoriais."
+    },
+    {
+     "id": "watchlist",
+     "t": "Stebėkite kodus ir gaukite pranešimus apie taisyklių pokyčius",
+     "d": "Įtraukite kodus į stebėjimo sąrašą ir gaukite el. laišką, kai su jais susijusi priemonė ar sankcija pasikeičia — apie naują paketą išgirsite anksčiau už klientą."
+    },
+    {
+     "id": "dual-use",
+     "t": "Dvejopo naudojimo — pagal parametrus",
+     "d": "Atsakykite į trumpą klausimyną apie prekę — arba leiskite CargoScreen jį užpildyti iš techninio lapo — kad pamatytumėte, ar ji patenka į kontrolės poziciją."
+    },
+    {
+     "id": "uk-goods",
+     "t": "JK sankcijos GB atkarpose",
+     "d": "Maršrutai per Didžiąją Britaniją tikrinami pagal JK Rusijos ir Baltarusijos sankcijų režimus, su nuorodomis į legislation.gov.uk — ne tik ES vaizdas."
+    }
+   ],
+   "cta": "Pamatykite viską, ką daro CargoScreen →"
+  },
+  "why": {
+   "title": "Kodėl neužtenka TARIC portalo ar konsultanto?",
+   "leadIn": "Tarifų portalai, konsultantai ir skaičiuoklės išsprendžia tik dalį klausimo ir palieka likusią dalį jums. CargoScreen paverčia TARIC duomenis, sankcijų priedus ir dvejopo naudojimo sąrašus vienu verdiktu — greičiau nei muitinės teisininkas, aktualiai su naujausiu sankcijų paketu ir pigiau nei pasenusi vidinė skaičiuoklė.",
+   "columns": [
+    {
+     "t": "Tarifų naršyklė",
+     "d": "Nacionaliniai TARIC portalai rodo priemones, bet ne verdiktą, ir jie nežino sankcijų priedų. Jūs vis tiek patys perskaitėte tris reglamentus."
+    },
+    {
+     "t": "Konsultantas",
+     "d": "Muitinės advokato valanda kainuoja 150–300 eurų ir trunka kelias dienas. Atranka trunka penkias sekundes ir nurodomi tie patys pirminiai šaltiniai."
+    },
+    {
+     "t": "Skaičiuoklė",
+     "d": "Jūsų atitikties sąrašas pasensta tą dieną, kai bus pristatytas kitas sankcijų paketas. Mūsų naujienos atnaujinamos kasdien ir iš naujo išleidžiamos kiekviename pakete."
+    }
+   ]
+  },
+  "trust": {
+   "title": "Iš kur CargoScreen ima duomenis?",
+   "leadIn": "CargoScreen skaito tiesiogiai iš EU TARIC platinimo ir konsoliduotų EUR-Lex sankcijų tekstų — tų pačių pirminių šaltinių, kuriuos naudoja muitinė. 785 867 priemonės 34 075 kodams atnaujinamos kasdien, o kiekvienas svetainės verdiktas turi nuorodą į konkretų reglamentą, o ne į antrinį agregatorių.",
+   "stats": [
+    {
+     "k": "EU-27 · TARIC",
+     "v": "Kiekviena EU muitinės priemonė, visos 27 valstybės narės."
+    },
+    {
+     "k": "785,867 priemonės · 34,075 kodai",
+     "v": "Visas EU tarifų ir netarifinis vaizdas – muitai, antidempingas, kvotos, CBAM, licencijos ir draudimai."
+    },
+    {
+     "k": "Atnaujinama kasdien",
+     "v": "Kasdien ištraukiamas iš oficialaus EU platinimo – siuntimo dieną niekada nėra pasenęs sprendimas."
+    },
+    {
+     "k": "EUR-Lex 833/2014 & 765/2006",
+     "v": "Sankcijų priedai, paimti iš konsoliduotų teisinių tekstų, taip pat Common High Priority List."
+    },
+    {
+     "k": "Kiekvienas verdiktas nurodo šaltinį",
+     "v": "Jokio nuosprendžio be reglamentavimo."
+    },
+    {
+     "k": "Audito seka kiekvienam patikrinimui",
+     "v": "Kiekviena peržiūra išsaugoma kaip momentinė nuotrauka su data."
+    }
+   ],
+   "packages": "Įtraukti dabartiniai EU sankcijų paketai. Kai pristatomas naujas paketas, mūsų priedai išduodami iš naujo – netaisomi rankomis.",
+   "cta": "Peržiūrėkite mūsų duomenų šaltinius →"
+  },
+  "snapshot": {
+   "title": "Nuosprendis, įšaldytas išsiuntimo dieną.",
+   "body": "Muitinė gali apklausti siuntą praėjus mėnesiams po jos perkėlimo. CargoScreen įrašo kiekvieną peržiūrą kaip momentinę nuotrauką su data: kodą, maršrutą, nuosprendį ir tikslią tą dieną galiojusią taisyklę. Kai kyla klausimas, rodote įrašą, o ne savo atmintį.",
+   "caption": "Patenkinama audito seka, kuri nesuteikia jokių rankinių procesų.",
+   "badgeDate": "2026 m. liepos 17 d",
+   "pdfLabel": "momentinė nuotrauka · PDF",
+   "rows": [
+    {
+     "k": "HS kodas",
+     "v": "8457 10"
+    },
+    {
+     "k": "maršrutas",
+     "v": "ES → KG"
+    },
+    {
+     "k": "nuosprendis",
+     "v": "Negabenti – apribota"
+    },
+    {
+     "k": "Šaltinis",
+     "v": "Reg. (EU) 2021/821 · I priedas"
+    },
+    {
+     "k": "Patikrintas",
+     "v": "2026 m. liepos 17 d., 09:14 UTC"
+    }
+   ]
+  },
+  "who": {
+   "title": "Kas kasdien naudoja CargoScreen?",
+   "leadIn": "CargoScreen sukurta žmonėms, kurie pasirašo muitinės deklaracijas, užsako sunkvežimius ir atsako auditoriui. Muitinės tarpininkai, ekspeditoriai ir vidinės atitikties komandos jį naudoja prekėms, maršrutams ir sandorio šalims patikrinti prieš išsiuntimą — su datuotu PDF bylai.",
+   "segments": [
+    {
+     "role": "Muitinės tarpininkai",
+     "pain": "Atsakomybė nurodyta deklaracijoje, kurią pasirašote.",
+     "win": "Pateisinamas nuosprendis ir failo PDF per kelias sekundes.",
+     "href": "/for/customs-brokers"
+    },
+    {
+     "role": "Ekspeditoriai",
+     "pain": "Nešiok, sumoki baudą.",
+     "win": "Prieš priimdami patikrinkite krovinį.",
+     "href": "/for/freight-forwarders"
+    },
+    {
+     "role": "atitikties komandos",
+     "pain": "Skaitant EUR-Lex ranka, mastelis nesikeičia.",
+     "win": "Kiekvienos kojos patikra su šaltiniais ir audito seka.",
+     "href": "/for/compliance-teams"
+    }
+   ]
+  },
+  "pricing": {
+   "title": "Paprasta kaina. Rimtas minusas, jei praleidote patikrinimą.",
+   "monthly": "Kas mėnesį",
+   "annual": "Metinis",
+   "anchor": "Muitinės advokato valanda – 150–300 eurų. Viena sulaikyta siunta – dešimtys tūkstančių. Septynios dienos Pro — nemokamai ir be kortelės.",
+   "compareAll": "Palyginti visas funkcijas →"
+  },
+  "faq": {
+   "title": "Tiesūs atsakymai.",
+   "items": [
+    {
+     "id": "legal",
+     "q": "Ar tai teisinė konsultacija?",
+     "a": "Nr. CargoScreen yra informacinė priemonė ir nepakeičia kvalifikuoto muitinės ar sankcijų specialisto.",
+     "withD1": true
+    },
+    {
+     "id": "data",
+     "q": "Iš kur gaunami duomenys?",
+     "a": "EU TARIC per oficialų kasdienį platinimą ir sankcijų priedus iš konsoliduotų EUR-Lex reglamentų 833/2014 ir 765/2006 tekstų, taip pat Common High Priority List. Atnaujinama kasdien."
+    },
+    {
+     "id": "codes",
+     "q": "Ar apima Ukrainos ir EAEU kodus?",
+     "a": "CargoScreen apima EU TARIC/CN, Ukrainos UKTZED ir EAES TN VED (RU·BY·KZ·KG·AM) prekių kodus — įveskite kodą savo sistemoje — ir JK prekių sankcijas Didžiosios Britanijos atkarpose (UK Russia & Belarus Sanctions Regulations)."
+    },
+    {
+     "id": "alt-route",
+     "q": "Ar galite pasiūlyti alternatyvų maršrutą?",
+     "a": "Tik tada, kai apribojimas yra būdingas tranzito etapui ir prekės yra legalios. Draudžiamoms prekėms – niekada."
+    },
+    {
+     "id": "ru-companies",
+     "q": "Ar aptarnaujate Rusijoje registruotas įmones?",
+     "a": "Nr."
+    },
+    {
+     "id": "confidential",
+     "q": "Ar mano patikrinimo duomenys yra konfidencialūs?",
+     "a": "Jūsų patikros yra jūsų. Mes jų neparduodame ir nedaliname."
+    }
+   ]
+  },
+  "finalCta": {
+   "slogan": "Atsakomybė priklauso jums. Atsakymas yra čia.",
+   "primary": "Pradėti nemokamai — 7 dienos Pro",
+   "secondary": "Pasikalbėkite su mumis"
+  }
+ },
+ "pricing": {
+  "meta": {
+   "title": "CargoScreen kainodara – sankcijos ir tarifų patikros planai",
+   "description": "Skaidraus EU kainodara. Nemokamas planas, nereikia kortelės. Aukštesnės pakopos padidina garsumą, automatizavimą ir API. Kiekvienas planas veikia naudojant tuos pačius pirminio šaltinio duomenis."
+  },
+  "h1": "Kaina, kuri kainuoja mažiau nei viena konfiskuota siunta.",
+  "sub": "Kiekvienas planas pagrįstas tais pačiais pirminio šaltinio duomenimis. Aukštesnės pakopos padidina garsumą, automatizavimą ir API.",
+  "anchor": "Muitinės advokato valanda – 150–300 eurų. Viena sulaikyta siunta – dešimtys tūkstančių. Septynios dienos Pro — nemokamai ir be kortelės.",
+  "monthly": "Kas mėnesį",
+  "annual": "Metinis",
+  "compareTitle": "Palyginkite visas funkcijas",
+  "compareSub": "Visas vaizdas – viskas, kas įtraukta į kiekvieną planą, vienas šalia kito.",
+  "columns": {
+   "feature": "funkcija\nAteina",
+   "coming": "Netrukus"
+  },
+  "billingFaq": {
+   "title": "Klausimai dėl atsiskaitymo",
+   "items": [
+    {
+     "id": "vat",
+     "q": "Ar kainos su VAT ar be jos?",
+     "a": "Į kainas neįskaičiuota VAT. EU registruotoms įmonėms, kai taikoma, taikomas atvirkštinio apmokestinimo mechanizmas."
+    },
+    {
+     "id": "pay",
+     "q": "Kaip sumokėti?",
+     "a": "kortelė ir SEPA tiesioginis debetas. Atsiskaitoma kas mėnesį arba kasmet – kasmet sutaupysite du mėnesius."
+    },
+    {
+     "id": "cancel",
+     "q": "Ar galiu bet kada atšaukti?",
+     "a": "Taip. Jūs išlaikote prieigą iki mokamo laikotarpio pabaigos."
+    },
+    {
+     "id": "limit",
+     "q": "Kas atsitiks, kai pasieksiu limitą?",
+     "a": "Būsite paraginti atnaujinti. Mes nepridedame netikėtų mokesčių už viršijimą."
+    }
+   ]
+  }
+ },
+ "data": {
+  "meta": {
+   "title": "CargoScreen duomenų šaltiniai – EU TARIC ir EUR-Lex sankcijos",
+   "description": "Kiekvienas CargoScreen verdiktas siejamas su pirminiu šaltiniu: EU TARIC kasdienis platinimas, EUR-Lex konsoliduotų sankcijų tekstai ir Common High Priority List."
+  },
+  "h1": "Kiekvienas nuosprendis siejamas su pirminiu šaltiniu.",
+  "sub": "Jokių kaupiklių, jokių „informacinių“ trečiųjų šalių sąrašų, kurie slepia nuosprendį. CargoScreen sukurtas tiesiogiai remiantis oficialiais EU duomenimis ir teisiniais tekstais – taip sakoma kiekvienoje peržiūroje.",
+  "coverageTitle": "Ką aptariame šiandien",
+  "layers": [
+   {
+    "id": "taric",
+    "title": "Tarifas ir priemonės (EU-27)",
+    "body": "Visas TARIC paveikslėlis iš oficialaus EU kasdieninio platinimo: muitai, antidempingas, kvotos, CBAM, licencijos, draudimai. {measures} matuoja pagal {codes} prekių kodus.",
+    "measures": "785,867",
+    "codes": "34,075",
+    "coming": false
+   },
+   {
+    "id": "sanctions",
+    "title": "Sankcijų priedai",
+    "body": "Išanalizuota iš konsoliduotų EUR-Lex reglamentų (EU) 833/2014 ir 765/2006 tekstų su Common High Priority List – importo, eksporto ir tranzito apribojimai, su nutraukimo laikotarpiais ir pakopomis.",
+    "coming": false
+   },
+   {
+    "id": "parties",
+    "title": "Šalys, kurioms taikomos sankcijos",
+    "body": "Atranka pagal 13 oficialių ribojamų asmenų sąrašų — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred ir Nonproliferation, EU, UK OFSI, UN, Swiss SECO ir Canadian SEMA.",
+    "coming": true
+   }
+  ],
+  "cadenceTitle": "Atnaujinkite kadenciją",
+  "cadence": "Tarifų ir matavimų duomenys atnaujinami kiekvieną dieną iš oficialaus EU platinimo. Sankcijų priedai pakartotinai išduodami kiekviename EU sankcijų pakete – netaisomi ranka. Kiekviena atranka pažymėta data, kada jos duomenys buvo aktualūs.",
+  "roadmapTitle": "Kelių plane",
+  "roadmap": "Ukrainos UKTZED ir EAEU TN VED nomenklatūros, nacionaliniai mokesčių lygmenys ir papildomų sankcijų sąrašai yra veiksmų plane. Šaltinius pridedame tik tada, kai galime juos susieti su pirminiu reglamentu.",
+  "methodTitle": "metodika",
+  "method": "Jei šaltinis yra tik antrinis kaupiklis, mes jį naudojame kryžminiams patikrinimams – niekada nepriimame nuosprendžio. Kiekviename verdikte cituojamas pats reglamentas.",
+  "ctaPrimary": "Pamatykite tai veikiant",
+  "ctaSecondary": "Pradėkite nemokamai"
+ },
+ "contact": {
+  "meta": {
+   "title": "Susisiekite su CargoScreen",
+   "description": "Pasikalbėkite su CargoScreen komanda apie aprėptį, įmonės sąlygas arba bandomąjį projektą."
+  },
+  "h1": "Pasikalbėkite su mumis.",
+  "sub": "Klausimai apie aprėptį, įmonės sąlygas ar bandomąjį laikotarpį – mes su jumis atsakysime.",
+  "enterprise": "Ieškote įmonės? Nurodykite savo apimtis ir mes paruošime sąlygas.",
+  "form": {
+   "name": "Pavadinimas\nĮmonė",
+   "company": "Įmonė",
+   "email": "Darbo el",
+   "role": "Vaidmuo",
+   "roles": [
+    "Muitinės tarpininkas",
+    "Ekspeditorius",
+    "atitiktis",
+    "laikiklis",
+    "Kita"
+   ],
+   "message": "pranešimas",
+   "submit": "Siųsti žinutę",
+   "submitting": "Siunčiamas…",
+   "success": "Ačiū – susisieksime jūsų nurodytu adresu.",
+   "successTitle": "Pranešimas išsiųstas",
+   "sendAnother": "Siųsti kitą žinutę",
+   "error": "Kažkas ne taip. Bandykite dar kartą arba parašykite mums tiesiogiai el. paštu.",
+   "errorTitle": "Nepavyko išsiųsti pranešimo\nReikalingas",
+   "rateLimitedTitle": "Per daug užklausų",
+   "rateLimited": "Išsiuntėte per daug žinučių. Bandykite dar kartą po kelių minučių.",
+   "required": "Privaloma",
+   "invalidEmail": "Įveskite galiojantį el. pašto adresą.",
+   "tooShort": "Pridėkite šiek tiek daugiau informacijos (mažiausiai 10 simbolių).",
+   "tooLong": "Nenaudokite {max} simbolių.",
+   "fixErrors": "Pataisykite paryškintus laukus.",
+   "charCount": "{count}/{max}"
+  },
+  "detailsTitle": "Įmonės informacija"
+ },
+ "legal": {
+  "common": {
+   "lastUpdatedLabel": "Paskutinį kartą atnaujinta",
+   "draftNotice": "Juodraštis – laukiama, kol savininkas ir teisinis patarėjas peržiūrės. Tai nepakeičia profesionalių patarimų.",
+   "tocLabel": "Turinys"
+  },
+  "disclaimer": {
+   "meta": {
+    "title": "Atsisakymas – CargoScreen",
+    "description": "Visas atsisakymas dėl CargoScreen: informacinė priemonė, o ne teisinė konsultacija, jokios privalomos klasifikacijos."
+   },
+   "h1": "Visas atsakomybės atsisakymas",
+   "sections": [
+    {
+     "id": "informational",
+     "h": "Informacinis įrankis",
+     "p": "CargoScreen teikia informacinį patikrinimą, pagrįstą viešaisiais reguliavimo duomenimis. Ji nepateikia privalomų tarifinių klasifikacijų, muitinės nutarimų ar teisinių išvadų. Privalomąją klasifikaciją kaip privalomąją tarifinę informaciją (BTI) išduoda tik muitinė."
+    },
+    {
+     "id": "as-of",
+     "h": "Duomenys nuo patikrinimo datos",
+     "p": "Verdiktai atspindi CargoScreen turimus duomenis patikrinimo dieną ir gali keistis pasikeitus taisyklėms. Vartotojai lieka atsakingi už savo atitikties sprendimus."
+    },
+    {
+     "id": "no-circumvention",
+     "h": "Nėra patarimų, kaip apeiti",
+     "p": "Kai krovinių gabenimas maršrutu yra ribojamas, CargoScreen nurodo apribojimą ir nesiūlo būdų jį apeiti."
+    }
+   ]
+  },
+  "privacy": {
+   "meta": {
+    "title": "privatumo politika – CargoScreen",
+    "description": "Kaip CargoScreen tvarko asmens duomenis pagal GDPR. Valdytojas, tikslai, tvarkytojai, teisės."
+   },
+   "h1": "Privatumo politika",
+   "intro": "Šioje politikoje paaiškinama, kaip CargoScreen renka ir apdoroja asmens duomenis. Mes esame informacijos, kurią pateikiate naudodamiesi paslauga, duomenų valdytojas.",
+   "sections": [
+    {
+     "id": "controller",
+     "h": "valdiklis",
+     "p": "Valdiklis yra {legalEntity}, Reģ.nr. {regNr}, {address}. Dėl bet kokių privatumo užklausų susisiekite su {privacyEmail}."
+    },
+    {
+     "id": "collect",
+     "h": "Ką mes renkame",
+     "p": "Paskyros duomenys (el. paštas, pavadinimas, įmonė), tikrinimo įvestis ir išvestis (saugomi istorijai ir auditui), Stripe apdoroti atsiskaitymo duomenys (kortelių numerių nesaugome), techniniai žurnalai ir slapukai, kaip aprašyta slapukų politikoje."
+    },
+    {
+     "id": "why",
+     "h": "Kodėl mes tai tvarkome (teisėtas pagrindas)",
+     "p": "Paslaugų teikimas (sutartis), saugumas ir auditas (teisėtas interesas), sąskaitų faktūrų išrašymas ir mokesčių įrašai (teisinė prievolė) ir rinkodara tik gavus sutikimą."
+    },
+    {
+     "id": "processors",
+     "h": "procesoriai",
+     "p": "Stripe (mokėjimai), Hetzner (prieglauda, ES), operacinių el. laiškų tiekėjas ir — tik su jūsų sutikimu — Google (Google Analytics) bei Meta (Meta Pixel). Sąrašas peržiūrimas ir bus galutinai patvirtintas savininko."
+    },
+    {
+     "id": "location",
+     "h": "Duomenų vieta ir saugojimas",
+     "p": "Duomenys saugomi EU. Tikrinimo įrašai ir paskyros duomenys išsaugomi, kol paskyra yra aktyvi, ir vėlesnius audito laikotarpius, tada ištrinami."
+    },
+    {
+     "id": "rights",
+     "h": "Jūsų teisės",
+     "p": "Jūs turite teisę pasiekti, taisyti, ištrinti ir perkelti savo duomenis, nesutikti, kad būtų tvarkomi, ir pateikti skundą Latvijos duomenų apsaugos institucijai (Datu valsts inspekcija)."
+    },
+    {
+     "id": "transfers",
+     "h": "Tarptautiniai pervedimai",
+     "p": "Jei kuris nors procesorius yra už EU/EEE ribų, perdavimui taikomos standartinės sutarties sąlygos."
+    },
+    {
+     "id": "changes",
+     "h": "Šios politikos pakeitimai",
+     "p": "Galime atnaujinti šią politiką. Apie esminius pakeitimus bus pranešta sąskaitų savininkams."
+    }
+   ]
+  },
+  "terms": {
+   "meta": {
+    "title": "Paslaugų teikimo sąlygos – CargoScreen",
+    "description": "paslaugų teikimo sąlygos, skirtos CargoScreen. Informacinė priemonė, o ne teisinė konsultacija."
+   },
+   "h1": "Paslaugų teikimo sąlygos",
+   "intro": "Šios sąlygos reglamentuoja CargoScreen naudojimą. Sukurdami paskyrą arba naudodamiesi paslauga sutinkate su jais.",
+   "sections": [
+    {
+     "id": "definitions",
+     "h": "Apibrėžimai",
+     "p": "„CargoScreen“, „mes“, „mes“ reiškia {legalEntity}, Reģ.nr. {regNr}. „Jūs“ reiškia sąskaitos turėtoją arba jo organizaciją. „Paslauga“ reiškia CargoScreen žiniatinklio programą ir susijusią API."
+    },
+    {
+     "id": "service",
+     "h": "Paslaugos aprašymas",
+     "p": "CargoScreen yra informacinis atitikties įrankis, kuris pateikia verdiktus dėl prekių kodų ir siuntimo maršrutų, atitinkančių EU tarifų ir sankcijų taisykles. Tai nėra teisinė konsultacija ir nepakeičia konsultacijos su kvalifikuotu muitinės ar sankcijų specialistu."
+    },
+    {
+     "id": "accounts",
+     "h": "sąskaitos",
+     "p": "Jūs esate atsakingi už paskyros kredencialų saugumą ir už veiklą pagal paskyrą."
+    },
+    {
+     "id": "billing",
+     "h": "Planai, atsiskaitymas ir atšaukimas",
+     "p": "Kainos nurodytos kainodaros puslapyje, neįskaitant VAT. Mokėjimus apdoroja Stripe. Galite bet kada atšaukti mokamą planą ir išlaikyti prieigą iki mokamo laikotarpio pabaigos. Pinigai grąžinami kiekvienu konkrečiu atveju pagal EU vartotojų teisės aktus, kur jie taikomi."
+    },
+    {
+     "id": "acceptable-use",
+     "h": "Priimtinas naudojimas",
+     "p": "Negalite naudotis paslauga norėdami planuoti, palengvinti ar bandyti apeiti sankcijas arba eksporto kontrolę. Automatinis grandymas ir atvirkštinė inžinerija yra draudžiami."
+    },
+    {
+     "id": "ru",
+     "h": "Rusijos Federacijoje registruotos įmonės",
+     "p": "CargoScreen nesiūlomas Rusijos Federacijoje registruotoms įmonėms."
+    },
+    {
+     "id": "liability",
+     "h": "Atsakomybės apribojimas",
+     "p": "Verdiktai yra informacinio pobūdžio. Galutiniai klasifikavimo ir atitikties sprendimai priklauso jums. Tiek, kiek leidžia įstatymai, nesame atsakingi už netiesioginius ar pasekminius nuostolius, kylančius dėl pasitikėjimo paslauga."
+    },
+    {
+     "id": "ip",
+     "h": "Intelektinė nuosavybė",
+     "p": "CargoScreen programinė įranga, prekės ženklas ir turinys priklauso mums arba mūsų licencijų išdavėjams. Jūs pasiliekate teises į įvestus duomenis."
+    },
+    {
+     "id": "termination",
+     "h": "nutraukimas",
+     "p": "Galime laikinai sustabdyti arba nutraukti paskyras, kurios pažeidžia šias sąlygas arba taikomus įstatymus."
+    },
+    {
+     "id": "law",
+     "h": "Taikanti teisė",
+     "p": "Šias sąlygas reglamentuoja Latvijos įstatymai ir taikomi EU įstatymai."
+    },
+    {
+     "id": "changes",
+     "h": "pakeitimai",
+     "p": "Galime atnaujinti šias sąlygas. Apie esminius pakeitimus sąskaitos turėtojai bus informuoti iš anksto."
+    }
+   ]
+  },
+  "cookies": {
+   "meta": {
+    "title": "slapukų politika – CargoScreen",
+    "description": "CargoScreen naudoja tik būtiniausius slapukus. Šiuo metu nėra jokių reklamos ar analizės slapukų."
+   },
+   "h1": "slapukų politika",
+   "intro": "CargoScreen naudoja būtinuosius slapukus svetainės veikimui. Su jūsų sutikimu taip pat naudojame funkcinius, analitinius ir rinkodaros slapukus. Galite priimti visus, atmesti visus arba pasirinkti pagal kategorijas slapukų juostoje, o sprendimą bet kada pakeisti per „Slapukų nustatymai“ poraštėje.",
+   "whatWeUse": "Analitika: Google Analytics — įkeliama tik gavus sutikimą analitikos kategorijai. Rinkodara: Meta Pixel — tik gavus sutikimą rinkodaros kategorijai. Jei atsisakote arba vėliau atšaukiate sutikimą, jie neįkeliami, o jų nustatyti slapukai ištrinami."
+  }
+ },
+ "segments": {
+  "customsBrokers": {
+   "meta": {
+    "title": "CargoScreen muitinės tarpininkams – patikrinkite prieš pasirašydami",
+    "description": "Atsakomybė nurodyta deklaracijoje, kurią pasirašote. Per kelias sekundes gaukite nuosprendį kiekvienai daliai su pridėtu šaltinio reglamentu ir failo PDF data."
+   },
+   "h1": "Patikrinkite prieš pasirašydami deklaraciją.",
+   "heroSub": "Atsakomybė tenka deklaracijai, kurią pasirašote, o ne klientui, kuris jums perdavė kodą. CargoScreen paverčia prekės kodą ir maršrutą pagrįstu nuosprendžiu su pridedamu reglamentu.",
+   "ctaPrimary": "Pradėti nemokamai — 7 dienos Pro",
+   "ctaSecondary": "Žiūrėkite tiesioginį nuosprendį ↓",
+   "problem": {
+    "title": "Jūsų problema",
+    "lead": "Rodymas priklauso nuo tarpininko, o jūsų turimi įrankiai nebuvo sukurti sankcijoms.",
+    "bullets": [
+     "Prie tarifo sukrauti tylūs sankcijų priedai – vienas HS kodas, trys reglamentai.",
+     "vadovas EUR-Lex nuskaito kiekvieną ginčijamą kodą, esant laiko spaudimui.",
+     "Nėra įrodymų, kas buvo nurodyta taisyklėje įforminimo dieną, jei muitinė paprašys po kelių mėnesių."
+    ]
+   },
+   "fit": {
+    "title": "Kaip CargoScreen atitinka jūsų darbo eigą",
+    "steps": [
+     {
+      "t": "Įklijuokite kodą ir maršrutą",
+      "d": "HS/CN kodas ir kilmė, tranzitas, paskirties vieta – kaip nurodyta jūsų deklaracijoje."
+     },
+     {
+      "t": "Gaukite pagrįstą nuosprendį",
+      "d": "Žalias, sąlyginis arba sustabdytas – su nurodytais reglamentais ir nurodytomis bet kokiomis išjungimo sąlygomis."
+     },
+     {
+      "t": "Pritvirtinkite PDF prie failo",
+      "d": "Į kliento aplanką patenka čekio momentinė nuotrauka su data. Jei muitinė vėl lankosi, turite įrašą."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Tikras atvejis – rafinuotas varis iš Rusijos",
+    "caseId": "cu-ru-de",
+    "note": "CargoScreen nurodo nutraukimo sąlygą ir gaminio numerį. Galite nuspręsti, gintis ir dokumentuoti – viename ekrane."
+   },
+   "plan": {
+    "title": "Tinkamo dydžio brokerio stalui",
+    "recommended": "pro",
+    "note": "Pro dengia aktyvųjį stalą. Pereikite į komandą, kai bendrinate audito seką su kolegomis."
+   },
+   "finalCta": {
+    "title": "Pasirašykite deklaraciją, kurią galite apginti.",
+    "sub": "Pradėkite nemokamai — be kortelės, septynios dienos viso Pro, kiekvienas sprendimas su PDF momentine kopija."
+   }
+  },
+  "freightForwarders": {
+   "meta": {
+    "title": "CargoScreen ekspeditoriams – žinokite prieš priimdami",
+    "description": "Nešiok, sumoki baudą. Prieš patvirtindami užsakymą, patikrinkite kiekvieną maršruto atkarpą, ar nėra sankcijų ir TARIC."
+   },
+   "h1": "Prieš priimdami žinokite, ką nešiojate.",
+   "heroSub": "Bauda, ​​areštas ir demurražas patenka ant vežėjo – siuntėjas vaikšto. Prieš pasirašant užsakymą, CargoScreen patikrina kiekvieną maršruto atkarpą.",
+   "ctaPrimary": "Pradėti nemokamai — 7 dienos Pro",
+   "ctaSecondary": "Žiūrėkite tiesioginį nuosprendį ↓",
+   "problem": {
+    "title": "Jūsų problema",
+    "lead": "Krovinių gabenimas yra vieta, kur sankcijos virsta išlaidomis.",
+    "bullets": [
+     "Baudos, areštai, prastovos ir antrinės sankcijos tenka vežėjui.",
+     "Rytiniai koridoriai yra tranzito spąstai: legalūs galutiniuose taškuose, riboti maršruto viduryje.",
+     "Vienas HS kodas gali būti vienu metu trijuose prieduose – jo nepamatysi, kol dar nevėlu."
+    ]
+   },
+   "fit": {
+    "title": "Kaip CargoScreen atitinka jūsų darbo eigą",
+    "steps": [
+     {
+      "t": "ekranas rezervuojant",
+      "d": "Prieš patvirtindami, paleiskite kodą ir visą maršrutą – kilmę, kiekvieną tranzito šalį, tikslą."
+     },
+     {
+      "t": "Pažiūrėkite, kuri koja lūžta",
+      "d": "Kiekvienos kojos verdiktai tiksliai parodo, kur yra apribojimas – ne vienas bendras atsakymas."
+     },
+     {
+      "t": "Išsaugokite momentinę nuotrauką",
+      "d": "Kiekvienas čekis išsaugomas su data ir šaltinio reglamentu. Jūsų gynyba, jei tai atsiras vėliau."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Tikras dėklas – CNC apdirbimo centras į Kirgiziją",
+    "caseId": "cnc-kg",
+    "note": "Dvejopo naudojimo prekė, Common High Priority List, apsaugos nuo apėjimo stebėjimas paskirties vietoje. CargoScreen nurodo apribojimą ir sustoja."
+   },
+   "plan": {
+    "title": "Sukurtas operacijų stalui",
+    "recommended": "team",
+    "note": "Team tinka nedideliam operacijų stalui, kuriam reikia bendros istorijos ir įspėjimų apie pokyčius."
+   },
+   "finalCta": {
+    "title": "Prieš priimdami patikrinkite krovinį.",
+    "sub": "Kiekviena dalis, kiekvienas reglamentas, vienas verdiktas – prieš patvirtinant užsakymą."
+   }
+  },
+  "complianceTeams": {
+   "meta": {
+    "title": "CargoScreen atitikties komandoms – kiekvienos kojos patikrinimas naudojant šaltinius",
+    "description": "Skaitant EUR-Lex ranka, mastelis nesikeičia. Atranka kiekvienai kojai iš pirminių šaltinių su datuota audito seka kiekvieno patikrinimo metu."
+   },
+   "h1": "Atranka vienai kojai su pridedamu reglamentu.",
+   "heroSub": "Skaitant EUR-Lex ranka, mastelis nesikeičia, o skaičiuoklė pasensta kitoje pakuotėje. CargoScreen yra jūsų kasdien atnaujinamas atrankos sluoksnis su tikru audito seka.",
+   "ctaPrimary": "Pradėti nemokamai — 7 dienos Pro",
+   "ctaSecondary": "Žiūrėkite tiesioginį nuosprendį ↓",
+   "problem": {
+    "title": "Jūsų problema",
+    "lead": "Atsakymas priklauso nuo vidinio atitikimo – be jokio įrankio.",
+    "bullets": [
+     "Rankinis kiekvieno naujo EU sankcijų paketo priedų ir pakopų stebėjimas.",
+     "Nėra vieningos brokerių, ekspeditorių ir vidinių tikrintojų audito sekos.",
+     "Aprašymu pagrįsta klasifikacija tvarkoma ranka, be pasitikėjimo signalo."
+    ]
+   },
+   "fit": {
+    "title": "Kaip CargoScreen atitinka jūsų darbo eigą",
+    "steps": [
+     {
+      "t": "Atskirų siuntų ekranas",
+      "d": "Kiekvienos kojos verdiktai su tiksliai nurodytu straipsniu – nėra agregatoriaus sluoksnio."
+     },
+     {
+      "t": "Paketas ir stebėjimo sąrašas (bus)",
+      "d": "Įkelkite eilutes iš savo operacinių sistemų ir stebėkite reguliavimo pakeitimų kodus."
+     },
+     {
+      "t": "Įrodykite tai vėliau",
+      "d": "Kiekvienas čekis yra momentinė data su data – kodas, maršrutas, nuosprendis ir tą dieną galiojusi taisyklė."
+     }
+    ]
+   },
+   "scenario": {
+    "title": "Tikras atvejis – importo peržiūra taikant sankcijas",
+    "caseId": "fish-de-fr",
+    "note": "CargoScreen įvardija straipsnį, pakopą ir galutinius įrodymus, kuriuos turėsite saugoti byloje."
+   },
+   "plan": {
+    "title": "Atitikties funkcijai",
+    "recommended": "business",
+    "note": "Business prideda bendrą istoriją, prioritetinį palaikymą ir tik skaitymo API paskesnėms sistemoms. Paketas, stebėjimo sąrašas ir 3 lygio alternatyvos yra pažymėtos „Būtina“ – pristatome jas jiems nusileidus."
+   },
+   "finalCta": {
+    "title": "Pašalinkite atitiktį nuo EUR-Lex skirtukų.",
+    "sub": "Pirminio šaltinio patikra, kiekvienai kojai, su data data ant kiekvieno patikrinimo."
+   }
+  }
+ },
+ "insights": {
+  "meta": {
+   "title": "Įžvalgos – EU sankcijos ir TARIC analizė · CargoScreen",
+   "description": "EU sankcijų paketų, TARIC pakeitimų ir ekspeditorių, muitinės tarpininkų ir atitikties komandų prekybos atitikties analizė."
+  },
+  "h1": "Įžvalgos",
+  "sub": "EU sankcijų paketų, TARIC pakeitimų analizė ir tai, ką jie reiškia krovinių atitikčiai.",
+  "empty": "Analizė ruošiama. Pirmosios dalys patenka kartu su kitu EU sankcijų paketu.",
+  "readMore": "Skaityti",
+  "articleCta": {
+   "title": "Patikrinkite tai patys.",
+   "sub": "Patikrinkite bet kurį kodą ir maršrutą su CargoScreen — septynios dienos Pro nemokamai, be kortelės.",
+   "primary": "Pradėkite nemokamai",
+   "secondary": "Žiūrėkite tiesioginį nuosprendį"
+  }
+ },
+ "about": {
+  "meta": {
+   "title": "Apie CargoScreen – social.tech SIA gaminį",
+   "description": "CargoScreen yra nepriklausomas atitikties tikrinimo produktas, kurį sukūrė ir eksploatuoja social.tech SIA Rygoje, Latvijoje."
+  },
+  "h1": "Apie CargoScreen.",
+  "sub": "Nepriklausomas produktas, sukurtas tam, kad EU tarifų ir sankcijų taisykles paverstų nuosprendžiu, kurį galite apginti.",
+  "what": {
+   "title": "Kas yra CargoScreen",
+   "body": "CargoScreen paverčia prekės kodą ir maršrutą aiškiu atitikties verdiktu – žaliu, sąlyginiu arba sustabdymu – su pridedamu šaltinio reglamentu ir datuota audito seka."
+  },
+  "why": {
+   "title": "Kodėl mes jį sukūrėme",
+   "paragraphs": [
+    "Vienas HS kodas vienu metu gali būti trijuose sankcijų prieduose, kurių kiekvienas turi skirtingas sąlygas. Tarifų naršyklė apie sankcijas nežino. Sankcijų tekstas nežino apie jūsų maršrutą. Ir atsakomybė tenka ne siuntėjui, kuris jums perdavė kodą – ji tenka tarpininkui, kuris pasirašo deklaraciją, ir ekspeditoriui, kuris perkelia dėžę.",
+    "Toje pilkojoje zonoje skiriamos baudos, priepuoliai ir prastovos. Sukūrėme CargoScreen, nes joks esamas įrankis neatsako „ar galiu išsiųsti tai šiuo maršrutu šiandien?“ ir pridedamas reglamentas."
+   ]
+  },
+  "how": {
+   "title": "Kaip mes dirbame",
+   "principles": [
+    {
+     "t": "Tik pirminiai šaltiniai",
+     "d": "TARIC kasdienis platinimas, EUR-Lex konsoliduoti Reglamento 833/2014 ir 765/2006 tekstai ir Common High Priority List."
+    },
+    {
+     "t": "Kiekviename verdikte nurodomas jo šaltinis",
+     "d": "Jokio verdikto, jei nėra už jo esančio reglamento. Galite spustelėti, kad pamatytumėte straipsnį, pagal kurį pateikėme atsakymą."
+    },
+    {
+     "t": "Momentinė nuotrauka kiekvieną patikrinimą",
+     "d": "Kiekvienas patikrinimas išsaugomas kaip PDF data – kaip buvo nurodyta taisyklėje jūsų siuntos dieną."
+    },
+    {
+     "t": "Agregatoriai tik kryžminiam patikrinimui",
+     "d": "Jei šaltinis yra tik antrinis kaupiklis, naudojame jį dar kartą patikrinti, o ne kaip nuosprendžio pagrindą."
+    }
+   ]
+  },
+  "company": {
+   "title": "Įmonė",
+   "body": "CargoScreen yra nepriklausomas produktas, kurį sukūrė ir eksploatuoja {legalEntity}, technologijų įmonė, registruota {city} (Reģ.nr. {regNr}).",
+   "contactLine": "Dėl visko – aprėpties, įmonės sąlygų, bandomojo – rašykite {supportEmail}."
+  },
+  "finalCta": {
+   "title": "Pažiūrėkite, kaip atrodo pagrįstas nuosprendis.",
+   "primary": "Pradėkite nemokamai",
+   "secondary": "Pasikalbėkite su mumis"
+  }
+ },
+ "product": {
+  "seo": {
+   "title": "CargoScreen funkcijos – kodas, maršrutas, manifestas ir sandorio šalies patikra",
+   "description": "Prekių, maršrutų ir partijų tikrinimas pagal EU tarifų ir sankcijų taisykles. Išmanusis patikrinimas iš paprasto teksto, manifesto įkėlimas, AI klasifikacija, sandorio šalių patikrinimai, audito ataskaitos su data – su pridedamu reglamentu."
+  },
+  "hero": {
+   "eyebrow": "gaminys",
+   "h1": "Nuo kodo iki nuosprendžio – ir viskas aplinkui.",
+   "sub": "CargoScreen atsako į vieną klausimą visomis jums reikalingomis formomis: ar ši siunta gali judėti? Įveskite kodą, įklijuokite el. laišką, įkelkite manifestą, pridėkite šalis – atsakymas pateikiamas kartu su reglamentu.",
+   "cta": "Pradėkite nemokamai"
+  },
+  "groups": {
+   "input": {
+    "eyebrow": "Paklauskite bet kokiu būdu",
+    "title": "Vienas klausimas. Bet kokia įvestis."
+   },
+   "parties": {
+    "eyebrow": "Visas sandoris",
+    "title": "Ne tik prekės, bet ir šalys."
+   },
+   "proof": {
+    "eyebrow": "Įrodymas ir laikas",
+    "title": "Nuosprendis, datuotas ir ginamas."
+   },
+   "code": {
+    "eyebrow": "Supraskite kodą",
+    "title": "Peržiūrėkite viską, kas pridedama prie kodo."
+   },
+   "reasoning": {
+    "eyebrow": "Priežastys, pagal kurias galite veikti",
+    "title": "Kiekvienas verdiktas su reglamentu."
+   }
+  },
+  "screening": {
+   "id": "screening",
+   "t": "Kodas + maršruto patikrinimas",
+   "d": "Įveskite prekės kodą (TARIC/CN) ir maršrutą – kilmę, tranzitą, tikslą. CargoScreen grąžina verdiktą – žalią, sąlyginį arba sustabdymą – suskirstytą kiekvienai kojai. Eksportas iš vienos šalies gali būti tinkamas, o importas į kitą – ne; matai kur tiksliai.",
+   "example": "8457 10 · Vokietija → Kirgizija → RAUDONA ant importo kojelės (apeiti). Vokietija → Prancūzija → GREEN.",
+   "note": "Nuosprendis parodo apribojimo kryptį – eksportas, importas ir tranzitas – ne tik „šiam kodeksui taikoma sankcija“."
+  },
+  "smartCheck": {
+   "id": "smart-check",
+   "t": "Smart Check – įklijuokite tekstą ir gaukite verdiktą",
+   "d": "Pateikite kliento užklausą, el. laišką arba laisvą prekių sąrašą (\"reikia perkelti mikrobangų krosneles iš Baltarusijos į Lenkiją\"). CargoScreen pats ištraukia produktus ir maršrutą, juos klasifikuoja ir grąžina nuosprendį su paaiškinimu paprasta kalba.",
+   "example": "Įklija: „3 guolių padėklai, iš Minsko į Gdanską“. → ištraukia guolius + BY→PL maršrutas → ekranai abi kojas → verdiktas.",
+   "note": "Supranta teksto tikslą bet kuria kalba – nereikia pirmiausia užpildyti struktūrinės formos."
+  },
+  "classify": {
+   "id": "classify",
+   "t": "Nežinote kodo? Apibūdinkite prekes",
+   "d": "Įveskite aprašą („vario laužas“, „guoliai“) ir CargoScreen siūlo kandidatų kodus su patikimumo balu. Pasirinkite vieną ir nedelsdami ekranuokite.",
+   "example": "„vario laužas“ → 7404 00 (didelis patikimumas) + dvi alternatyvos → ekranas vienu paspaudimu.",
+   "extra": "Jei šalia pasiūlymo yra kontroliuojamas kodas (dvejopo naudojimo arba sankcionuotas), CargoScreen įspėja – net jei esate įsitikinęs. Geriau vienas papildomas patikrinimas nei praleistas draudimas.",
+   "withD2": true
+  },
+  "batch": {
+   "id": "batch",
+   "t": "Rodyti visą manifestą vienu metu",
+   "d": "Įkelkite bet kokios formos Excel arba CSV – CargoScreen suranda kodus net tada, kai jie yra palaidoti aprašymo langelyje arba duomenys neprasideda nuo pirmos eilutės, patikrina kiekvieną eilutę ir pateikia verdiktą visam failui.",
+   "exampleWithRoute": "Su maršrutu: „12 linija (vario laužas) negali gabenti šiuo maršrutu – likusi dalis išvaloma su dokumentu Y923.",
+   "exampleNoRoute": "Be maršruto: pagal kodą, kai jis ribojamas (eksportas į GĮ / importas iš GĮ) – „11 iš 24 eilučių pagal apribojimus“.",
+   "note": "Excel ir CSV šiandien; Ateina PDF. Jei eilutėje nėra kodo, CargoScreen klasifikuoja ją pagal aprašymą ir praneša, kad tai padarė.",
+   "withD2": true
+  },
+  "counterparty": {
+   "id": "counterparty",
+   "t": "Patikrinkite šalis, o ne tik krovinį",
+   "d": "Pasirinktinai pridėkite siuntėją, gavėją arba galutinį vartotoją ir CargoScreen patikrins juos pagal 13 oficialių ribojamų asmenų sąrašų — OFAC SDN & Consolidated, US BIS Entity List, Denied Persons, Unverified, Military End User, US State Dept ITAR Debarred ir Nonproliferation, EU, UK OFSI, UN, Swiss SECO ir Canadian SEMA. Prekės gali būti švarios, o gavėjas – ne; tada sandoris blokuojamas nepaisant to.",
+   "example": "Vardų atitikimas tvarko transliteraciją ir rašybą: „OOO Romashka“ arba „Ivan Petrov“ atitinka net tada, kai sąraše jis rašomas kitaip, kita žodžių tvarka arba kita įmonės forma.",
+   "note": "CargoScreen niekada nesako, kad šalis yra „švari“ – tik „nėra atitikčių 13 oficialiuose kontrahentų patikros sąrašuose {date} dienai“. Galimos atitiktys rodomos su balu, kad galėtumėte peržiūrėti, o ne aklai blokuojamos."
+  },
+  "snapshot": {
+   "id": "snapshot",
+   "t": "Data su data, kurią galite apginti",
+   "d": "Kiekviena peržiūra išsaugoma kaip momentinė nuotrauka tą dieną, kai buvo vykdoma – nuosprendis, priežastys ir taisyklės tiksliai tokios, kokios buvo. Eksportuokite į firminį PDF su savo informacija.",
+   "example": "Praėjus šešiems mėnesiams: „Kokiu pagrindu nusprendėte, kad tai gali būti išsiųsta? → atidarykite istoriją, parodykite ataskaitą su data su siuntimo dienos taisyklėmis.",
+   "note": "Momentinė nuotrauka išlaiko nuosprendžio pagrindą, o ne tik rezultatą – audito metu galite pamatyti, kodėl tada atsakymas buvo žalias."
+  },
+  "windDown": {
+   "id": "wind-down",
+   "t": "Žinokite, kiek laiko yra atidarytas langas",
+   "d": "Kai kode yra laiko laukelio taisyklė – senų sutarčių panaikinimo išimtis arba apribojimas dėl panaikinimo – CargoScreen rodo atgalinį skaičiavimą: kiek dienų dar galioja išimtis, kol bus taikomas draudimas.",
+   "example": "Rafinuotas varis, importas į EU: nutraukimo išimtis iki 2027 m. sausio 25 d. – suplanuokite pristatymą, kol jis nebus uždarytas."
+  },
+  "profile": {
+   "id": "profile",
+   "t": "Peržiūrėkite, kas pridedama prie kodo",
+   "d": "Įveskite kodą be maršruto ir CargoScreen jame parodys viską: sankcijas pagal kryptį, muitus, antidempingą, CBAM, dvejopo naudojimo vėliavą, vertės slenksčius.",
+   "example": "7403 → muitas, antidempingo statusas, sankcijų nurodymai, CBAM vėliavėlė — žemėlapis prieš planuojant maršrutą.",
+   "note": "Tai apribojimų žemėlapis, o ne nuosprendis – be maršruto CargoScreen nepasakys „galite siųsti“."
+  },
+  "reasoning": {
+   "id": "reasoning",
+   "t": "Kiekvienas nuosprendis su pridedamu reglamentu",
+   "d": "Po kiekvienu nuosprendžiu: kokia priemonė ar sankcija buvo pritaikyta, nuoroda į pirminį šaltinį (EUR-Lex, tikslus priedas ir straipsnis) ir paaiškinimas paprasta kalba, ką tai reiškia ir ką daryti.",
+   "example": "\"Reikalingas dokumentas Y923 – įrodymas, kad prekės kilusios ne iš Rusijos. Be jo siunta sulaikoma.\"",
+   "note": "Du lygiai: techninė linija (teisinė citata) ir paprastas paaiškinimas. Advokatas mato laišką; brokeris mato prasmę."
+  },
+  "crosscut": {
+   "eyebrow": "Visur",
+   "title": "Daiktai, kurie visa tai laiko kartu.",
+   "data": {
+    "t": "Pirminiai šaltiniai, atnaujinami kasdien",
+    "d": "Duomenys gaunami tiesiai iš oficialių šaltinių – EU TARIC kasdien, konsoliduotų EUR-Lex sankcijų tekstų, paskyrimų sąrašų – niekada iš naudotų agregatorių. Šviežumo indikatorius rodo, kada jis paskutinį kartą buvo atnaujintas, o sankcijų sluoksnis rankiniu būdu tikrinamas pagal pirminį šaltinį."
+   },
+   "languages": {
+    "t": "Paaiškinimai jūsų kalba",
+    "d": "Priežasčių paaiškinimai galimi aštuoniomis kalbomis – anglų, rusų, ukrainiečių, latvių, lenkų, vokiečių, lietuvių, estų.",
+    "note": "Sąsaja ir kai kurie vertimai vis dar baigiami; verdiktai ir kodai yra tikslūs visomis kalbomis."
+   },
+   "team": {
+    "t": "Dirbkite kaip komanda",
+    "d": "Kvieskite kolegas el. paštu, dalinkitės patikrinimų istorija ir kvota, priskirkite vaidmenis (savininkas / administratorius / narys). Įtraukta į komandos planą."
+   }
+  },
+  "cta": {
+   "slogan": "Patikrinkite sandorį, o ne tik kodą.",
+   "primary": "Pradėkite nemokamai",
+   "secondary": "Žr. kainas"
+  }
+ }
+}

@@ -7,6 +7,7 @@ export const Route = createFileRoute("/signup")({
   head: () => ({
     meta: [
       { title: "Create account — CargoScreen" },
+      { name: "robots", content: "noindex,nofollow" },
       { name: "description", content: "Start a 7-day CargoScreen Pro trial. No credit card required." },
       { property: "og:title", content: "Create account — CargoScreen" },
       { property: "og:description", content: "Start a 7-day CargoScreen Pro trial." },
