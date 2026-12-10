@@ -1,4 +1,3 @@
-import { Link } from "@tanstack/react-router";
 import { SectionHeading } from "./section-heading";
 import { VerdictCard, type VerdictCardProps } from "./verdict-card";
 
@@ -19,7 +18,7 @@ export function DemoSection(): React.JSX.Element {
       <div className="relative mx-auto max-w-7xl px-6">
         <SectionHeading eyebrow="Live examples" title="What does a CargoScreen verdict look like?" text="Every result is a single verdict — Do not ship, Review required or Clear to ship — attached to the exact regulation that produced it." />
         <div className="mt-14 grid gap-6 md:grid-cols-3">
-          {CASES.map((c) => <Link key={c.route} to="/verdict-concepts" target="_blank" aria-label={`Open verdict card concepts: ${c.route}`} className="block rounded-3xl transition-transform hover:-translate-y-1"><VerdictCard {...c} /></Link>)}
+          {CASES.map((c) => <VerdictCard key={c.route} {...c} />)}
         </div>
         <p className="mt-8 text-center text-sm text-muted-foreground">Real screenings from live EU TARIC and EUR-Lex data as of 17 Jul 2026.</p>
       </div>
