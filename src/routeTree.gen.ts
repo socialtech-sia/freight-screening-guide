@@ -15,6 +15,7 @@ import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as RouteConceptsRouteImport } from './routes/route-concepts'
 import { Route as SignupRouteImport } from './routes/signup'
+import { Route as VerdictConceptsRouteImport } from './routes/verdict-concepts'
 import { Route as AppIndexRouteImport } from './routes/app.index'
 import { Route as AppAccountRouteImport } from './routes/app.account'
 import { Route as AppAdminRouteImport } from './routes/app.admin'
@@ -51,6 +52,11 @@ const RouteConceptsRoute = RouteConceptsRouteImport.update({
 const SignupRoute = SignupRouteImport.update({
   id: '/signup',
   path: '/signup',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VerdictConceptsRoute = VerdictConceptsRouteImport.update({
+  id: '/verdict-concepts',
+  path: '/verdict-concepts',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppIndexRoute = AppIndexRouteImport.update({
@@ -96,6 +102,7 @@ export interface FileRoutesByFullPath {
   '/login': typeof LoginRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
+  '/verdict-concepts': typeof VerdictConceptsRoute
   '/app/account': typeof AppAccountRoute
   '/app/admin': typeof AppAdminRoute
   '/app/codes': typeof AppCodesRoute
@@ -110,6 +117,7 @@ export interface FileRoutesByTo {
   '/login': typeof LoginRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
+  '/verdict-concepts': typeof VerdictConceptsRoute
   '/app/account': typeof AppAccountRoute
   '/app/admin': typeof AppAdminRoute
   '/app/codes': typeof AppCodesRoute
@@ -126,6 +134,7 @@ export interface FileRoutesById {
   '/login': typeof LoginRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
+  '/verdict-concepts': typeof VerdictConceptsRoute
   '/app/account': typeof AppAccountRoute
   '/app/admin': typeof AppAdminRoute
   '/app/codes': typeof AppCodesRoute
@@ -143,6 +152,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/route-concepts'
     | '/signup'
+    | '/verdict-concepts'
     | '/app/account'
     | '/app/admin'
     | '/app/codes'
@@ -157,6 +167,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/route-concepts'
     | '/signup'
+    | '/verdict-concepts'
     | '/app/account'
     | '/app/admin'
     | '/app/codes'
@@ -172,6 +183,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/route-concepts'
     | '/signup'
+    | '/verdict-concepts'
     | '/app/account'
     | '/app/admin'
     | '/app/codes'
@@ -188,6 +200,7 @@ export interface RootRouteChildren {
   LoginRoute: typeof LoginRoute
   RouteConceptsRoute: typeof RouteConceptsRoute
   SignupRoute: typeof SignupRoute
+  VerdictConceptsRoute: typeof VerdictConceptsRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -232,6 +245,13 @@ declare module '@tanstack/react-router' {
       path: '/signup'
       fullPath: '/signup'
       preLoaderRoute: typeof SignupRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/verdict-concepts': {
+      id: '/verdict-concepts'
+      path: '/verdict-concepts'
+      fullPath: '/verdict-concepts'
+      preLoaderRoute: typeof VerdictConceptsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/app/': {
@@ -315,6 +335,7 @@ const rootRouteChildren: RootRouteChildren = {
   LoginRoute: LoginRoute,
   RouteConceptsRoute: RouteConceptsRoute,
   SignupRoute: SignupRoute,
+  VerdictConceptsRoute: VerdictConceptsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
