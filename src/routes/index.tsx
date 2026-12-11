@@ -16,6 +16,7 @@ import { SiteFooter } from "@/components/landing/site-footer";
 
 const TITLE = "CargoScreen — Cargo sanctions & TARIC screening";
 const DESC = "Per-leg sanctions screening on primary EU sources for customs brokers and freight forwarders.";
+const SHARE_IMAGE = "https://freight-screening-guide.lovable.app/og-share.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -26,6 +27,8 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { property: "og:image", content: SHARE_IMAGE },
+      { name: "twitter:image", content: SHARE_IMAGE },
     ],
   }),
   component: Index,
