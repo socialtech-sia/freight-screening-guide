@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { Check } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { SectionHeading } from "./section-heading";
 
@@ -30,6 +30,10 @@ export function PricingSection(): React.JSX.Element {
               <Link to="/signup" className={cn("mt-8 rounded-full py-3 text-center text-sm font-bold transition-colors", p.popular ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary")}>{p.cta}</Link>
             </div>
           ))}
+        </div>
+        <div className="glass-panel mt-10 flex flex-col items-center justify-between gap-5 rounded-3xl p-6 text-center sm:p-8 lg:flex-row lg:text-left">
+          <p className="max-w-3xl text-base leading-7 text-muted-foreground"><span className="font-bold text-foreground">A lawyer costs €150–300/hour.</span> One confiscation can cost many times more. <span className="font-bold text-primary">CargoScreen starts at €0.</span></p>
+          <a href="#features" className="inline-flex shrink-0 items-center gap-2 rounded-full border border-primary/40 px-5 py-3 text-sm font-bold text-primary transition-colors hover:bg-primary/10">Compare all features<ArrowRight className="size-4" /></a>
         </div>
         <p className="mt-8 text-center text-sm text-muted-foreground">Enterprise with custom limits and a dedicated SLA — <a href="https://cargoscreen.eu/contact" className="font-semibold text-primary">contact sales</a>.</p>
       </div>

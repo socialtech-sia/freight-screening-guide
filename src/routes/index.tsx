@@ -7,8 +7,11 @@ import { HowSection } from "@/components/landing/how-section";
 import { ProductShowcase } from "@/components/landing/product-showcase";
 import { GlobeSection } from "@/components/landing/globe-section";
 import { FeaturesSection } from "@/components/landing/features-section";
+import { NomenclatureSection } from "@/components/landing/nomenclature-section";
 import { AudienceSection } from "@/components/landing/audience-section";
+import { ComparisonSection } from "@/components/landing/comparison-section";
 import { PricingSection } from "@/components/landing/pricing-section";
+import { FaqSection } from "@/components/landing/faq-section";
 import { SiteFooter } from "@/components/landing/site-footer";
 
 const TITLE = "CargoScreen — Cargo sanctions & TARIC screening";
@@ -39,9 +42,12 @@ function Index(): React.JSX.Element {
         <HowSection />
         <GlobeSection />
         <FeaturesSection />
+        <NomenclatureSection />
         <AudienceSection />
+        <ComparisonSection />
         <DemoSection />
         <PricingSection />
+        <FaqSection />
       </main>
       <SiteFooter />
     </div>
