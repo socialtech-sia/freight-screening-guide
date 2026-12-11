@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { ClearIcon } from "@/components/verdict-icons";
 import { cn } from "@/lib/utils";
 import { SectionHeading } from "./section-heading";
 
@@ -19,16 +20,23 @@ export function PricingSection(): React.JSX.Element {
         <SectionHeading eyebrow="Pricing" title="Simple pricing. Serious downside if you skip the check." />
         <div className="mt-14 grid gap-6 md:grid-cols-2 lg:grid-cols-4">
           {PLANS.map((p) => (
-            <div key={p.name} className={cn("glass-panel relative flex flex-col rounded-3xl p-8", p.popular && "border-primary/50 shadow-xl")}>
-              {p.popular && <span className="absolute -top-3 left-8 rounded-full bg-primary px-3 py-1 text-xs font-bold text-primary-foreground">Most popular</span>}
-              <h3 className="text-lg font-extrabold text-foreground">{p.name}</h3>
-              <p className="mt-4"><span className="text-4xl font-black text-foreground">{p.price}</span><span className="text-muted-foreground">/mo</span></p>
-              <p className="mt-2 text-sm text-muted-foreground">{p.note}</p>
-              <ul className="mt-6 flex-1 space-y-3">
-                {p.items.map((i) => <li key={i} className="flex items-start gap-2 text-sm text-foreground"><Check className="mt-0.5 size-4 shrink-0 text-primary" />{i}</li>)}
+            <article key={p.name} className={cn("glass-panel relative flex min-w-0 flex-col rounded-[2rem] p-6", p.popular && "border-primary/50 shadow-xl shadow-primary/10")}>
+              {p.popular && <span className="absolute -top-3 left-6 rounded-full bg-primary px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-primary-foreground">Most popular</span>}
+              <div className={cn("relative overflow-hidden rounded-2xl border p-5", p.popular ? "border-background/10 bg-foreground text-background" : "border-border bg-surface/70 text-foreground")}>
+                <ClearIcon aria-hidden className={cn("absolute -right-2 -top-2 size-24", p.popular ? "text-background/5" : "text-primary/5")} />
+                <div className="relative">
+                  <p className={cn("text-[8px] font-bold uppercase tracking-[0.18em]", p.popular ? "text-background/50" : "text-muted-foreground")}>CargoScreen / {p.name}</p>
+                  <h3 className="mt-3 text-xl font-extrabold">{p.name}</h3>
+                  <p className="mt-4 flex items-baseline gap-1"><span className="text-4xl font-black tracking-tight">{p.price}</span><span className={cn("text-xs", p.popular ? "text-background/50" : "text-muted-foreground")}>/mo</span></p>
+                  <p className={cn("mt-3 min-h-10 text-xs leading-5", p.popular ? "text-background/60" : "text-muted-foreground")}>{p.note}</p>
+                </div>
+              </div>
+              <p className="mt-6 text-[9px] font-bold uppercase tracking-[0.18em] text-muted-foreground">Included in {p.name}</p>
+              <ul className="mt-3 flex-1 divide-y divide-border/70">
+                {p.items.map((item) => <li key={item} className="flex items-center gap-2.5 py-3 text-xs font-medium leading-5 text-foreground"><span className="grid size-7 shrink-0 place-items-center rounded-lg border border-primary/15 bg-primary/5"><ClearIcon className="size-5 text-primary" /></span><span>{item}</span></li>)}
               </ul>
-              <Link to="/signup" className={cn("mt-8 rounded-full py-3 text-center text-sm font-bold transition-colors", p.popular ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary")}>{p.cta}</Link>
-            </div>
+              <Link to="/signup" className={cn("mt-6 flex items-center justify-center gap-2 rounded-full py-3 text-center text-sm font-bold transition-colors", p.popular ? "bg-primary text-primary-foreground hover:bg-primary/90" : "border border-border text-foreground hover:border-primary hover:bg-primary/5")}>{p.cta}<ArrowRight className="size-3.5" /></Link>
+            </article>
           ))}
         </div>
         <div className="glass-panel mt-10 flex flex-col items-center justify-between gap-5 rounded-3xl p-6 text-center sm:p-8 lg:flex-row lg:text-left">
