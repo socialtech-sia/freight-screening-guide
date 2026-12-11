@@ -10,3 +10,7 @@
 - [x] Feather feature screenshot edges into their glass cards.
 - [x] Enrich nomenclature cards with neutral code-anatomy visuals.
 - [x] Verify the refined cards on desktop and mobile.
+- [x] Rebuild nomenclatures as a live code-anatomy and coverage panel.
+- [x] Rebuild audience cards around real broker, forwarder and compliance workflows.
+- [x] Replace generic comparison cards with a capability matrix.
+- [x] Verify the rebuilt lower sections on desktop and mobile.
