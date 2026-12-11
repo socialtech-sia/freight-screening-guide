@@ -15,4 +15,4 @@
 - [x] Replace generic comparison cards with a capability matrix.
 - [x] Verify the rebuilt lower sections on desktop and mobile.
 - [x] Refine pricing cards and feature lists with shared shield checks; verify desktop/mobile.
-- [ ] Add API support to the pricing lists — awaiting the owner's choice of eligible plans.
+- [x] Add API support to the pricing lists in Team and Business.

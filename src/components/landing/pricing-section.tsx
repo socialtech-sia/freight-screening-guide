@@ -7,8 +7,8 @@ import { SectionHeading } from "./section-heading";
 const PLANS = [
   { name: "Free", price: "€0", note: "For occasional checks.", items: ["5 screenings / month", "1 seat", "1 month history"], cta: "Start free", popular: false },
   { name: "Pro", price: "€49", note: "For an active broker desk.", items: ["Unlimited screenings", "2 seats", "12 months history", "500 batch rows/mo", "25 watchlist codes"], cta: "Start free", popular: false },
-  { name: "Team", price: "€149", note: "For a small compliance team.", items: ["Unlimited screenings", "5 seats", "24 months history", "5K batch rows/mo", "250 watchlist codes"], cta: "Start free", popular: true },
-  { name: "Business", price: "€299", note: "For high-volume operations.", items: ["Unlimited screenings", "15 seats", "Unlimited history", "25K batch rows/mo", "Priority support"], cta: "Start free", popular: false },
+  { name: "Team", price: "€149", note: "For a small compliance team.", items: ["Unlimited screenings", "5 seats", "24 months history", "5K batch rows/mo", "250 watchlist codes", "API access"], cta: "Start free", popular: true },
+  { name: "Business", price: "€299", note: "For high-volume operations.", items: ["Unlimited screenings", "15 seats", "Unlimited history", "25K batch rows/mo", "Priority support", "API access"], cta: "Start free", popular: false },
 ];
 
 export function PricingSection(): React.JSX.Element {
