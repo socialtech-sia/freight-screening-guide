@@ -209,6 +209,11 @@
   color: var(--background);
 }
 
+@utility feature-visual-fade {
+  mask-image: radial-gradient(ellipse 100% 94% at 50% 46%, var(--foreground) 58%, transparent 100%);
+  mask-repeat: no-repeat;
+}
+
 
 @utility route-concept-bg {
   background: radial-gradient(ellipse at 80% 10%, color-mix(in oklab, var(--background) 4%, transparent), transparent 65%), var(--foreground);

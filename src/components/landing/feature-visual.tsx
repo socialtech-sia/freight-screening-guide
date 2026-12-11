@@ -17,7 +17,7 @@ const SAMPLE_ROWS = [
   { code: "7408110000", route: ["PL", "AE"] },
 ];
 const MINI_BADGE = "[&_span]:h-6 [&_span]:w-[78px] [&_span]:grid-cols-[12px_minmax(0,1fr)] [&_span]:gap-1 [&_span]:px-1.5 [&_span]:py-1 [&_span]:text-[8px] [&_svg]:size-3";
-const WINDOW = "absolute inset-x-2 top-3 overflow-hidden rounded-2xl border border-border bg-card text-card-foreground shadow-2xl";
+const WINDOW = "feature-visual-fade absolute inset-x-2 top-3 overflow-hidden rounded-2xl border border-border bg-card text-card-foreground shadow-2xl";
 
 function ManifestVisual(): React.JSX.Element {
   return (
@@ -87,7 +87,7 @@ function PartiesVisual(): React.JSX.Element {
 function ReportVisual(): React.JSX.Element {
   return (
     <div className="relative h-72" aria-label="Preview of screening report">
-      <div className="absolute left-1/2 top-1 w-60 -translate-x-1/2 rotate-2 rounded-xl border border-border bg-card p-4 text-card-foreground shadow-2xl">
+      <div className="feature-visual-fade absolute left-1/2 top-1 w-60 -translate-x-1/2 rotate-2 rounded-xl border border-border bg-card p-4 text-card-foreground shadow-2xl">
         <div className="flex items-center gap-2 border-b border-border pb-2"><LogoSymbol size="xs" /><p className="text-[9px] font-extrabold tracking-wider">CARGOSCREEN</p><FileText className="ml-auto size-3.5 text-muted-foreground" /></div>
         <div className="mt-3 flex justify-between text-[7px] uppercase tracking-wider text-muted-foreground"><span>CS-2485</span><span>Demo report</span></div>
         <p className="mt-1 text-sm font-extrabold">Screening report</p><p className="mt-1 text-[7px] text-muted-foreground">09 Dec 2026 · 08:19 UTC</p>
