@@ -42,3 +42,5 @@ use the editor.
 
 - Global route screening uses the chosen full-bleed background map in globe-section.tsx; /route-concepts redirects to the landing section; why: retire the comparison without breaking its old link.
 - Route maps use public-domain Natural Earth land paths, thin brand-green arcs and the owner-supplied dark shield animated with SVG animateMotion; pause offscreen/hidden and for reduced motion, never add zoom, pan or a toolbar; why: decorative travel must not intercept page scrolling.
+
+- Nomenclature design alternatives live in src/components/landing/nomenclature-concepts/ and /nomenclature-concepts; keep the landing unchanged until the owner chooses a variant, because this page is a comparison only.

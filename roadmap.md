@@ -16,3 +16,7 @@
 - [x] Verify the rebuilt lower sections on desktop and mobile.
 - [x] Refine pricing cards and feature lists with shared shield checks; verify desktop/mobile.
 - [x] Add API support to the pricing lists in Team and Business.
+
+- [x] Create two nomenclature design alternatives without replacing the landing block.
+- [x] Open the alternatives in a new tab from Ready to screen.
+- [x] Verify both alternatives and the entry link on desktop and mobile.

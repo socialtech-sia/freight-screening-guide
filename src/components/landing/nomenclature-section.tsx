@@ -1,4 +1,5 @@
 import { ArrowRight, Boxes, Check, Database, MapPinned } from "lucide-react";
+import { Link } from "@tanstack/react-router";
 import { LogoSymbol } from "@/components/logo-symbol";
 import { SectionHeading } from "./section-heading";
 
@@ -68,7 +69,7 @@ export function NomenclatureSection(): React.JSX.Element {
 
                 <div className="mt-8 flex flex-col gap-3 border-t border-background/10 pt-6 sm:flex-row sm:items-center sm:justify-between">
                   <div><p className="font-mono text-sm font-bold">8457100000</p><p className="mt-1 text-xs text-background/45">Machining centres for working metal</p></div>
-                  <span className="inline-flex w-fit items-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground">Ready to screen<ArrowRight className="size-3.5" /></span>
+                  <Link to="/nomenclature-concepts" target="_blank" rel="noopener noreferrer" className="inline-flex w-fit items-center gap-2 rounded-full bg-primary px-4 py-2 text-xs font-bold text-primary-foreground transition-colors hover:bg-primary/90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">Ready to screen<ArrowRight className="size-3.5" /></Link>
                 </div>
               </div>
             </div>

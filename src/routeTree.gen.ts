@@ -13,6 +13,7 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as NomenclatureConceptsRouteImport } from './routes/nomenclature-concepts'
 import { Route as RouteConceptsRouteImport } from './routes/route-concepts'
 import { Route as SignupRouteImport } from './routes/signup'
 import { Route as AppIndexRouteImport } from './routes/app.index'
@@ -41,6 +42,11 @@ const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
 const LoginRoute = LoginRouteImport.update({
   id: '/login',
   path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NomenclatureConceptsRoute = NomenclatureConceptsRouteImport.update({
+  id: '/nomenclature-concepts',
+  path: '/nomenclature-concepts',
   getParentRoute: () => rootRouteImport,
 } as any)
 const RouteConceptsRoute = RouteConceptsRouteImport.update({
@@ -94,6 +100,7 @@ export interface FileRoutesByFullPath {
   '/app': typeof AppRouteWithChildren
   '/forgot-password': typeof ForgotPasswordRoute
   '/login': typeof LoginRoute
+  '/nomenclature-concepts': typeof NomenclatureConceptsRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
   '/app/account': typeof AppAccountRoute
@@ -108,6 +115,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/forgot-password': typeof ForgotPasswordRoute
   '/login': typeof LoginRoute
+  '/nomenclature-concepts': typeof NomenclatureConceptsRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
   '/app/account': typeof AppAccountRoute
@@ -124,6 +132,7 @@ export interface FileRoutesById {
   '/app': typeof AppRouteWithChildren
   '/forgot-password': typeof ForgotPasswordRoute
   '/login': typeof LoginRoute
+  '/nomenclature-concepts': typeof NomenclatureConceptsRoute
   '/route-concepts': typeof RouteConceptsRoute
   '/signup': typeof SignupRoute
   '/app/account': typeof AppAccountRoute
@@ -141,6 +150,7 @@ export interface FileRouteTypes {
     | '/app'
     | '/forgot-password'
     | '/login'
+    | '/nomenclature-concepts'
     | '/route-concepts'
     | '/signup'
     | '/app/account'
@@ -155,6 +165,7 @@ export interface FileRouteTypes {
     | '/'
     | '/forgot-password'
     | '/login'
+    | '/nomenclature-concepts'
     | '/route-concepts'
     | '/signup'
     | '/app/account'
@@ -170,6 +181,7 @@ export interface FileRouteTypes {
     | '/app'
     | '/forgot-password'
     | '/login'
+    | '/nomenclature-concepts'
     | '/route-concepts'
     | '/signup'
     | '/app/account'
@@ -186,6 +198,7 @@ export interface RootRouteChildren {
   AppRoute: typeof AppRouteWithChildren
   ForgotPasswordRoute: typeof ForgotPasswordRoute
   LoginRoute: typeof LoginRoute
+  NomenclatureConceptsRoute: typeof NomenclatureConceptsRoute
   RouteConceptsRoute: typeof RouteConceptsRoute
   SignupRoute: typeof SignupRoute
 }
@@ -218,6 +231,13 @@ declare module '@tanstack/react-router' {
       path: '/login'
       fullPath: '/login'
       preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/nomenclature-concepts': {
+      id: '/nomenclature-concepts'
+      path: '/nomenclature-concepts'
+      fullPath: '/nomenclature-concepts'
+      preLoaderRoute: typeof NomenclatureConceptsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/route-concepts': {
@@ -313,6 +333,7 @@ const rootRouteChildren: RootRouteChildren = {
   AppRoute: AppRouteWithChildren,
   ForgotPasswordRoute: ForgotPasswordRoute,
   LoginRoute: LoginRoute,
+  NomenclatureConceptsRoute: NomenclatureConceptsRoute,
   RouteConceptsRoute: RouteConceptsRoute,
   SignupRoute: SignupRoute,
 }
